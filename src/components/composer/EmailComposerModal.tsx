@@ -45,6 +45,7 @@ interface EmailComposerModalProps {
     draft: EmailDraft,
     snapshot: OutreachSentSnapshot
   ) => void;
+  onOpenTracker?: () => void;
 }
 
 export function EmailComposerModal({
@@ -54,6 +55,7 @@ export function EmailComposerModal({
   onClose,
   onSaveDraft,
   onRecordTestSend,
+  onOpenTracker,
 }: EmailComposerModalProps) {
   const [angle, setAngle] = React.useState<EmailAngle>("proof_of_work");
   const [provider, setProvider] =
@@ -705,17 +707,28 @@ export function EmailComposerModal({
                   <p className="text-[12px] text-emerald-800/90">
                     {sendReceipt.note}
                   </p>
-                  {sendReceipt.previewUrl && (
-                    <a
-                      href={sendReceipt.previewUrl}
-                      target="_blank"
-                      rel="noreferrer"
-                      className="inline-flex items-center gap-1.5 mt-1 px-3 py-1.5 rounded-lg bg-emerald-700 text-white text-[12px] font-medium hover:bg-emerald-800"
-                    >
-                      <span>Open Live Delivered Email Preview (Ethereal)</span>
-                      <ExternalLink className="h-3.5 w-3.5" />
-                    </a>
-                  )}
+                  <div className="flex flex-wrap items-center gap-2 pt-1">
+                    {sendReceipt.previewUrl && (
+                      <a
+                        href={sendReceipt.previewUrl}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-emerald-700 text-white text-[12px] font-medium hover:bg-emerald-800"
+                      >
+                        <span>Open Live Delivered Email Preview (Ethereal)</span>
+                        <ExternalLink className="h-3.5 w-3.5" />
+                      </a>
+                    )}
+                    {onOpenTracker && (
+                      <button
+                        type="button"
+                        onClick={onOpenTracker}
+                        className="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg border border-emerald-300 bg-white text-emerald-900 text-[12px] font-medium hover:bg-emerald-50"
+                      >
+                        <span>View in Outreach Tracker →</span>
+                      </button>
+                    )}
+                  </div>
                 </div>
               )}
             </form>

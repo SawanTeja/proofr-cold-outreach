@@ -441,7 +441,21 @@ export function FounderDiscoveryFeed({
                           </h3>
                           {outreachMeta &&
                             outreach?.status !== "not_contacted" && (
-                              <span className="px-1.5 py-0.5 rounded-full text-[10px] font-medium bg-verified-soft text-emerald-700">
+                              <span
+                                className={cn(
+                                  "px-1.5 py-0.5 rounded-full text-[10px] font-medium",
+                                  outreachMeta.tone === "indigo" &&
+                                    "bg-accent-soft text-accent",
+                                  outreachMeta.tone === "emerald" &&
+                                    "bg-verified-soft text-emerald-700",
+                                  outreachMeta.tone === "amber" &&
+                                    "bg-caution-soft text-amber-800",
+                                  outreachMeta.tone === "violet" &&
+                                    "bg-violet-50 text-violet-700",
+                                  outreachMeta.tone === "zinc" &&
+                                    "bg-surface-subtle text-ink-muted"
+                                )}
+                              >
                                 {outreachMeta.label}
                               </span>
                             )}

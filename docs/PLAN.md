@@ -289,9 +289,9 @@ Close the full Mapped workflow loop with a crisp Outreach Tracker CRM, expose ou
 - Clear empty states, skeleton loaders, toast confirmations, and keyboard polish (`Esc` to close drawer, `/` to focus search).
 
 #### Deliverables
-- [ ] Outreach Tracker CRM with status workflow, follow-up draft generator, sent archive & CSV export
-- [ ] Interactive Email Discovery & Per-1,000 Economics Lab view
-- [ ] Full visual polish pass across all 5 core views
+- [x] Outreach Tracker CRM (`OutreachTrackerWorkspace.tsx`) with 6-stage clickable KPI funnel, reply-rate metric, status transitions, follow-up bump sender, sent archive, sample pipeline seeder & CSV export
+- [x] Interactive Email Discovery & Per-1,000 Economics Lab (`EmailDiscoveryLab.tsx`)
+- [x] Full visual polish pass across all 4 core workspace tabs, semantic status pills, and seamless Composer → Tracker transitions
 
 ---
 

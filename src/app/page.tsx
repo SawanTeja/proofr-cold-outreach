@@ -1,15 +1,17 @@
 "use client";
 
 import React from "react";
-import { ArrowRight, FileText, Sparkles } from "lucide-react";
+import { FileText } from "lucide-react";
 import { AppShell, type WorkspaceTab } from "@/components/layout/AppShell";
 import { EmailDiscoveryLab } from "@/components/email-lab/EmailDiscoveryLab";
 import { BackgroundWorkspace } from "@/components/onboarding/BackgroundWorkspace";
 import { FounderDiscoveryFeed } from "@/components/discovery/FounderDiscoveryFeed";
 import { FounderProfileDrawer } from "@/components/profile/FounderProfileDrawer";
 import { EmailComposerModal } from "@/components/composer/EmailComposerModal";
+import { OutreachTrackerWorkspace } from "@/components/tracker/OutreachTrackerWorkspace";
 import { FOUNDERS_WITH_STARTUPS } from "@/lib/data";
 import { DEMO_CANDIDATE_PRESETS } from "@/lib/demo-candidates";
+import { composeGroundedEmail } from "@/lib/email-composer";
 import { rankFoundersForCandidate } from "@/lib/matcher";
 import {
   clearCandidateProfile,
@@ -120,6 +122,52 @@ export default function HomePage() {
     });
   };
 
+  const handleUpdateOutreachRecord = (
+    founderId: string,
+    patch: Partial<OutreachRecord>
+  ) => {
+    const existing = outreachMap[founderId];
+    if (!existing) return;
+    persistOutreach({
+      ...outreachMap,
+      [founderId]: {
+        ...existing,
+        ...patch,
+        lastUpdatedAt: new Date().toISOString(),
+      },
+    });
+  };
+
+  const handleAppendSentSnapshot = (
+    founderId: string,
+    snapshot: OutreachSentSnapshot
+  ) => {
+    const existing = outreachMap[founderId];
+    if (!existing) return;
+    const nextFollowUp = new Date(
+      Date.now() + 5 * 24 * 60 * 60 * 1000
+    ).toISOString();
+    persistOutreach({
+      ...outreachMap,
+      [founderId]: {
+        ...existing,
+        status:
+          existing.status === "follow_up_due" || existing.status === "draft_ready"
+            ? "sent_test"
+            : existing.status,
+        sentHistory: [snapshot, ...existing.sentHistory],
+        followUpDueAt: nextFollowUp,
+        lastUpdatedAt: new Date().toISOString(),
+      },
+    });
+  };
+
+  const handleDeleteOutreachRecord = (founderId: string) => {
+    const next = { ...outreachMap };
+    delete next[founderId];
+    persistOutreach(next);
+  };
+
   const rankedFounders: RankedFounder[] = React.useMemo(() => {
     if (profile) {
       return rankFoundersForCandidate(profile, FOUNDERS_WITH_STARTUPS);
@@ -140,6 +188,110 @@ export default function HomePage() {
     }));
   }, [profile]);
 
+  const rankedMap = React.useMemo(
+    () => Object.fromEntries(rankedFounders.map((r) => [r.founder.id, r])),
+    [rankedFounders]
+  );
+
+  const handleSeedSamplePipeline = () => {
+    const activeProfile = profile ?? DEMO_CANDIDATE_PRESETS[0].profile;
+    if (!profile) {
+      handleProfileChange({
+        ...activeProfile,
+        updatedAt: new Date().toISOString(),
+      });
+    }
+    const ranked = rankFoundersForCandidate(activeProfile, FOUNDERS_WITH_STARTUPS);
+    // Pick 4 distinct startups from top ranked matches
+    const chosen: RankedFounder[] = [];
+    const seenStartups = new Set<string>();
+    for (const r of ranked) {
+      if (!seenStartups.has(r.startup.id)) {
+        seenStartups.add(r.startup.id);
+        chosen.push(r);
+      }
+      if (chosen.length === 4) break;
+    }
+
+    const now = Date.now();
+    const dayMs = 24 * 60 * 60 * 1000;
+    const sampleSpecs: {
+      status: OutreachRecord["status"];
+      daysAgo: number;
+      followUpOffsetDays: number;
+      notes: string;
+      includeSend: boolean;
+    }[] = [
+      {
+        status: "call_booked",
+        daysAgo: 5,
+        followUpOffsetDays: 2,
+        notes: "Founder liked the repo walkthrough — 15-min technical chat booked for Thursday 4 PM IST.",
+        includeSend: true,
+      },
+      {
+        status: "replied",
+        daysAgo: 3,
+        followUpOffsetDays: 3,
+        notes: "Positive reply! Asked for GitHub PR links and availability for a 6-month sprint.",
+        includeSend: true,
+      },
+      {
+        status: "follow_up_due",
+        daysAgo: 4,
+        followUpOffsetDays: 0,
+        notes: "No reply yet after 4 days — ready to send a concise 35-word follow-up bump.",
+        includeSend: true,
+      },
+      {
+        status: "draft_ready",
+        daysAgo: 0,
+        followUpOffsetDays: 4,
+        notes: "Draft reviewed and grounded in shared stack — queued for safe test-send.",
+        includeSend: false,
+      },
+    ];
+
+    const seeded: Record<string, OutreachRecord> = { ...outreachMap };
+    chosen.forEach((item, idx) => {
+      const spec = sampleSpecs[idx];
+      const draft = composeGroundedEmail({
+        profile: activeProfile,
+        rankedFounder: item,
+        angle: idx === 1 ? "shared_background" : idx === 2 ? "product_insight" : "proof_of_work",
+      });
+      const sentAt = new Date(now - spec.daysAgo * dayMs).toISOString();
+      seeded[item.founder.id] = {
+        founderId: item.founder.id,
+        startupId: item.startup.id,
+        founderName: item.founder.name,
+        startupName: item.startup.name,
+        status: spec.status,
+        draft,
+        sentHistory: spec.includeSend
+          ? [
+              {
+                id: `sample-send-${idx}`,
+                subject: draft.subject,
+                body: draft.body,
+                sentAt,
+                deliveryMode: "ethereal_sandbox",
+                testRecipient: activeProfile.email || "demo.candidate@example.com",
+                isFollowUp: false,
+              },
+            ]
+          : [],
+        notes: spec.notes,
+        followUpDueAt: new Date(
+          now + spec.followUpOffsetDays * dayMs
+        ).toISOString(),
+        lastUpdatedAt: sentAt,
+      };
+    });
+
+    persistOutreach(seeded);
+  };
+
   const selectedIndex = React.useMemo(() => {
     if (!selectedFounderId) return -1;
     return rankedFounders.findIndex((r) => r.founder.id === selectedFounderId);
@@ -150,10 +302,8 @@ export default function HomePage() {
 
   const composingFounder = React.useMemo(() => {
     if (!composingFounderId) return null;
-    return (
-      rankedFounders.find((r) => r.founder.id === composingFounderId) ?? null
-    );
-  }, [rankedFounders, composingFounderId]);
+    return rankedMap[composingFounderId] ?? null;
+  }, [rankedMap, composingFounderId]);
 
   const handleDraftEmail = (item: RankedFounder) => {
     if (!profile) {
@@ -208,33 +358,25 @@ export default function HomePage() {
         />
       )}
 
-      {activeTab === "email-lab" && <EmailDiscoveryLab />}
-
       {activeTab === "tracker" && (
-        <section className="rounded-xl bg-surface border border-border p-8 text-center space-y-3 max-w-xl mx-auto mt-8">
-          <div className="h-10 w-10 rounded-xl bg-accent-soft text-accent flex items-center justify-center mx-auto">
-            <Sparkles className="h-5 w-5" />
-          </div>
-          <h2 className="text-[16px] font-semibold text-ink">
-            Outreach Pipeline CRM — Ships in Phase 5
-          </h2>
-          <p className="text-[13px] text-ink-muted leading-relaxed">
-            {trackedCount > 0
-              ? `You already have ${trackedCount} saved/test-sent founder record${trackedCount > 1 ? "s" : ""} persisted in your browser — Phase 5 mounts the full interactive CRM table, status workflow, follow-up bump generator, and CSV export.`
-              : "Draft or test-send any email from Discover Founders and it will automatically persist here. Phase 5 mounts the full interactive CRM table, follow-up generator, and CSV export."}
-          </p>
-          <div className="pt-2 flex items-center justify-center gap-2">
-            <button
-              type="button"
-              onClick={() => setActiveTab("discover")}
-              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-ink text-white text-[13px] font-medium hover:bg-zinc-800"
-            >
-              <span>Draft Emails in Discover</span>
-              <ArrowRight className="h-3.5 w-3.5" />
-            </button>
-          </div>
-        </section>
+        <OutreachTrackerWorkspace
+          outreachMap={outreachMap}
+          rankedMap={rankedMap}
+          profile={profile}
+          onUpdateRecord={handleUpdateOutreachRecord}
+          onAppendSentSnapshot={handleAppendSentSnapshot}
+          onDeleteRecord={handleDeleteOutreachRecord}
+          onOpenProfile={(founderId) => setSelectedFounderId(founderId)}
+          onOpenComposer={(founderId) => {
+            const target = rankedMap[founderId];
+            if (target) handleDraftEmail(target);
+          }}
+          onGoToDiscover={() => setActiveTab("discover")}
+          onSeedSamplePipeline={handleSeedSamplePipeline}
+        />
       )}
+
+      {activeTab === "email-lab" && <EmailDiscoveryLab />}
 
       {/* Slide-Over Founder & Startup Profile Drawer */}
       <FounderProfileDrawer
@@ -272,6 +414,10 @@ export default function HomePage() {
         onClose={() => setComposingFounderId(null)}
         onSaveDraft={handleSaveDraft}
         onRecordTestSend={handleRecordTestSend}
+        onOpenTracker={() => {
+          setComposingFounderId(null);
+          setActiveTab("tracker");
+        }}
       />
     </AppShell>
   );
