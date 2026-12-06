@@ -134,10 +134,10 @@ Instead of dumping 500 random companies from a scraped CSV, we apply an intentio
    - Runs live DNS MX/SPF/DMARC verification across all 35–40 curated startups and writes `data/email-audit-report.json` with real empirical metrics to cite directly in the Methodology Doc!
 
 #### Deliverables
-- [ ] `data/startups.json` (35–40 fact-checked Indian startups)
-- [ ] `data/founders.json` (50+ verified founders with rich matching hooks)
-- [ ] `scripts/validate-data.ts` passing with 0 errors
-- [ ] `lib/email-finder.ts` + `scripts/audit-domains.ts` producing real `data/email-audit-report.json`
+- [x] `data/startups.json` (38 fact-checked Indian startups across 7 sectors)
+- [x] `data/founders.json` (70 verified founders with rich matching hooks & live DNS telemetry)
+- [x] `scripts/validate-data.ts` passing with 0 errors
+- [x] `lib/email-finder.ts` + `POST /api/verify-email` + `scripts/audit-domains.ts` producing real `data/email-audit-report.json` (38/38 valid MX, 89.5% Google Workspace, 92.1% SPF, 97.4% DMARC)
 
 ---
 

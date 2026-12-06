@@ -1,0 +1,4470 @@
+[
+  {
+    "id": "vivek-raghavan-sarvam",
+    "startupId": "sarvam-ai",
+    "name": "Vivek Raghavan",
+    "role": "Co-founder",
+    "isTechnical": true,
+    "education": [
+      {
+        "institution": "IIT Delhi",
+        "degree": "B.Tech",
+        "field": "Electrical Engineering"
+      },
+      {
+        "institution": "Carnegie Mellon University",
+        "degree": "PhD",
+        "field": "Electrical & Computer Engineering"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "UIDAI (Aadhaar)",
+        "role": "Chief Product Manager & Biometric Architect"
+      },
+      {
+        "company": "AI4Bharat",
+        "role": "Mentor & Contributor"
+      },
+      {
+        "company": "Magma Design Automation",
+        "role": "Co-founder / Engineering Leader"
+      }
+    ],
+    "skills": [
+      "Systems Architecture",
+      "AI Infrastructure",
+      "Indic AI",
+      "Population-Scale Systems",
+      "Python"
+    ],
+    "domains": [
+      "AI & Agents",
+      "Indic Voice AI",
+      "Digital Public Infrastructure"
+    ],
+    "interests": [
+      "Sovereign AI",
+      "Voice interfaces for Bharat",
+      "Open-weights LLMs"
+    ],
+    "bio": "Veteran systems architect behind Aadhaar's biometric and population-scale rollout, now co-building India's full-stack foundational AI models and enterprise voice agents at Sarvam AI.",
+    "notableHooks": [
+      "Helped architect population-scale digital public infrastructure at Aadhaar before co-founding Sarvam AI",
+      "Advocates for voice-first Indic AI experiences rather than English-only chat wrappers",
+      "Spearheaded open-weights releases including Sarvam-2B and Bulbul Indic TTS models"
+    ],
+    "links": {
+      "website": "https://www.sarvam.ai",
+      "twitter": "https://x.com/SarvamAI"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}.{last}@sarvam.ai",
+      "maskedEmail": "v•••••n@sarvam.ai",
+      "candidatePatterns": [
+        "{first}.{last}@sarvam.ai",
+        "{first}@sarvam.ai",
+        "{f}{last}@sarvam.ai",
+        "{first}{last}@sarvam.ai",
+        "{first}_{last}@sarvam.ai"
+      ],
+      "mxProvider": "Google Workspace",
+      "mxValid": true,
+      "spfValid": true,
+      "dmarcPresent": true,
+      "confidenceScore": 85,
+      "verificationTier": "mx_pattern_high"
+    }
+  },
+  {
+    "id": "pratyush-kumar-sarvam",
+    "startupId": "sarvam-ai",
+    "name": "Pratyush Kumar",
+    "role": "Co-founder",
+    "isTechnical": true,
+    "education": [
+      {
+        "institution": "IIT Bombay",
+        "degree": "B.Tech",
+        "field": "Electrical Engineering"
+      },
+      {
+        "institution": "ETH Zurich",
+        "degree": "PhD",
+        "field": "Computer Engineering"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "AI4Bharat",
+        "role": "Co-founder"
+      },
+      {
+        "company": "Microsoft Research India",
+        "role": "Senior Researcher"
+      },
+      {
+        "company": "IIT Madras",
+        "role": "Assistant Professor"
+      }
+    ],
+    "skills": [
+      "PyTorch",
+      "Deep Learning",
+      "NLP",
+      "Python",
+      "Distributed Training"
+    ],
+    "domains": [
+      "Foundational Models",
+      "Indic NLP",
+      "Open-Source AI"
+    ],
+    "interests": [
+      "Multilingual tokenization",
+      "Efficient model training",
+      "Open research"
+    ],
+    "bio": "AI researcher, IIT Bombay alumnus, and co-founder of AI4Bharat who moved from Microsoft Research and IIT Madras to build full-stack sovereign AI models at Sarvam AI.",
+    "notableHooks": [
+      "Co-founded AI4Bharat to build open datasets and models for 22 Indian languages",
+      "Frequently shares technical breakdowns on Indic tokenization efficiency and voice latency",
+      "Open-sourced Sarvam-2B and Indic evaluation benchmarks on GitHub and Hugging Face"
+    ],
+    "links": {
+      "website": "https://www.sarvam.ai",
+      "github": "https://github.com/sarvamai"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}.{last}@sarvam.ai",
+      "maskedEmail": "p•••••r@sarvam.ai",
+      "candidatePatterns": [
+        "{first}.{last}@sarvam.ai",
+        "{first}@sarvam.ai",
+        "{f}{last}@sarvam.ai",
+        "{first}{last}@sarvam.ai",
+        "{first}_{last}@sarvam.ai"
+      ],
+      "mxProvider": "Google Workspace",
+      "mxValid": true,
+      "spfValid": true,
+      "dmarcPresent": true,
+      "confidenceScore": 85,
+      "verificationTier": "mx_pattern_high"
+    }
+  },
+  {
+    "id": "soham-ganatra-composio",
+    "startupId": "composio",
+    "name": "Soham Ganatra",
+    "role": "Co-founder & CEO",
+    "isTechnical": true,
+    "education": [
+      {
+        "institution": "IIT Bombay",
+        "degree": "B.Tech",
+        "field": "Computer Science & Engineering",
+        "gradYear": 2017
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "Rubrik",
+        "role": "Engineering"
+      },
+      {
+        "company": "Bain & Company",
+        "role": "Consultant"
+      }
+    ],
+    "skills": [
+      "TypeScript",
+      "Python",
+      "AI Agents",
+      "Developer Platforms",
+      "Product Strategy"
+    ],
+    "domains": [
+      "Agent Infrastructure",
+      "Developer Tools",
+      "MCP & Tool Calling"
+    ],
+    "interests": [
+      "Autonomous coding agents",
+      "Developer-led growth",
+      "High-reliability tool execution"
+    ],
+    "bio": "IIT Bombay CS graduate and Physics Olympiad alum building Composio into the universal authenticated tool layer for production AI agents.",
+    "notableHooks": [
+      "Met co-founder Karan Vaidya at a Physics Olympiad camp and roomed together at IIT Bombay CS",
+      "Built Composio into a leading open-source agent integration layer supporting 250+ apps and MCP",
+      "Speaks extensively on Latent Space and developer podcasts about why agent reliability hinges on tool-calling auth and schemas"
+    ],
+    "links": {
+      "website": "https://composio.dev",
+      "github": "https://github.com/ComposioHQ/composio"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}@composio.dev",
+      "maskedEmail": "s•••m@composio.dev",
+      "candidatePatterns": [
+        "{first}@composio.dev",
+        "{first}.{last}@composio.dev",
+        "{f}{last}@composio.dev",
+        "{first}{last}@composio.dev",
+        "{first}_{last}@composio.dev"
+      ],
+      "publicEmailSource": "Composio GitHub / Developer Docs",
+      "mxProvider": "Google Workspace",
+      "mxValid": true,
+      "spfValid": true,
+      "dmarcPresent": true,
+      "confidenceScore": 96,
+      "verificationTier": "public_confirmed"
+    }
+  },
+  {
+    "id": "karan-vaidya-composio",
+    "startupId": "composio",
+    "name": "Karan Vaidya",
+    "role": "Co-founder & CTO",
+    "isTechnical": true,
+    "education": [
+      {
+        "institution": "IIT Bombay",
+        "degree": "B.Tech",
+        "field": "Computer Science & Engineering",
+        "gradYear": 2017
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "Google",
+        "role": "Software Engineer"
+      }
+    ],
+    "skills": [
+      "Python",
+      "TypeScript",
+      "Distributed Systems",
+      "Node.js",
+      "Docker",
+      "PostgreSQL"
+    ],
+    "domains": [
+      "Agent Infrastructure",
+      "Open Source",
+      "Cloud Sandboxes"
+    ],
+    "interests": [
+      "SDK ergonomics",
+      "Agent evaluation benchmarks",
+      "OAuth infrastructure"
+    ],
+    "bio": "Ex-Google engineer and IIT Bombay CS alum architecting Composio's developer SDKs, OAuth token vaults, and tool-execution runtime for AI agents.",
+    "notableHooks": [
+      "Leads open-source SDK engineering at Composio across TypeScript, Python, and SWE-bench agent workflows",
+      "Built developer-first agent tool schemas tackling real-world auth and rate-limit edge cases"
+    ],
+    "links": {
+      "website": "https://composio.dev",
+      "github": "https://github.com/ComposioHQ/composio"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}@composio.dev",
+      "maskedEmail": "k•••n@composio.dev",
+      "candidatePatterns": [
+        "{first}@composio.dev",
+        "{first}.{last}@composio.dev",
+        "{f}{last}@composio.dev",
+        "{first}{last}@composio.dev",
+        "{first}_{last}@composio.dev"
+      ],
+      "publicEmailSource": "Composio GitHub / Developer Docs",
+      "mxProvider": "Google Workspace",
+      "mxValid": true,
+      "spfValid": true,
+      "dmarcPresent": true,
+      "confidenceScore": 96,
+      "verificationTier": "public_confirmed"
+    }
+  },
+  {
+    "id": "sudarshan-kamath-smallest",
+    "startupId": "smallest-ai",
+    "name": "Sudarshan Kamath",
+    "role": "Co-founder & CEO",
+    "isTechnical": true,
+    "education": [
+      {
+        "institution": "IIT Guwahati",
+        "degree": "B.Tech"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "Robert Bosch",
+        "role": "Autonomous Vehicles ML Engineer"
+      }
+    ],
+    "skills": [
+      "PyTorch",
+      "Speech AI",
+      "Python",
+      "Real-Time Inference",
+      "Product Strategy"
+    ],
+    "domains": [
+      "Voice AI",
+      "Small Models",
+      "Conversational Agents"
+    ],
+    "interests": [
+      "Sub-100ms speech latency",
+      "Edge & compact models",
+      "Enterprise telephony"
+    ],
+    "bio": "Former Bosch autonomous-driving ML engineer leading Smallest.ai to ship the fastest compact speech and voice-agent models from Bengaluru.",
+    "notableHooks": [
+      "Transitioned from autonomous-vehicle ML at Bosch to building ultra-low-latency Lightning TTS",
+      "Publishes candid latency benchmarks comparing small specialized speech models against bulky frontier APIs"
+    ],
+    "links": {
+      "website": "https://smallest.ai"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}@smallest.ai",
+      "maskedEmail": "s•••••n@smallest.ai",
+      "candidatePatterns": [
+        "{first}@smallest.ai",
+        "{first}.{last}@smallest.ai",
+        "{f}{last}@smallest.ai",
+        "{first}{last}@smallest.ai",
+        "{first}_{last}@smallest.ai"
+      ],
+      "mxProvider": "Google Workspace",
+      "mxValid": true,
+      "spfValid": true,
+      "dmarcPresent": true,
+      "confidenceScore": 85,
+      "verificationTier": "mx_pattern_high"
+    }
+  },
+  {
+    "id": "akshat-mandloi-smallest",
+    "startupId": "smallest-ai",
+    "name": "Akshat Mandloi",
+    "role": "Co-founder & CTO",
+    "isTechnical": true,
+    "education": [
+      {
+        "institution": "IIT Guwahati",
+        "degree": "B.Tech"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "Robert Bosch",
+        "role": "Autonomous Vehicles Engineer"
+      }
+    ],
+    "skills": [
+      "Python",
+      "PyTorch",
+      "Rust",
+      "WebRTC",
+      "FastAPI",
+      "Model Optimization"
+    ],
+    "domains": [
+      "Voice AI",
+      "Real-Time Inference",
+      "AI Systems"
+    ],
+    "interests": [
+      "Streaming audio synthesis",
+      "GPU kernel optimization",
+      "Low-latency WebRTC"
+    ],
+    "bio": "IIT Guwahati alumnus and CTO at Smallest.ai driving speech model compression and real-time voice agent inference systems.",
+    "notableHooks": [
+      "Engineered sub-100ms streaming speech synthesis pipelines optimized for Indian and global accents",
+      "Combines ML systems work with developer-facing low-latency voice APIs"
+    ],
+    "links": {
+      "website": "https://smallest.ai"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}@smallest.ai",
+      "maskedEmail": "a••••t@smallest.ai",
+      "candidatePatterns": [
+        "{first}@smallest.ai",
+        "{first}.{last}@smallest.ai",
+        "{f}{last}@smallest.ai",
+        "{first}{last}@smallest.ai",
+        "{first}_{last}@smallest.ai"
+      ],
+      "mxProvider": "Google Workspace",
+      "mxValid": true,
+      "spfValid": true,
+      "dmarcPresent": true,
+      "confidenceScore": 85,
+      "verificationTier": "mx_pattern_high"
+    }
+  },
+  {
+    "id": "rohit-agarwal-portkey",
+    "startupId": "portkey",
+    "name": "Rohit Agarwal",
+    "role": "Co-founder & CEO",
+    "isTechnical": true,
+    "education": [
+      {
+        "institution": "BITS Pilani",
+        "degree": "B.E."
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "PaisaBazaar",
+        "role": "Product & Growth Leadership"
+      }
+    ],
+    "skills": [
+      "LLMOps",
+      "Product Strategy",
+      "Developer Growth",
+      "TypeScript",
+      "AI Gateways"
+    ],
+    "domains": [
+      "LLMOps",
+      "AI Gateway",
+      "Open Source"
+    ],
+    "interests": [
+      "Production LLM reliability",
+      "Open-source developer adoption",
+      "Guardrails"
+    ],
+    "bio": "BITS Pilani alumnus and co-founder of Portkey building the open-source AI gateway and observability layer trusted by engineering teams worldwide.",
+    "notableHooks": [
+      "Grew Portkey's open-source TypeScript AI gateway into one of the most widely used LLM routing layers",
+      "Writes practical engineering guides on semantic caching, fallbacks, and cutting LLM inference latency"
+    ],
+    "links": {
+      "website": "https://portkey.ai",
+      "github": "https://github.com/Portkey-AI/gateway"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}@portkey.ai",
+      "maskedEmail": "r•••t@portkey.ai",
+      "candidatePatterns": [
+        "{first}@portkey.ai",
+        "{first}.{last}@portkey.ai",
+        "{f}{last}@portkey.ai",
+        "{first}{last}@portkey.ai",
+        "{first}_{last}@portkey.ai"
+      ],
+      "publicEmailSource": "Portkey Open-Source Docs",
+      "mxProvider": "Enterprise Security Gateway",
+      "mxValid": true,
+      "spfValid": true,
+      "dmarcPresent": true,
+      "confidenceScore": 96,
+      "verificationTier": "public_confirmed"
+    }
+  },
+  {
+    "id": "ayush-garg-portkey",
+    "startupId": "portkey",
+    "name": "Ayush Garg",
+    "role": "Co-founder & CTO",
+    "isTechnical": true,
+    "education": [
+      {
+        "institution": "BITS Pilani",
+        "degree": "B.E."
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "Consumer & SaaS Engineering",
+        "role": "Founding / Lead Engineer"
+      }
+    ],
+    "skills": [
+      "TypeScript",
+      "Node.js",
+      "Cloudflare Workers",
+      "ClickHouse",
+      "Distributed Systems"
+    ],
+    "domains": [
+      "AI Gateway",
+      "Edge Computing",
+      "Observability"
+    ],
+    "interests": [
+      "Zero-overhead edge proxies",
+      "High-throughput logging",
+      "Open-source TypeScript"
+    ],
+    "bio": "CTO of Portkey leading edge-runtime AI gateway architecture capable of routing billions of tokens with minimal latency overhead.",
+    "notableHooks": [
+      "Architected Portkey Gateway in lightweight TypeScript running natively on Node and Cloudflare Workers",
+      "Maintains unified adapters across 200+ open and commercial LLM providers"
+    ],
+    "links": {
+      "website": "https://portkey.ai",
+      "github": "https://github.com/Portkey-AI/gateway"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}@portkey.ai",
+      "maskedEmail": "a•••h@portkey.ai",
+      "candidatePatterns": [
+        "{first}@portkey.ai",
+        "{first}.{last}@portkey.ai",
+        "{f}{last}@portkey.ai",
+        "{first}{last}@portkey.ai",
+        "{first}_{last}@portkey.ai"
+      ],
+      "publicEmailSource": "Portkey Open-Source Docs",
+      "mxProvider": "Enterprise Security Gateway",
+      "mxValid": true,
+      "spfValid": true,
+      "dmarcPresent": true,
+      "confidenceScore": 96,
+      "verificationTier": "public_confirmed"
+    }
+  },
+  {
+    "id": "vaibhavi-gangwar-maxim",
+    "startupId": "maxim-ai",
+    "name": "Vaibhavi Gangwar",
+    "role": "Co-founder & CEO",
+    "isTechnical": true,
+    "education": [
+      {
+        "institution": "IIT Roorkee",
+        "degree": "B.Tech"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "Commvault",
+        "role": "Software Engineer"
+      }
+    ],
+    "skills": [
+      "AI Evaluations",
+      "Product Engineering",
+      "TypeScript",
+      "LLMOps",
+      "Enterprise SaaS"
+    ],
+    "domains": [
+      "AI Evaluations",
+      "Agent Observability",
+      "Developer Tools"
+    ],
+    "interests": [
+      "Multi-turn agent testing",
+      "Deterministic evals for non-deterministic AI",
+      "Shipping velocity"
+    ],
+    "bio": "Co-founder & CEO at Maxim AI building simulation, evaluation, and observability workflows so teams can ship AI agents without regressions.",
+    "notableHooks": [
+      "Raised backing from Elevation Capital to solve pre-release simulation and production evals for AI agents",
+      "Shares practical frameworks on turning messy user traces into automated regression suites"
+    ],
+    "links": {
+      "website": "https://www.getmaxim.ai"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}@getmaxim.ai",
+      "maskedEmail": "v•••••i@getmaxim.ai",
+      "candidatePatterns": [
+        "{first}@getmaxim.ai",
+        "{first}.{last}@getmaxim.ai",
+        "{f}{last}@getmaxim.ai",
+        "{first}{last}@getmaxim.ai",
+        "{first}_{last}@getmaxim.ai"
+      ],
+      "mxProvider": "Google Workspace",
+      "mxValid": true,
+      "spfValid": true,
+      "dmarcPresent": true,
+      "confidenceScore": 85,
+      "verificationTier": "mx_pattern_high"
+    }
+  },
+  {
+    "id": "akshay-deo-maxim",
+    "startupId": "maxim-ai",
+    "name": "Akshay Deo",
+    "role": "Co-founder & CTO",
+    "isTechnical": true,
+    "education": [
+      {
+        "institution": "Pune Institute of Computer Technology (PICT)",
+        "degree": "B.E.",
+        "field": "Computer Engineering"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "High-scale Backend & Cloud Engineering",
+        "role": "Staff / Founding Architect"
+      }
+    ],
+    "skills": [
+      "Go",
+      "TypeScript",
+      "Next.js",
+      "ClickHouse",
+      "PostgreSQL",
+      "Distributed Systems"
+    ],
+    "domains": [
+      "AI Evaluations",
+      "LLMOps",
+      "High-Throughput Gateways"
+    ],
+    "interests": [
+      "Ultra-low-latency Go proxies",
+      "Agent trace storage",
+      "Developer tooling"
+    ],
+    "bio": "PICT alumnus and CTO at Maxim AI building high-throughput agent observability pipelines and ultra-fast Go-based LLM infrastructure.",
+    "notableHooks": [
+      "Built Bifrost and Maxim's high-throughput trace ingestion backend in Go and ClickHouse",
+      "Focuses heavily on developer-friendly SDKs across TypeScript and Python"
+    ],
+    "links": {
+      "website": "https://www.getmaxim.ai"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}@getmaxim.ai",
+      "maskedEmail": "a••••y@getmaxim.ai",
+      "candidatePatterns": [
+        "{first}@getmaxim.ai",
+        "{first}.{last}@getmaxim.ai",
+        "{f}{last}@getmaxim.ai",
+        "{first}{last}@getmaxim.ai",
+        "{first}_{last}@getmaxim.ai"
+      ],
+      "mxProvider": "Google Workspace",
+      "mxValid": true,
+      "spfValid": true,
+      "dmarcPresent": true,
+      "confidenceScore": 85,
+      "verificationTier": "mx_pattern_high"
+    }
+  },
+  {
+    "id": "nikunj-bajaj-truefoundry",
+    "startupId": "truefoundry",
+    "name": "Nikunj Bajaj",
+    "role": "Co-founder & CEO",
+    "isTechnical": true,
+    "education": [
+      {
+        "institution": "IIT Kharagpur",
+        "degree": "B.Tech",
+        "field": "Computer Science & Engineering"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "Meta (Facebook)",
+        "role": "Machine Learning Engineer"
+      },
+      {
+        "company": "Reflektion",
+        "role": "Senior ML Engineer"
+      }
+    ],
+    "skills": [
+      "MLOps",
+      "Python",
+      "Kubernetes",
+      "AI Infrastructure",
+      "Product Strategy"
+    ],
+    "domains": [
+      "MLOps",
+      "AI Gateway",
+      "Enterprise Cloud"
+    ],
+    "interests": [
+      "Self-hosted open-source LLMs",
+      "Developer velocity for ML teams",
+      "GPU cost optimization"
+    ],
+    "bio": "IIT Kharagpur CS alumnus and ex-Meta ML engineer co-founding TrueFoundry to give every engineering team hyperscaler-grade ML & LLM deployment infra.",
+    "notableHooks": [
+      "Brought Meta-scale ML platform ergonomics to cloud-native startups and enterprises via TrueFoundry",
+      "Led Series A backed by Intel Capital and Peak XV Surge"
+    ],
+    "links": {
+      "website": "https://www.truefoundry.com"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}.{last}@truefoundry.com",
+      "maskedEmail": "n•••••j@truefoundry.com",
+      "candidatePatterns": [
+        "{first}.{last}@truefoundry.com",
+        "{first}@truefoundry.com",
+        "{f}{last}@truefoundry.com",
+        "{first}{last}@truefoundry.com",
+        "{first}_{last}@truefoundry.com"
+      ],
+      "mxProvider": "Google Workspace",
+      "mxValid": true,
+      "spfValid": true,
+      "dmarcPresent": true,
+      "confidenceScore": 85,
+      "verificationTier": "mx_pattern_high"
+    }
+  },
+  {
+    "id": "anuraag-gutgutia-truefoundry",
+    "startupId": "truefoundry",
+    "name": "Anuraag Gutgutia",
+    "role": "Co-founder & CTO",
+    "isTechnical": true,
+    "education": [
+      {
+        "institution": "IIT Kharagpur",
+        "degree": "B.Tech"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "Meta (Facebook)",
+        "role": "Software Engineer"
+      }
+    ],
+    "skills": [
+      "Go",
+      "Kubernetes",
+      "Docker",
+      "TypeScript",
+      "React",
+      "Distributed Systems"
+    ],
+    "domains": [
+      "Cloud Infrastructure",
+      "MLOps",
+      "AI Gateway"
+    ],
+    "interests": [
+      "Kubernetes autoscaling",
+      "Multi-cloud deployment control planes",
+      "Fast engineering cycles"
+    ],
+    "bio": "Ex-Meta engineer and IIT Kharagpur alumnus leading TrueFoundry's platform engineering, Kubernetes GPU orchestration, and unified AI Gateway.",
+    "notableHooks": [
+      "Engineered cloud-agnostic Kubernetes deployment control plane supporting GPU inference and LLM routing",
+      "Co-founded TrueFoundry alongside IIT Kharagpur batchmate Nikunj Bajaj"
+    ],
+    "links": {
+      "website": "https://www.truefoundry.com"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}.{last}@truefoundry.com",
+      "maskedEmail": "a•••••a@truefoundry.com",
+      "candidatePatterns": [
+        "{first}.{last}@truefoundry.com",
+        "{first}@truefoundry.com",
+        "{f}{last}@truefoundry.com",
+        "{first}{last}@truefoundry.com",
+        "{first}_{last}@truefoundry.com"
+      ],
+      "mxProvider": "Google Workspace",
+      "mxValid": true,
+      "spfValid": true,
+      "dmarcPresent": true,
+      "confidenceScore": 85,
+      "verificationTier": "mx_pattern_high"
+    }
+  },
+  {
+    "id": "mukund-jha-emergent",
+    "startupId": "emergent",
+    "name": "Mukund Jha",
+    "role": "Co-founder & CEO",
+    "isTechnical": true,
+    "education": [
+      {
+        "institution": "MNNIT Allahabad (NIT Allahabad)",
+        "degree": "B.Tech"
+      },
+      {
+        "institution": "Columbia University",
+        "degree": "M.S.",
+        "field": "Computer Science"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "Dunzo",
+        "role": "Co-founder & CTO"
+      },
+      {
+        "company": "Google",
+        "role": "Software Engineer"
+      }
+    ],
+    "skills": [
+      "TypeScript",
+      "Python",
+      "Distributed Systems",
+      "Consumer Product",
+      "Agentic Coding"
+    ],
+    "domains": [
+      "Agentic Coding",
+      "Consumer AI",
+      "Developer Platforms"
+    ],
+    "interests": [
+      "Autonomous full-stack app generation",
+      "0-to-1 product velocity",
+      "High-agency engineering teams"
+    ],
+    "bio": "MNNIT & Columbia CS alumnus, ex-Google engineer, and Dunzo co-founder now building Emergent (YC S24) to let anyone ship full-stack software with autonomous coding agents.",
+    "notableHooks": [
+      "Scaled Dunzo as Co-founder & CTO before launching Emergent through Y Combinator S24",
+      "Focuses on end-to-end production deployment rather than fragile code snippets"
+    ],
+    "links": {
+      "website": "https://emergent.sh"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}@emergent.sh",
+      "maskedEmail": "m••••d@emergent.sh",
+      "candidatePatterns": [
+        "{first}@emergent.sh",
+        "{first}.{last}@emergent.sh",
+        "{f}{last}@emergent.sh",
+        "{first}{last}@emergent.sh",
+        "{first}_{last}@emergent.sh"
+      ],
+      "mxProvider": "Google Workspace",
+      "mxValid": true,
+      "spfValid": true,
+      "dmarcPresent": true,
+      "confidenceScore": 85,
+      "verificationTier": "mx_pattern_high"
+    }
+  },
+  {
+    "id": "madhav-jha-emergent",
+    "startupId": "emergent",
+    "name": "Madhav Jha",
+    "role": "Co-founder & CTO",
+    "isTechnical": true,
+    "education": [
+      {
+        "institution": "Penn State University",
+        "degree": "PhD",
+        "field": "Theoretical Computer Science"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "Amazon (AWS SageMaker)",
+        "role": "Founding Research Member"
+      },
+      {
+        "company": "Sandia National Laboratories",
+        "role": "Postdoctoral Fellow"
+      }
+    ],
+    "skills": [
+      "Machine Learning",
+      "Python",
+      "Multi-Agent Systems",
+      "Algorithms",
+      "Cloud Systems"
+    ],
+    "domains": [
+      "Agentic Coding",
+      "Multi-Agent Orchestration",
+      "AI Research"
+    ],
+    "interests": [
+      "Self-healing test & build loops",
+      "Long-horizon coding agents",
+      "Sandboxed execution"
+    ],
+    "bio": "PhD in Theoretical CS and founding Amazon SageMaker research member leading autonomous coding agent architecture at Emergent (YC S24).",
+    "notableHooks": [
+      "Was a founding research member of Amazon SageMaker before co-founding Emergent with twin brother Mukund",
+      "Designs multi-agent build, test, and debugging loops powering full-stack app synthesis"
+    ],
+    "links": {
+      "website": "https://emergent.sh"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}@emergent.sh",
+      "maskedEmail": "m••••v@emergent.sh",
+      "candidatePatterns": [
+        "{first}@emergent.sh",
+        "{first}.{last}@emergent.sh",
+        "{f}{last}@emergent.sh",
+        "{first}{last}@emergent.sh",
+        "{first}_{last}@emergent.sh"
+      ],
+      "mxProvider": "Google Workspace",
+      "mxValid": true,
+      "spfValid": true,
+      "dmarcPresent": true,
+      "confidenceScore": 85,
+      "verificationTier": "mx_pattern_high"
+    }
+  },
+  {
+    "id": "dhravya-shah-supermemory",
+    "startupId": "supermemory",
+    "name": "Dhravya Shah",
+    "role": "Founder & CEO",
+    "isTechnical": true,
+    "education": [
+      {
+        "institution": "Arizona State University",
+        "degree": "B.S.",
+        "field": "Computer Science"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "Cloudflare",
+        "role": "Developer Relations / Engineering"
+      }
+    ],
+    "skills": [
+      "TypeScript",
+      "Next.js",
+      "Cloudflare Workers",
+      "Tailwind CSS",
+      "Vector Search",
+      "Open Source"
+    ],
+    "domains": [
+      "Agent Memory",
+      "Knowledge Graphs",
+      "Developer Tools"
+    ],
+    "interests": [
+      "Shipping in public",
+      "Ultra-fast edge APIs",
+      "Personal knowledge graphs"
+    ],
+    "bio": "Young Indian-origin indie builder turned VC-backed founder (ex-Cloudflare) building Supermemory's open-source universal memory layer for AI agents.",
+    "notableHooks": [
+      "Shipped Supermemory in public from an open-source bookmark/second-brain project into a viral agent memory API",
+      "Deep Cloudflare Workers, TypeScript, and Next.js builder who actively hires high-velocity young engineers from X and GitHub"
+    ],
+    "links": {
+      "website": "https://supermemory.ai",
+      "github": "https://github.com/supermemoryai/supermemory"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}@supermemory.ai",
+      "maskedEmail": "d•••••a@supermemory.ai",
+      "candidatePatterns": [
+        "{first}@supermemory.ai",
+        "{first}.{last}@supermemory.ai",
+        "{f}{last}@supermemory.ai",
+        "{first}{last}@supermemory.ai",
+        "{first}_{last}@supermemory.ai"
+      ],
+      "publicEmailSource": "Supermemory GitHub / Open-Source Repo",
+      "mxProvider": "Cloudflare Email Routing",
+      "mxValid": true,
+      "spfValid": true,
+      "dmarcPresent": true,
+      "confidenceScore": 86,
+      "verificationTier": "public_confirmed"
+    }
+  },
+  {
+    "id": "maitreya-wagh-bolna",
+    "startupId": "bolna",
+    "name": "Maitreya Wagh",
+    "role": "Co-founder & CEO",
+    "isTechnical": true,
+    "education": [
+      {
+        "institution": "IIT Delhi",
+        "degree": "B.Tech"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "Enterprise AI & Product Teams",
+        "role": "Product & Engineering"
+      }
+    ],
+    "skills": [
+      "Voice AI",
+      "Python",
+      "Product Strategy",
+      "FastAPI",
+      "Conversational AI"
+    ],
+    "domains": [
+      "Voice AI",
+      "Conversational Agents",
+      "Open Source"
+    ],
+    "interests": [
+      "Hinglish & vernacular telephony",
+      "Open-source voice orchestration",
+      "Enterprise call automation"
+    ],
+    "bio": "IIT Delhi alumnus co-founding Bolna to make low-latency, open-source voice AI agents dead simple for Indian and global developers.",
+    "notableHooks": [
+      "Open-sourced Bolna's modular ASR-LLM-TTS orchestration stack on GitHub",
+      "Tackles real Indian telephony accents, interruptions, and multilingual switching"
+    ],
+    "links": {
+      "website": "https://www.bolna.ai",
+      "github": "https://github.com/bolna-ai/bolna"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}@bolna.ai",
+      "maskedEmail": "m•••••a@bolna.ai",
+      "candidatePatterns": [
+        "{first}@bolna.ai",
+        "{first}.{last}@bolna.ai",
+        "{f}{last}@bolna.ai",
+        "{first}{last}@bolna.ai",
+        "{first}_{last}@bolna.ai"
+      ],
+      "publicEmailSource": "Bolna GitHub Repo",
+      "mxProvider": "Google Workspace",
+      "mxValid": true,
+      "spfValid": false,
+      "dmarcPresent": true,
+      "confidenceScore": 88,
+      "verificationTier": "public_confirmed"
+    }
+  },
+  {
+    "id": "prateek-sachan-bolna",
+    "startupId": "bolna",
+    "name": "Prateek Sachan",
+    "role": "Co-founder & CTO",
+    "isTechnical": true,
+    "education": [
+      {
+        "institution": "IIT Delhi",
+        "degree": "B.Tech"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "Backend & AI Engineering",
+        "role": "Lead Systems Engineer"
+      }
+    ],
+    "skills": [
+      "Python",
+      "WebSockets",
+      "FastAPI",
+      "Redis",
+      "TypeScript",
+      "SIP / Telephony"
+    ],
+    "domains": [
+      "Voice AI",
+      "Real-Time Streaming",
+      "Open Source"
+    ],
+    "interests": [
+      "Turn-taking latency",
+      "Streaming audio pipelines",
+      "Reliable voice infrastructure"
+    ],
+    "bio": "CTO of Bolna engineering real-time WebSocket/telephony voice orchestration pipelines for multilingual conversational AI.",
+    "notableHooks": [
+      "Core maintainer of Bolna's open-source real-time voice agent orchestration server",
+      "Optimizes end-to-end turn latency across streaming ASR, LLM, and TTS providers"
+    ],
+    "links": {
+      "website": "https://www.bolna.ai",
+      "github": "https://github.com/bolna-ai/bolna"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}@bolna.ai",
+      "maskedEmail": "p•••••k@bolna.ai",
+      "candidatePatterns": [
+        "{first}@bolna.ai",
+        "{first}.{last}@bolna.ai",
+        "{f}{last}@bolna.ai",
+        "{first}{last}@bolna.ai",
+        "{first}_{last}@bolna.ai"
+      ],
+      "publicEmailSource": "Bolna GitHub Repo",
+      "mxProvider": "Google Workspace",
+      "mxValid": true,
+      "spfValid": false,
+      "dmarcPresent": true,
+      "confidenceScore": 88,
+      "verificationTier": "public_confirmed"
+    }
+  },
+  {
+    "id": "abhishek-nayak-appsmith",
+    "startupId": "appsmith",
+    "name": "Abhishek Nayak",
+    "role": "Co-founder & CEO",
+    "isTechnical": false,
+    "education": [
+      {
+        "institution": "NIT Surathkal (NITK)",
+        "degree": "B.Tech"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "Exotel",
+        "role": "Product & Business"
+      },
+      {
+        "company": "Cred",
+        "role": "Product"
+      }
+    ],
+    "skills": [
+      "Developer Marketing",
+      "Open-Source Community",
+      "Product Strategy",
+      "B2B SaaS"
+    ],
+    "domains": [
+      "Developer Tools",
+      "Low-Code",
+      "Open Source"
+    ],
+    "interests": [
+      "Bottom-up developer adoption",
+      "Open-core business models",
+      "AI internal tools"
+    ],
+    "bio": "NIT Surathkal alumnus and repeat founder leading Appsmith into one of India's most successful global open-source developer platforms.",
+    "notableHooks": [
+      "Scaled Appsmith to 35k+ GitHub stars via transparent open-source community building",
+      "Frequently shares honest lessons on developer GTM and building global dev-tools out of Bengaluru"
+    ],
+    "links": {
+      "website": "https://www.appsmith.com",
+      "github": "https://github.com/appsmithorg/appsmith"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}.{last}@appsmith.com",
+      "maskedEmail": "a•••••k@appsmith.com",
+      "candidatePatterns": [
+        "{first}.{last}@appsmith.com",
+        "{first}@appsmith.com",
+        "{f}{last}@appsmith.com",
+        "{first}{last}@appsmith.com",
+        "{first}_{last}@appsmith.com"
+      ],
+      "mxProvider": "Google Workspace",
+      "mxValid": true,
+      "spfValid": true,
+      "dmarcPresent": true,
+      "confidenceScore": 85,
+      "verificationTier": "mx_pattern_high"
+    }
+  },
+  {
+    "id": "nikhil-nandagopal-appsmith",
+    "startupId": "appsmith",
+    "name": "Nikhil Nandagopal",
+    "role": "Co-founder & Head of Product",
+    "isTechnical": true,
+    "education": [
+      {
+        "institution": "NIT Surathkal (NITK)",
+        "degree": "B.Tech"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "Cure.fit",
+        "role": "Product & Engineering"
+      }
+    ],
+    "skills": [
+      "React",
+      "TypeScript",
+      "Product Design",
+      "JavaScript Runtimes",
+      "Developer UX"
+    ],
+    "domains": [
+      "Developer Tools",
+      "Frontend Architecture",
+      "AI Workflows"
+    ],
+    "interests": [
+      "Browser-side JS evaluation engines",
+      "Clean low-code ergonomics",
+      "Developer-first design"
+    ],
+    "bio": "NITK alumnus and co-founder driving product craft and developer experience at Appsmith.",
+    "notableHooks": [
+      "Designed Appsmith's reactive JavaScript binding and drag-and-drop canvas experience for developers",
+      "Deeply active in open-source developer UX discussions and Discord community feedback loops"
+    ],
+    "links": {
+      "website": "https://www.appsmith.com",
+      "github": "https://github.com/appsmithorg/appsmith"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}.{last}@appsmith.com",
+      "maskedEmail": "n•••••l@appsmith.com",
+      "candidatePatterns": [
+        "{first}.{last}@appsmith.com",
+        "{first}@appsmith.com",
+        "{f}{last}@appsmith.com",
+        "{first}{last}@appsmith.com",
+        "{first}_{last}@appsmith.com"
+      ],
+      "mxProvider": "Google Workspace",
+      "mxValid": true,
+      "spfValid": true,
+      "dmarcPresent": true,
+      "confidenceScore": 85,
+      "verificationTier": "mx_pattern_high"
+    }
+  },
+  {
+    "id": "arpit-mohan-appsmith",
+    "startupId": "appsmith",
+    "name": "Arpit Mohan",
+    "role": "Co-founder & CTO",
+    "isTechnical": true,
+    "education": [
+      {
+        "institution": "IIT Roorkee",
+        "degree": "B.Tech"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "Zoomcar",
+        "role": "VP of Engineering"
+      },
+      {
+        "company": "CloudInfra & SaaS",
+        "role": "Founder / Architect"
+      }
+    ],
+    "skills": [
+      "Java",
+      "Distributed Systems",
+      "Kubernetes",
+      "Docker",
+      "Security",
+      "Open Source"
+    ],
+    "domains": [
+      "Developer Tools",
+      "Cloud Self-Hosting",
+      "Enterprise Architecture"
+    ],
+    "interests": [
+      "Self-hosted Kubernetes reliability",
+      "Enterprise SSO & governance",
+      "High-bar engineering culture"
+    ],
+    "bio": "IIT Roorkee alumnus and Appsmith CTO overseeing backend architecture, self-hosted Kubernetes deployments, and global open-source engineering.",
+    "notableHooks": [
+      "Architected Appsmith's self-hostable Docker/Kubernetes deployment engine used by thousands of companies",
+      "Writes openly about scaling remote-first engineering organizations from India"
+    ],
+    "links": {
+      "website": "https://www.appsmith.com",
+      "github": "https://github.com/appsmithorg/appsmith"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}.{last}@appsmith.com",
+      "maskedEmail": "a•••••n@appsmith.com",
+      "candidatePatterns": [
+        "{first}.{last}@appsmith.com",
+        "{first}@appsmith.com",
+        "{f}{last}@appsmith.com",
+        "{first}{last}@appsmith.com",
+        "{first}_{last}@appsmith.com"
+      ],
+      "mxProvider": "Google Workspace",
+      "mxValid": true,
+      "spfValid": true,
+      "dmarcPresent": true,
+      "confidenceScore": 85,
+      "verificationTier": "mx_pattern_high"
+    }
+  },
+  {
+    "id": "navaneeth-pk-tooljet",
+    "startupId": "tooljet",
+    "name": "Navaneeth PK",
+    "role": "Founder & CEO",
+    "isTechnical": true,
+    "education": [
+      {
+        "institution": "Government Engineering College, Thrissur",
+        "degree": "B.Tech",
+        "field": "Computer Science"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "Mobme / Tech Startups",
+        "role": "Full-Stack Software Engineer"
+      }
+    ],
+    "skills": [
+      "TypeScript",
+      "React",
+      "NestJS",
+      "Node.js",
+      "PostgreSQL",
+      "Open Source"
+    ],
+    "domains": [
+      "Developer Tools",
+      "Low-Code",
+      "AI App Builder"
+    ],
+    "interests": [
+      "Full-stack TypeScript monorepos",
+      "Open-source community velocity",
+      "AI-assisted internal tools"
+    ],
+    "bio": "Self-driven engineer-founder who wrote the first lines of ToolJet in React and NestJS and grew it to 34k+ GitHub stars backed by Microsoft M12 and Nexus.",
+    "notableHooks": [
+      "Bootstrapped ToolJet's initial open-source release solo before raising from Microsoft M12 and Nexus",
+      "Built the entire platform on a clean full-stack TypeScript (React + NestJS + PostgreSQL) architecture"
+    ],
+    "links": {
+      "website": "https://www.tooljet.com",
+      "github": "https://github.com/ToolJet/ToolJet"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}.{last}@tooljet.com",
+      "maskedEmail": "n•••••k@tooljet.com",
+      "candidatePatterns": [
+        "{first}.{last}@tooljet.com",
+        "{first}@tooljet.com",
+        "{f}{last}@tooljet.com",
+        "{first}{last}@tooljet.com",
+        "{first}_{last}@tooljet.com"
+      ],
+      "publicEmailSource": "ToolJet GitHub / Maintainer Profile",
+      "mxProvider": "Google Workspace",
+      "mxValid": true,
+      "spfValid": true,
+      "dmarcPresent": true,
+      "confidenceScore": 96,
+      "verificationTier": "public_confirmed"
+    }
+  },
+  {
+    "id": "liyas-thomas-hoppscotch",
+    "startupId": "hoppscotch",
+    "name": "Liyas Thomas",
+    "role": "Founder & CEO",
+    "isTechnical": true,
+    "education": [
+      {
+        "institution": "APJ Abdul Kalam Technological University (Kerala)",
+        "degree": "B.Tech",
+        "field": "Computer Science"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "Open Source Maintainer",
+        "role": "Creator of Hoppscotch (formerly Postwoman)"
+      }
+    ],
+    "skills": [
+      "TypeScript",
+      "Vue",
+      "Frontend Performance",
+      "Rust",
+      "Tauri",
+      "Design Systems",
+      "Open Source"
+    ],
+    "domains": [
+      "Developer Tools",
+      "API Testing",
+      "Open Source"
+    ],
+    "interests": [
+      "Minimalist fast UI craft",
+      "Keyboard-driven developer tools",
+      "Local-first apps"
+    ],
+    "bio": "Creator of Hoppscotch — started as a lightweight side project in Kerala and grew into a 65k+ GitHub star open-source API platform used globally.",
+    "notableHooks": [
+      "Created Hoppscotch (originally Postwoman) to fix slow, bloated API testing clients with sub-second web performance",
+      "Championed minimalist developer UI craftsmanship and native Rust/Tauri desktop tooling"
+    ],
+    "links": {
+      "website": "https://hoppscotch.io",
+      "github": "https://github.com/hoppscotch/hoppscotch"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}@hoppscotch.io",
+      "maskedEmail": "l•••s@hoppscotch.io",
+      "candidatePatterns": [
+        "{first}@hoppscotch.io",
+        "{first}.{last}@hoppscotch.io",
+        "{f}{last}@hoppscotch.io",
+        "{first}{last}@hoppscotch.io",
+        "{first}_{last}@hoppscotch.io"
+      ],
+      "publicEmailSource": "Hoppscotch GitHub Repo",
+      "mxProvider": "Google Workspace",
+      "mxValid": true,
+      "spfValid": true,
+      "dmarcPresent": true,
+      "confidenceScore": 96,
+      "verificationTier": "public_confirmed"
+    }
+  },
+  {
+    "id": "sachin-jain-requestly",
+    "startupId": "requestly",
+    "name": "Sachin Jain",
+    "role": "Founder & CEO",
+    "isTechnical": true,
+    "education": [
+      {
+        "institution": "IIT Roorkee",
+        "degree": "B.Tech",
+        "field": "Computer Science"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "Adobe",
+        "role": "Senior Software Engineer"
+      },
+      {
+        "company": "Yatra",
+        "role": "Software Engineer"
+      }
+    ],
+    "skills": [
+      "TypeScript",
+      "React",
+      "Chrome Extensions",
+      "Node.js",
+      "HTTP Proxying",
+      "Developer UX"
+    ],
+    "domains": [
+      "Developer Tools",
+      "API Mocking",
+      "Frontend Debugging"
+    ],
+    "interests": [
+      "Product-led developer growth",
+      "Browser networking internals",
+      "Open-source side projects"
+    ],
+    "bio": "IIT Roorkee CS alumnus and ex-Adobe engineer who grew Requestly from a Chrome extension side project into a YC W22 developer platform used by 200k+ engineers.",
+    "notableHooks": [
+      "Turned a weekend Chrome extension solving frontend staging pain into a YC W22 + Peak XV Surge devtool",
+      "Deeply passionate about clean frontend developer workflows and open-source adoption"
+    ],
+    "links": {
+      "website": "https://requestly.com",
+      "github": "https://github.com/requestly/requestly"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}@requestly.com",
+      "maskedEmail": "s••••n@requestly.com",
+      "candidatePatterns": [
+        "{first}@requestly.com",
+        "{first}.{last}@requestly.com",
+        "{f}{last}@requestly.com",
+        "{first}{last}@requestly.com",
+        "{first}_{last}@requestly.com"
+      ],
+      "publicEmailSource": "Requestly GitHub / YC Launch",
+      "mxProvider": "Google Workspace",
+      "mxValid": true,
+      "spfValid": true,
+      "dmarcPresent": true,
+      "confidenceScore": 96,
+      "verificationTier": "public_confirmed"
+    }
+  },
+  {
+    "id": "neha-gupta-keploy",
+    "startupId": "keploy",
+    "name": "Neha Gupta",
+    "role": "Co-founder & CEO",
+    "isTechnical": true,
+    "education": [
+      {
+        "institution": "Guru Gobind Singh Indraprastha University (GGSIPU)",
+        "degree": "B.Tech",
+        "field": "Computer Science"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "Amazon",
+        "role": "Software Development Engineer"
+      },
+      {
+        "company": "Cloud Native Community",
+        "role": "CNCF Ambassador / Maintainer"
+      }
+    ],
+    "skills": [
+      "Go",
+      "Kubernetes",
+      "DevTools",
+      "Developer Community",
+      "Product Strategy"
+    ],
+    "domains": [
+      "Automated Testing",
+      "Developer Tools",
+      "Open Source"
+    ],
+    "interests": [
+      "Zero-effort API testing",
+      "Student & OSS contributor mentorship",
+      "AI test automation"
+    ],
+    "bio": "Ex-Amazon engineer and co-founder of Keploy leading an open-source eBPF and AI test-generation platform with a thriving Indian developer community.",
+    "notableHooks": [
+      "Built one of India's most active GSoC and open-source developer communities around Keploy",
+      "Tackles real backend testing friction by auto-recording API and DB traffic via eBPF"
+    ],
+    "links": {
+      "website": "https://keploy.io",
+      "twitter": "https://twitter.com/know_neha",
+      "github": "https://github.com/keploy/keploy"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}@keploy.io",
+      "maskedEmail": "n••a@keploy.io",
+      "candidatePatterns": [
+        "{first}@keploy.io",
+        "{first}.{last}@keploy.io",
+        "{f}{last}@keploy.io",
+        "{first}{last}@keploy.io",
+        "{first}_{last}@keploy.io"
+      ],
+      "publicEmailSource": "Keploy GitHub / Community Docs",
+      "mxProvider": "Google Workspace",
+      "mxValid": true,
+      "spfValid": true,
+      "dmarcPresent": true,
+      "confidenceScore": 96,
+      "verificationTier": "public_confirmed"
+    }
+  },
+  {
+    "id": "shubham-jain-keploy",
+    "startupId": "keploy",
+    "name": "Shubham Jain",
+    "role": "Co-founder & CTO",
+    "isTechnical": true,
+    "education": [
+      {
+        "institution": "Delhi Technological University (DTU)",
+        "degree": "B.Tech"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "Amazon",
+        "role": "Software Engineer"
+      }
+    ],
+    "skills": [
+      "Go",
+      "Linux eBPF",
+      "Docker",
+      "Kubernetes",
+      "TypeScript",
+      "Systems Programming"
+    ],
+    "domains": [
+      "eBPF",
+      "Automated Testing",
+      "Systems Engineering"
+    ],
+    "interests": [
+      "Kernel-level traffic capture",
+      "Deterministic replay mocks",
+      "AI-generated unit tests"
+    ],
+    "bio": "Ex-Amazon engineer and Keploy CTO architecting Linux eBPF network-capture and AI test-generation engines.",
+    "notableHooks": [
+      "Engineered Keploy's language-agnostic eBPF capture proxy so teams generate API tests without SDK instrumentation",
+      "Leads deep systems engineering in Go alongside modern AI test-agent workflows"
+    ],
+    "links": {
+      "website": "https://keploy.io",
+      "twitter": "https://twitter.com/slayerjain",
+      "github": "https://github.com/keploy/keploy"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}@keploy.io",
+      "maskedEmail": "s•••••m@keploy.io",
+      "candidatePatterns": [
+        "{first}@keploy.io",
+        "{first}.{last}@keploy.io",
+        "{f}{last}@keploy.io",
+        "{first}{last}@keploy.io",
+        "{first}_{last}@keploy.io"
+      ],
+      "publicEmailSource": "Keploy GitHub Repo",
+      "mxProvider": "Google Workspace",
+      "mxValid": true,
+      "spfValid": true,
+      "dmarcPresent": true,
+      "confidenceScore": 96,
+      "verificationTier": "public_confirmed"
+    }
+  },
+  {
+    "id": "pranay-prateek-signoz",
+    "startupId": "signoz",
+    "name": "Pranay Prateek",
+    "role": "Co-founder & CEO",
+    "isTechnical": true,
+    "education": [
+      {
+        "institution": "IIT Madras",
+        "degree": "B.Tech"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "Microsoft",
+        "role": "Product / Engineering"
+      }
+    ],
+    "skills": [
+      "OpenTelemetry",
+      "Developer Marketing",
+      "Product Strategy",
+      "ClickHouse",
+      "Open Source"
+    ],
+    "domains": [
+      "Observability",
+      "Developer Tools",
+      "Open Source"
+    ],
+    "interests": [
+      "Open-source Datadog alternatives",
+      "Developer content marketing",
+      "High-scale telemetry UX"
+    ],
+    "bio": "IIT Madras alumnus co-founding SigNoz (YC W21) to make OpenTelemetry-native observability accessible and affordable for engineering teams worldwide.",
+    "notableHooks": [
+      "Scaled SigNoz to 20k+ GitHub stars and a thriving global Slack community post-YC W21",
+      "Writes transparent technical posts on why ClickHouse outperforms legacy observability storage"
+    ],
+    "links": {
+      "website": "https://signoz.io",
+      "twitter": "https://x.com/pranayprateek",
+      "github": "https://github.com/SigNoz/signoz"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}@signoz.io",
+      "maskedEmail": "p••••y@signoz.io",
+      "candidatePatterns": [
+        "{first}@signoz.io",
+        "{first}.{last}@signoz.io",
+        "{f}{last}@signoz.io",
+        "{first}{last}@signoz.io",
+        "{first}_{last}@signoz.io"
+      ],
+      "publicEmailSource": "SigNoz GitHub / Community",
+      "mxProvider": "Google Workspace",
+      "mxValid": true,
+      "spfValid": true,
+      "dmarcPresent": true,
+      "confidenceScore": 96,
+      "verificationTier": "public_confirmed"
+    }
+  },
+  {
+    "id": "ankit-nayan-signoz",
+    "startupId": "signoz",
+    "name": "Ankit Nayan",
+    "role": "Co-founder & CTO",
+    "isTechnical": true,
+    "education": [
+      {
+        "institution": "IIT Madras",
+        "degree": "B.Tech"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "SocialCops (Atlan)",
+        "role": "Engineering Lead"
+      }
+    ],
+    "skills": [
+      "Go",
+      "ClickHouse",
+      "TypeScript",
+      "React",
+      "OpenTelemetry",
+      "Kubernetes"
+    ],
+    "domains": [
+      "Observability",
+      "Distributed Systems",
+      "Data Visualization"
+    ],
+    "interests": [
+      "ClickHouse query optimization",
+      "Fast trace flamegraphs",
+      "OpenTelemetry pipelines"
+    ],
+    "bio": "IIT Madras alumnus and SigNoz CTO building OpenTelemetry ingestion pipelines, ClickHouse query engines, and fast observability dashboards.",
+    "notableHooks": [
+      "Architected SigNoz's unified metrics, traces, and logs backend on Go + ClickHouse",
+      "Open-source maintainer deeply invested in high-performance observability UX"
+    ],
+    "links": {
+      "website": "https://signoz.io",
+      "twitter": "https://x.com/ankitnayan_",
+      "github": "https://github.com/SigNoz/signoz"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}@signoz.io",
+      "maskedEmail": "a•••t@signoz.io",
+      "candidatePatterns": [
+        "{first}@signoz.io",
+        "{first}.{last}@signoz.io",
+        "{f}{last}@signoz.io",
+        "{first}{last}@signoz.io",
+        "{first}_{last}@signoz.io"
+      ],
+      "publicEmailSource": "SigNoz GitHub Repo",
+      "mxProvider": "Google Workspace",
+      "mxValid": true,
+      "spfValid": true,
+      "dmarcPresent": true,
+      "confidenceScore": 96,
+      "verificationTier": "public_confirmed"
+    }
+  },
+  {
+    "id": "mohit-kumar-ultrahuman",
+    "startupId": "ultrahuman",
+    "name": "Mohit Kumar",
+    "role": "Co-founder & CEO",
+    "isTechnical": false,
+    "education": [
+      {
+        "institution": "IIIT Allahabad",
+        "degree": "B.Tech"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "Runnr (Acquired by Zomato)",
+        "role": "Co-founder & CEO"
+      }
+    ],
+    "skills": [
+      "Consumer Hardware",
+      "Product Craft",
+      "Global GTM",
+      "Design Thinking",
+      "HealthTech"
+    ],
+    "domains": [
+      "Consumer AI",
+      "Wearables",
+      "Preventive Health"
+    ],
+    "interests": [
+      "Apple-level hardware+software craft from India",
+      "Metabolic biomarkers",
+      "Preventive longevity"
+    ],
+    "bio": "Repeat founder (ex-Runnr/Zomato) building Ultrahuman into a globally celebrated consumer health hardware + AI platform out of Bengaluru.",
+    "notableHooks": [
+      "Proved a Bengaluru consumer hardware + AI team can compete globally against Oura and Whoop",
+      "Obsesses over minimalist UI craft, speed, and modular PowerPlugs health apps"
+    ],
+    "links": {
+      "website": "https://www.ultrahuman.com"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}.{last}@ultrahuman.com",
+      "maskedEmail": "m•••••r@ultrahuman.com",
+      "candidatePatterns": [
+        "{first}.{last}@ultrahuman.com",
+        "{first}@ultrahuman.com",
+        "{f}{last}@ultrahuman.com",
+        "{first}{last}@ultrahuman.com",
+        "{first}_{last}@ultrahuman.com"
+      ],
+      "mxProvider": "Google Workspace",
+      "mxValid": true,
+      "spfValid": true,
+      "dmarcPresent": true,
+      "confidenceScore": 85,
+      "verificationTier": "mx_pattern_high"
+    }
+  },
+  {
+    "id": "vatsal-singhal-ultrahuman",
+    "startupId": "ultrahuman",
+    "name": "Vatsal Singhal",
+    "role": "Co-founder & CTO",
+    "isTechnical": true,
+    "education": [
+      {
+        "institution": "IIT Dhanbad (ISM)",
+        "degree": "B.Tech"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "Runnr (Acquired by Zomato)",
+        "role": "Co-founder & CTO"
+      }
+    ],
+    "skills": [
+      "Full-Stack Systems",
+      "Mobile Engineering",
+      "Python",
+      "TypeScript",
+      "IoT / Firmware Sync"
+    ],
+    "domains": [
+      "Consumer AI",
+      "Wearables",
+      "Cloud & Mobile Systems"
+    ],
+    "interests": [
+      "Low-latency BLE sensor telemetry",
+      "Personalized biometric AI",
+      "High-craft mobile apps"
+    ],
+    "bio": "Repeat CTO (ex-Runnr) leading Ultrahuman's software, biometric data pipelines, and consumer AI architecture.",
+    "notableHooks": [
+      "Co-built both Runnr and Ultrahuman's end-to-end engineering stack across mobile, firmware sync, and cloud AI",
+      "Leads Bengaluru engineering teams shipping consumer-grade health intelligence globally"
+    ],
+    "links": {
+      "website": "https://www.ultrahuman.com"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}.{last}@ultrahuman.com",
+      "maskedEmail": "v•••••l@ultrahuman.com",
+      "candidatePatterns": [
+        "{first}.{last}@ultrahuman.com",
+        "{first}@ultrahuman.com",
+        "{f}{last}@ultrahuman.com",
+        "{first}{last}@ultrahuman.com",
+        "{first}_{last}@ultrahuman.com"
+      ],
+      "mxProvider": "Google Workspace",
+      "mxValid": true,
+      "spfValid": true,
+      "dmarcPresent": true,
+      "confidenceScore": 85,
+      "verificationTier": "mx_pattern_high"
+    }
+  },
+  {
+    "id": "lal-chand-bisu-kukufm",
+    "startupId": "kuku-fm",
+    "name": "Lal Chand Bisu",
+    "role": "Co-founder & CEO",
+    "isTechnical": true,
+    "education": [
+      {
+        "institution": "IIT Jodhpur",
+        "degree": "B.Tech"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "EasyPrep (Acquired by Toppr)",
+        "role": "Co-founder"
+      }
+    ],
+    "skills": [
+      "Consumer Distribution",
+      "Growth Engineering",
+      "Product Strategy",
+      "Vernacular Media"
+    ],
+    "domains": [
+      "Consumer AI",
+      "Vernacular Media",
+      "Bharat Subscriptions"
+    ],
+    "interests": [
+      "AI-assisted storytelling production",
+      "Bharat subscription monetization",
+      "Retention loops"
+    ],
+    "bio": "IIT Jodhpur alumnus and repeat founder scaling Kuku FM into India's largest vernacular audio & micro-drama subscription platform.",
+    "notableHooks": [
+      "Cracked paid consumer subscriptions in Bharat where most apps struggled with ad-only monetization",
+      "Actively integrating generative audio and AI story production into Kuku FM and Kuku TV"
+    ],
+    "links": {
+      "website": "https://kukufm.com"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}.{last}@kukufm.com",
+      "maskedEmail": "l•••••u@kukufm.com",
+      "candidatePatterns": [
+        "{first}.{last}@kukufm.com",
+        "{first}@kukufm.com",
+        "{f}{last}@kukufm.com",
+        "{first}{last}@kukufm.com",
+        "{first}_{last}@kukufm.com"
+      ],
+      "mxProvider": "Google Workspace",
+      "mxValid": true,
+      "spfValid": true,
+      "dmarcPresent": true,
+      "confidenceScore": 85,
+      "verificationTier": "mx_pattern_high"
+    }
+  },
+  {
+    "id": "vikas-goyal-kukufm",
+    "startupId": "kuku-fm",
+    "name": "Vikas Goyal",
+    "role": "Co-founder & CTO",
+    "isTechnical": true,
+    "education": [
+      {
+        "institution": "IIT Jodhpur",
+        "degree": "B.Tech"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "EasyPrep (Acquired by Toppr)",
+        "role": "Co-founder"
+      }
+    ],
+    "skills": [
+      "Python",
+      "Django",
+      "PostgreSQL",
+      "Redis",
+      "Recommendation Systems",
+      "AWS"
+    ],
+    "domains": [
+      "Consumer Media",
+      "Recommendation Systems",
+      "Scalable Backend"
+    ],
+    "interests": [
+      "High-scale media streaming",
+      "Personalized feed ranking",
+      "GenAI content workflows"
+    ],
+    "bio": "IIT Jodhpur alumnus and Kuku FM CTO overseeing media streaming infrastructure, personalization systems, and AI content tooling.",
+    "notableHooks": [
+      "Built Kuku FM's consumer platform handling millions of concurrent Indian vernacular listeners",
+      "Focuses on pragmatic, high-ROI engineering and rapid experimentation"
+    ],
+    "links": {
+      "website": "https://kukufm.com"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}.{last}@kukufm.com",
+      "maskedEmail": "v•••••l@kukufm.com",
+      "candidatePatterns": [
+        "{first}.{last}@kukufm.com",
+        "{first}@kukufm.com",
+        "{f}{last}@kukufm.com",
+        "{first}{last}@kukufm.com",
+        "{first}_{last}@kukufm.com"
+      ],
+      "mxProvider": "Google Workspace",
+      "mxValid": true,
+      "spfValid": true,
+      "dmarcPresent": true,
+      "confidenceScore": 85,
+      "verificationTier": "mx_pattern_high"
+    }
+  },
+  {
+    "id": "rohit-choudhary-seekho",
+    "startupId": "seekho",
+    "name": "Rohit Choudhary",
+    "role": "Co-founder & CEO",
+    "isTechnical": true,
+    "education": [
+      {
+        "institution": "IIT Delhi",
+        "degree": "B.Tech"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "Consumer & Growth Startups",
+        "role": "Founder / Product"
+      }
+    ],
+    "skills": [
+      "Consumer Growth",
+      "Product Strategy",
+      "Retention Experiments",
+      "Edutainment"
+    ],
+    "domains": [
+      "Consumer AI",
+      "Edutainment",
+      "Bharat Distribution"
+    ],
+    "interests": [
+      "Short-form vernacular learning",
+      "AI personalization",
+      "High-velocity consumer growth"
+    ],
+    "bio": "IIT Delhi alumnus co-founding Seekho to build India's fastest-growing bite-sized vernacular learning subscription app backed by Lightspeed and Elevation.",
+    "notableHooks": [
+      "Cracked strong paid consumer retention on short-form practical Indian learning videos",
+      "Runs a disciplined, experiment-driven product culture backed by Lightspeed & Elevation"
+    ],
+    "links": {
+      "website": "https://seekho.in"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}.{last}@seekho.in",
+      "maskedEmail": "r•••••y@seekho.in",
+      "candidatePatterns": [
+        "{first}.{last}@seekho.in",
+        "{first}@seekho.in",
+        "{f}{last}@seekho.in",
+        "{first}{last}@seekho.in",
+        "{first}_{last}@seekho.in"
+      ],
+      "mxProvider": "Google Workspace",
+      "mxValid": true,
+      "spfValid": true,
+      "dmarcPresent": false,
+      "confidenceScore": 77,
+      "verificationTier": "mx_pattern_high"
+    }
+  },
+  {
+    "id": "keertay-agarwal-seekho",
+    "startupId": "seekho",
+    "name": "Keertay Agarwal",
+    "role": "Co-founder & CTO",
+    "isTechnical": true,
+    "education": [
+      {
+        "institution": "IIT Delhi",
+        "degree": "B.Tech"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "Tech & Product Engineering",
+        "role": "Software Engineer"
+      }
+    ],
+    "skills": [
+      "TypeScript",
+      "React",
+      "Python",
+      "Node.js",
+      "PostgreSQL",
+      "Recommendation Systems"
+    ],
+    "domains": [
+      "Consumer AI",
+      "Mobile & Web Engineering",
+      "Personalization"
+    ],
+    "interests": [
+      "Feed ranking algorithms",
+      "Rapid A/B testing infrastructure",
+      "AI content curation"
+    ],
+    "bio": "IIT Delhi alumnus and Seekho CTO scaling Seekho's personalized mobile learning experience and experimentation engine.",
+    "notableHooks": [
+      "Built Seekho's consumer app architecture serving millions of Indian micro-learners with high retention",
+      "Leverages AI personalization to match practical skill playlists to individual learners"
+    ],
+    "links": {
+      "website": "https://seekho.in"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}.{last}@seekho.in",
+      "maskedEmail": "k•••••l@seekho.in",
+      "candidatePatterns": [
+        "{first}.{last}@seekho.in",
+        "{first}@seekho.in",
+        "{f}{last}@seekho.in",
+        "{first}{last}@seekho.in",
+        "{first}_{last}@seekho.in"
+      ],
+      "mxProvider": "Google Workspace",
+      "mxValid": true,
+      "spfValid": true,
+      "dmarcPresent": false,
+      "confidenceScore": 77,
+      "verificationTier": "mx_pattern_high"
+    }
+  },
+  {
+    "id": "sanidhya-narain-dashtoon",
+    "startupId": "dashtoon",
+    "name": "Sanidhya Narain",
+    "role": "Co-founder & CEO",
+    "isTechnical": true,
+    "education": [
+      {
+        "institution": "IIT Kanpur",
+        "degree": "B.Tech"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "Pocket FM",
+        "role": "Head of Content / Product Leadership"
+      }
+    ],
+    "skills": [
+      "Consumer Entertainment",
+      "Generative AI Product",
+      "Creator Tools",
+      "Growth"
+    ],
+    "domains": [
+      "Consumer AI",
+      "Generative Media",
+      "Creator Tools"
+    ],
+    "interests": [
+      "AI-native storytelling studios",
+      "Global webtoon distribution",
+      "Character consistency in GenAI"
+    ],
+    "bio": "IIT Kanpur alumnus and former Pocket FM leader co-founding Dashtoon to merge character-consistent generative AI with global digital comics.",
+    "notableHooks": [
+      "Combined consumer storytelling monetization lessons from Pocket FM with generative visual AI",
+      "Built Dashtoon Studio empowering creators to turn scripts into visual webtoons in a fraction of studio time"
+    ],
+    "links": {
+      "website": "https://dashtoon.com"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}@dashtoon.com",
+      "maskedEmail": "s•••••a@dashtoon.com",
+      "candidatePatterns": [
+        "{first}@dashtoon.com",
+        "{first}.{last}@dashtoon.com",
+        "{f}{last}@dashtoon.com",
+        "{first}{last}@dashtoon.com",
+        "{first}_{last}@dashtoon.com"
+      ],
+      "mxProvider": "Google Workspace",
+      "mxValid": true,
+      "spfValid": true,
+      "dmarcPresent": true,
+      "confidenceScore": 85,
+      "verificationTier": "mx_pattern_high"
+    }
+  },
+  {
+    "id": "soumyadeep-mukherjee-dashtoon",
+    "startupId": "dashtoon",
+    "name": "Soumyadeep Mukherjee",
+    "role": "Co-founder & CTO",
+    "isTechnical": true,
+    "education": [
+      {
+        "institution": "IIT Kharagpur",
+        "degree": "B.Tech"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "Pocket FM",
+        "role": "Engineering Leadership"
+      }
+    ],
+    "skills": [
+      "Python",
+      "PyTorch",
+      "Diffusion Models",
+      "TypeScript",
+      "Next.js",
+      "PostgreSQL"
+    ],
+    "domains": [
+      "Generative Media",
+      "Multimodal AI",
+      "Creative Web Tools"
+    ],
+    "interests": [
+      "Consistent character generation",
+      "Canvas-based creative web apps",
+      "GPU inference optimization"
+    ],
+    "bio": "IIT Kharagpur alumnus and Dashtoon CTO leading diffusion-model research and browser-based creative studio engineering.",
+    "notableHooks": [
+      "Engineered custom diffusion workflows solving visual character consistency across comic panels",
+      "Ships complex creative web tooling in TypeScript/Next.js backed by custom GPU pipelines"
+    ],
+    "links": {
+      "website": "https://dashtoon.com"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}@dashtoon.com",
+      "maskedEmail": "s•••••p@dashtoon.com",
+      "candidatePatterns": [
+        "{first}@dashtoon.com",
+        "{first}.{last}@dashtoon.com",
+        "{f}{last}@dashtoon.com",
+        "{first}{last}@dashtoon.com",
+        "{first}_{last}@dashtoon.com"
+      ],
+      "mxProvider": "Google Workspace",
+      "mxValid": true,
+      "spfValid": true,
+      "dmarcPresent": true,
+      "confidenceScore": 85,
+      "verificationTier": "mx_pattern_high"
+    }
+  },
+  {
+    "id": "suvrat-bhooshan-ganai",
+    "startupId": "gan-ai",
+    "name": "Suvrat Bhooshan",
+    "role": "Founder & CEO",
+    "isTechnical": true,
+    "education": [
+      {
+        "institution": "MIT",
+        "degree": "B.S."
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "AI Video & Consumer Tech",
+        "role": "Founder"
+      }
+    ],
+    "skills": [
+      "Python",
+      "PyTorch",
+      "Generative Video",
+      "Voice AI",
+      "Product Strategy"
+    ],
+    "domains": [
+      "Consumer AI",
+      "Generative Video",
+      "Marketing Tech"
+    ],
+    "interests": [
+      "Hyper-realistic lip sync",
+      "Voice cloning",
+      "Personalized video at consumer scale"
+    ],
+    "bio": "MIT alumnus building Gan.ai out of Delhi NCR to let consumer brands and creators generate millions of lip-synced personalized videos from one recording.",
+    "notableHooks": [
+      "Built realistic lip-sync and voice personalization models deployed in viral Indian celebrity and brand campaigns",
+      "Backed by Peak XV Surge with an engineering-heavy team tackling real-time video synthesis"
+    ],
+    "links": {
+      "website": "https://gan.ai"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}@gan.ai",
+      "maskedEmail": "s••••t@gan.ai",
+      "candidatePatterns": [
+        "{first}@gan.ai",
+        "{first}.{last}@gan.ai",
+        "{f}{last}@gan.ai",
+        "{first}{last}@gan.ai",
+        "{first}_{last}@gan.ai"
+      ],
+      "mxProvider": "Google Workspace",
+      "mxValid": true,
+      "spfValid": false,
+      "dmarcPresent": true,
+      "confidenceScore": 75,
+      "verificationTier": "mx_pattern_high"
+    }
+  },
+  {
+    "id": "akash-bhadange-peerlist",
+    "startupId": "peerlist",
+    "name": "Akash Bhadange",
+    "role": "Co-founder & CEO",
+    "isTechnical": true,
+    "education": [
+      {
+        "institution": "Savitribai Phule Pune University",
+        "degree": "B.E.",
+        "field": "Computer Engineering"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "Design & Frontend Engineering",
+        "role": "Founding Design Engineer"
+      }
+    ],
+    "skills": [
+      "Product Design",
+      "TypeScript",
+      "Next.js",
+      "Tailwind CSS",
+      "Design Systems",
+      "Community Growth"
+    ],
+    "domains": [
+      "Career & Hiring Tech",
+      "Proof-of-Work Network",
+      "Builder Community"
+    ],
+    "interests": [
+      "Design engineering craft",
+      "Proof-of-work over resumes",
+      "Building in public"
+    ],
+    "bio": "Design-engineer founder building Peerlist from Pune into the go-to proof-of-work network and weekly launchpad for tech builders.",
+    "notableHooks": [
+      "Champions radical proof-of-work hiring — verified GitHub, launched side projects, and weekly Peerlist Launchpad",
+      "Obsesses over crisp micro-interactions, typography, and shipping product updates publicly on X"
+    ],
+    "links": {
+      "website": "https://peerlist.io"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}@peerlist.io",
+      "maskedEmail": "a•••h@peerlist.io",
+      "candidatePatterns": [
+        "{first}@peerlist.io",
+        "{first}.{last}@peerlist.io",
+        "{f}{last}@peerlist.io",
+        "{first}{last}@peerlist.io",
+        "{first}_{last}@peerlist.io"
+      ],
+      "publicEmailSource": "Peerlist Public Profile / Launchpad",
+      "mxProvider": "Google Workspace",
+      "mxValid": true,
+      "spfValid": true,
+      "dmarcPresent": true,
+      "confidenceScore": 96,
+      "verificationTier": "public_confirmed"
+    }
+  },
+  {
+    "id": "yogini-bende-peerlist",
+    "startupId": "peerlist",
+    "name": "Yogini Bende",
+    "role": "Co-founder & CTO",
+    "isTechnical": true,
+    "education": [
+      {
+        "institution": "Savitribai Phule Pune University",
+        "degree": "B.E.",
+        "field": "Computer Engineering"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "Full-Stack Product Engineering",
+        "role": "Senior Full-Stack Engineer"
+      }
+    ],
+    "skills": [
+      "TypeScript",
+      "Next.js",
+      "React",
+      "Node.js",
+      "PostgreSQL",
+      "Redis",
+      "Tailwind CSS"
+    ],
+    "domains": [
+      "Career & Hiring Tech",
+      "Full-Stack Engineering",
+      "Developer Communities"
+    ],
+    "interests": [
+      "Clean Next.js architecture",
+      "High-trust tech hiring",
+      "Lean high-output engineering teams"
+    ],
+    "bio": "Co-founder & CTO of Peerlist leading full-stack Next.js/Node.js engineering and platform integrations powering proof-of-work developer profiles.",
+    "notableHooks": [
+      "Built Peerlist's verified GitHub, Dribbble, and Launchpad platform with a remarkably lean, fast engineering team",
+      "Regularly writes candid engineering & startup lessons on X and Peerlist"
+    ],
+    "links": {
+      "website": "https://peerlist.io"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}@peerlist.io",
+      "maskedEmail": "y••••i@peerlist.io",
+      "candidatePatterns": [
+        "{first}@peerlist.io",
+        "{first}.{last}@peerlist.io",
+        "{f}{last}@peerlist.io",
+        "{first}{last}@peerlist.io",
+        "{first}_{last}@peerlist.io"
+      ],
+      "publicEmailSource": "Peerlist Public Profile",
+      "mxProvider": "Google Workspace",
+      "mxValid": true,
+      "spfValid": true,
+      "dmarcPresent": true,
+      "confidenceScore": 96,
+      "verificationTier": "public_confirmed"
+    }
+  },
+  {
+    "id": "ankit-agarwal-topmate",
+    "startupId": "topmate",
+    "name": "Ankit Agarwal",
+    "role": "Co-founder & CEO",
+    "isTechnical": true,
+    "education": [
+      {
+        "institution": "IIT Delhi",
+        "degree": "B.Tech"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "Zomato",
+        "role": "Product & Growth"
+      }
+    ],
+    "skills": [
+      "Consumer Distribution",
+      "Viral Growth Loops",
+      "Product Strategy",
+      "Creator Economy"
+    ],
+    "domains": [
+      "Career & Hiring Tech",
+      "Creator Economy",
+      "Consumer Platforms"
+    ],
+    "interests": [
+      "Organic LinkedIn/X viral loops",
+      "Career mentorship monetization",
+      "Consumer AI storefronts"
+    ],
+    "bio": "IIT Delhi alumnus and ex-Zomato operator co-founding Topmate into a viral global platform for career mentorship and expert monetization.",
+    "notableHooks": [
+      "Engineered Topmate's iconic organic distribution loops (wrapped cards, milestone badges) across LinkedIn and X",
+      "Scaled to 500k+ mentors and experts with a lean, distribution-first team"
+    ],
+    "links": {
+      "website": "https://topmate.io"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}@topmate.io",
+      "maskedEmail": "a•••t@topmate.io",
+      "candidatePatterns": [
+        "{first}@topmate.io",
+        "{first}.{last}@topmate.io",
+        "{f}{last}@topmate.io",
+        "{first}{last}@topmate.io",
+        "{first}_{last}@topmate.io"
+      ],
+      "mxProvider": "Google Workspace",
+      "mxValid": true,
+      "spfValid": true,
+      "dmarcPresent": true,
+      "confidenceScore": 85,
+      "verificationTier": "mx_pattern_high"
+    }
+  },
+  {
+    "id": "dinesh-singh-topmate",
+    "startupId": "topmate",
+    "name": "Dinesh Singh",
+    "role": "Co-founder & CTO",
+    "isTechnical": true,
+    "education": [
+      {
+        "institution": "IIT Delhi",
+        "degree": "B.Tech"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "Tech & Consumer Startups",
+        "role": "Senior Software Engineer"
+      }
+    ],
+    "skills": [
+      "Python",
+      "Django",
+      "TypeScript",
+      "Next.js",
+      "PostgreSQL",
+      "Redis"
+    ],
+    "domains": [
+      "Creator Economy",
+      "Career Tech",
+      "Full-Stack Systems"
+    ],
+    "interests": [
+      "Fast consumer web UX",
+      "Payments & scheduling infra",
+      "AI creator workflows"
+    ],
+    "bio": "IIT Delhi alumnus and CTO of Topmate powering scheduling, payments, storefronts, and AI workflows for half a million experts.",
+    "notableHooks": [
+      "Built Topmate's global booking, payments, and viral social-card infrastructure on Next.js and Django",
+      "Focuses on high-agency full-stack execution with direct user impact"
+    ],
+    "links": {
+      "website": "https://topmate.io"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}@topmate.io",
+      "maskedEmail": "d••••h@topmate.io",
+      "candidatePatterns": [
+        "{first}@topmate.io",
+        "{first}.{last}@topmate.io",
+        "{f}{last}@topmate.io",
+        "{first}{last}@topmate.io",
+        "{first}_{last}@topmate.io"
+      ],
+      "mxProvider": "Google Workspace",
+      "mxValid": true,
+      "spfValid": true,
+      "dmarcPresent": true,
+      "confidenceScore": 85,
+      "verificationTier": "mx_pattern_high"
+    }
+  },
+  {
+    "id": "amit-singh-weekday",
+    "startupId": "weekday",
+    "name": "Amit Singh",
+    "role": "Co-founder & CEO",
+    "isTechnical": true,
+    "education": [
+      {
+        "institution": "IIT Roorkee",
+        "degree": "B.Tech"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "Consumer & B2B Startups",
+        "role": "Founder / Product"
+      }
+    ],
+    "skills": [
+      "AI Recruiting",
+      "Outbound Automation",
+      "Product Strategy",
+      "Growth",
+      "B2B SaaS"
+    ],
+    "domains": [
+      "Career & Hiring Tech",
+      "Outbound Automation",
+      "Talent Graph"
+    ],
+    "interests": [
+      "Warm backchannel references",
+      "AI-assisted candidate outreach",
+      "Signal-over-noise hiring"
+    ],
+    "bio": "IIT Roorkee alumnus co-founding Weekday (YC W21) to pair peer-verified references with AI-automated recruiting outreach.",
+    "notableHooks": [
+      "Pioneered peer-backed engineering references and AI outbound recruiting workflows post-YC W21",
+      "Directly tackles cold-outreach response rates and talent matching signal"
+    ],
+    "links": {
+      "website": "https://www.weekday.works"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}@weekday.works",
+      "maskedEmail": "a••t@weekday.works",
+      "candidatePatterns": [
+        "{first}@weekday.works",
+        "{first}.{last}@weekday.works",
+        "{f}{last}@weekday.works",
+        "{first}{last}@weekday.works",
+        "{first}_{last}@weekday.works"
+      ],
+      "mxProvider": "Google Workspace",
+      "mxValid": true,
+      "spfValid": true,
+      "dmarcPresent": true,
+      "confidenceScore": 85,
+      "verificationTier": "mx_pattern_high"
+    }
+  },
+  {
+    "id": "chetan-dalal-weekday",
+    "startupId": "weekday",
+    "name": "Chetan Dalal",
+    "role": "Co-founder & CTO",
+    "isTechnical": true,
+    "education": [
+      {
+        "institution": "IIT Roorkee",
+        "degree": "B.Tech"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "Software Engineering",
+        "role": "Full-Stack / Backend Engineer"
+      }
+    ],
+    "skills": [
+      "TypeScript",
+      "React",
+      "Node.js",
+      "Python",
+      "PostgreSQL",
+      "Chrome Extensions"
+    ],
+    "domains": [
+      "AI Recruiting",
+      "Browser Automation",
+      "Matching Algorithms"
+    ],
+    "interests": [
+      "Candidate-role ranking pipelines",
+      "Browser extensions",
+      "LLM personalization"
+    ],
+    "bio": "IIT Roorkee alumnus and Weekday CTO building talent-graph search, matching pipelines, and AI outreach automation.",
+    "notableHooks": [
+      "Engineered Weekday's talent search graph and Chrome-extension-powered outbound workflow",
+      "Builds production LLM matching and email personalization systems"
+    ],
+    "links": {
+      "website": "https://www.weekday.works"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}@weekday.works",
+      "maskedEmail": "c••••n@weekday.works",
+      "candidatePatterns": [
+        "{first}@weekday.works",
+        "{first}.{last}@weekday.works",
+        "{f}{last}@weekday.works",
+        "{first}{last}@weekday.works",
+        "{first}_{last}@weekday.works"
+      ],
+      "mxProvider": "Google Workspace",
+      "mxValid": true,
+      "spfValid": true,
+      "dmarcPresent": true,
+      "confidenceScore": 85,
+      "verificationTier": "mx_pattern_high"
+    }
+  },
+  {
+    "id": "nikunj-verma-cutshort",
+    "startupId": "cutshort",
+    "name": "Nikunj Verma",
+    "role": "Co-founder & CEO",
+    "isTechnical": true,
+    "education": [
+      {
+        "institution": "IIT Kanpur",
+        "degree": "B.Tech"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "Oracle",
+        "role": "Software Engineer"
+      }
+    ],
+    "skills": [
+      "AI Matching",
+      "Marketplace Product",
+      "Bootstrapped Growth",
+      "Hiring Tech"
+    ],
+    "domains": [
+      "Career & Hiring Tech",
+      "Tech Hiring",
+      "AI Screening"
+    ],
+    "interests": [
+      "Trust-verified hiring",
+      "Profitable capital-efficient SaaS",
+      "AI screening agents"
+    ],
+    "bio": "IIT Kanpur alumnus and ex-Oracle engineer who built Cutshort into one of India's largest bootstrapped, profitable tech hiring platforms.",
+    "notableHooks": [
+      "Built a multi-million-user Indian tech hiring marketplace profitably without burning VC capital",
+      "Actively building Voila AI screening and direct founder-candidate matching"
+    ],
+    "links": {
+      "website": "https://cutshort.io"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}.{last}@cutshort.io",
+      "maskedEmail": "n•••••a@cutshort.io",
+      "candidatePatterns": [
+        "{first}.{last}@cutshort.io",
+        "{first}@cutshort.io",
+        "{f}{last}@cutshort.io",
+        "{first}{last}@cutshort.io",
+        "{first}_{last}@cutshort.io"
+      ],
+      "mxProvider": "Google Workspace",
+      "mxValid": true,
+      "spfValid": false,
+      "dmarcPresent": true,
+      "confidenceScore": 75,
+      "verificationTier": "mx_pattern_high"
+    }
+  },
+  {
+    "id": "achuthanand-ravi-kula",
+    "startupId": "kula",
+    "name": "Achuthanand Ravi",
+    "role": "Founder & CEO",
+    "isTechnical": false,
+    "education": [
+      {
+        "institution": "Anna University",
+        "degree": "B.E."
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "Freshworks",
+        "role": "Recruiting & Talent Leadership"
+      },
+      {
+        "company": "Uber",
+        "role": "Talent Acquisition"
+      }
+    ],
+    "skills": [
+      "Outbound Recruiting",
+      "Cold Outreach Strategy",
+      "B2B SaaS",
+      "Enterprise Sales"
+    ],
+    "domains": [
+      "Career & Hiring Tech",
+      "Cold Outreach",
+      "Recruiting Automation"
+    ],
+    "interests": [
+      "High-reply-rate multi-channel outreach",
+      "AI-native ATS",
+      "Global SaaS from India"
+    ],
+    "bio": "Ex-Freshworks and Uber talent leader founding Kula (Peak XV Surge & Together Fund) to reinvent outbound recruiting and AI-native ATS workflows.",
+    "notableHooks": [
+      "Lived the outbound recruiting pain firsthand at Uber and Freshworks before building Kula",
+      "Deeply focused on email deliverability, personalization, and multi-touch conversion metrics"
+    ],
+    "links": {
+      "website": "https://www.kula.ai"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}@kula.ai",
+      "maskedEmail": "a•••••d@kula.ai",
+      "candidatePatterns": [
+        "{first}@kula.ai",
+        "{first}.{last}@kula.ai",
+        "{f}{last}@kula.ai",
+        "{first}{last}@kula.ai",
+        "{first}_{last}@kula.ai"
+      ],
+      "mxProvider": "Google Workspace",
+      "mxValid": true,
+      "spfValid": true,
+      "dmarcPresent": true,
+      "confidenceScore": 85,
+      "verificationTier": "mx_pattern_high"
+    }
+  },
+  {
+    "id": "sahil-kini-setu",
+    "startupId": "setu",
+    "name": "Sahil Kini",
+    "role": "Co-founder & CEO",
+    "isTechnical": true,
+    "education": [
+      {
+        "institution": "IIT Madras",
+        "degree": "B.Tech"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "Aspada Investments",
+        "role": "Principal"
+      },
+      {
+        "company": "iSPIRT",
+        "role": "India Stack Volunteer"
+      }
+    ],
+    "skills": [
+      "India Stack",
+      "Fintech APIs",
+      "Developer Ecosystem",
+      "Product Strategy"
+    ],
+    "domains": [
+      "Fintech & Infra",
+      "Digital Public Infrastructure",
+      "Financial AI"
+    ],
+    "interests": [
+      "Open financial rails",
+      "Account Aggregator",
+      "Domain-specific financial LLMs"
+    ],
+    "bio": "IIT Madras alumnus and early India Stack volunteer who co-founded Setu to turn UPI, BBPS, and Account Aggregator into clean developer APIs.",
+    "notableHooks": [
+      "Helped shape India's Account Aggregator and open banking ecosystem before launching Setu",
+      "Setu's API documentation and Sesame financial LLM initiative set a high bar for Indian fintech craft"
+    ],
+    "links": {
+      "website": "https://setu.co"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}.{last}@setu.co",
+      "maskedEmail": "s•••••i@setu.co",
+      "candidatePatterns": [
+        "{first}.{last}@setu.co",
+        "{first}@setu.co",
+        "{f}{last}@setu.co",
+        "{first}{last}@setu.co",
+        "{first}_{last}@setu.co"
+      ],
+      "mxProvider": "Google Workspace",
+      "mxValid": true,
+      "spfValid": true,
+      "dmarcPresent": true,
+      "confidenceScore": 85,
+      "verificationTier": "mx_pattern_high"
+    }
+  },
+  {
+    "id": "nikhil-kumar-setu",
+    "startupId": "setu",
+    "name": "Nikhil Kumar",
+    "role": "Co-founder & CTO",
+    "isTechnical": true,
+    "education": [
+      {
+        "institution": "PES University",
+        "degree": "B.E."
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "iSPIRT",
+        "role": "India Stack Fellow"
+      },
+      {
+        "company": "Microsoft",
+        "role": "Software Engineer"
+      }
+    ],
+    "skills": [
+      "Go",
+      "Distributed Systems",
+      "Developer Experience",
+      "API Design",
+      "Kafka",
+      "Kubernetes"
+    ],
+    "domains": [
+      "Fintech & Infra",
+      "Developer Experience",
+      "Payments Infra"
+    ],
+    "interests": [
+      "Clean API ergonomics",
+      "High-reliability payment rails",
+      "Developer communities"
+    ],
+    "bio": "Ex-Microsoft engineer and India Stack architect co-founding Setu with a relentless focus on API simplicity and developer experience.",
+    "notableHooks": [
+      "Co-architected developer-first APIs over complex Indian banking rails (UPI, BBPS, AA)",
+      "Active voice in India's developer and fintech engineering community"
+    ],
+    "links": {
+      "website": "https://setu.co"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}.{last}@setu.co",
+      "maskedEmail": "n•••••r@setu.co",
+      "candidatePatterns": [
+        "{first}.{last}@setu.co",
+        "{first}@setu.co",
+        "{f}{last}@setu.co",
+        "{first}{last}@setu.co",
+        "{first}_{last}@setu.co"
+      ],
+      "mxProvider": "Google Workspace",
+      "mxValid": true,
+      "spfValid": true,
+      "dmarcPresent": true,
+      "confidenceScore": 85,
+      "verificationTier": "mx_pattern_high"
+    }
+  },
+  {
+    "id": "rohit-taneja-decentro",
+    "startupId": "decentro",
+    "name": "Rohit Taneja",
+    "role": "Founder & CEO",
+    "isTechnical": true,
+    "education": [
+      {
+        "institution": "IIT Delhi",
+        "degree": "B.Tech"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "Mypoolin (Acquired by Wibmo/PayU)",
+        "role": "Founder & CEO"
+      },
+      {
+        "company": "Sony",
+        "role": "Software Engineer"
+      }
+    ],
+    "skills": [
+      "Fintech APIs",
+      "Payments Infra",
+      "Python",
+      "Product Strategy",
+      "Regulatory Tech"
+    ],
+    "domains": [
+      "Fintech & Infra",
+      "Banking-as-a-Service",
+      "KYC & Identity"
+    ],
+    "interests": [
+      "Modular banking APIs",
+      "Identity verification automation",
+      "Developer-first fintech"
+    ],
+    "bio": "IIT Delhi alumnus and repeat fintech founder (ex-Mypoolin) building Decentro (YC S20) into India's modular banking and KYC API backbone.",
+    "notableHooks": [
+      "Built and exited Mypoolin before launching Decentro through Y Combinator S20",
+      "Secured RBI PA authorization while scaling KYC verification APIs across hundreds of startups"
+    ],
+    "links": {
+      "website": "https://decentro.tech"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}.{last}@decentro.tech",
+      "maskedEmail": "r•••••a@decentro.tech",
+      "candidatePatterns": [
+        "{first}.{last}@decentro.tech",
+        "{first}@decentro.tech",
+        "{f}{last}@decentro.tech",
+        "{first}{last}@decentro.tech",
+        "{first}_{last}@decentro.tech"
+      ],
+      "mxProvider": "Google Workspace",
+      "mxValid": true,
+      "spfValid": true,
+      "dmarcPresent": true,
+      "confidenceScore": 85,
+      "verificationTier": "mx_pattern_high"
+    }
+  },
+  {
+    "id": "pratik-daudkhane-decentro",
+    "startupId": "decentro",
+    "name": "Pratik Daudkhane",
+    "role": "Co-founder",
+    "isTechnical": false,
+    "education": [
+      {
+        "institution": "IIFT Delhi",
+        "degree": "MBA"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "Guild Capital",
+        "role": "Venture Investing"
+      }
+    ],
+    "skills": [
+      "Enterprise Fintech GTM",
+      "Banking Partnerships",
+      "Product Operations",
+      "Fintech Infra"
+    ],
+    "domains": [
+      "Fintech & Infra",
+      "Payments Infra",
+      "B2B Fintech"
+    ],
+    "interests": [
+      "Embedded finance",
+      "Startup-bank API bridges",
+      "High-velocity enterprise sales"
+    ],
+    "bio": "Co-founder of Decentro driving banking partnerships, GTM, and fintech API expansion across India and APAC.",
+    "notableHooks": [
+      "Scaled Decentro's API adoption across hundreds of Indian fintechs and consumer platforms",
+      "Bridges complex Indian banking integrations with fast startup shipping timelines"
+    ],
+    "links": {
+      "website": "https://decentro.tech"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}.{last}@decentro.tech",
+      "maskedEmail": "p•••••e@decentro.tech",
+      "candidatePatterns": [
+        "{first}.{last}@decentro.tech",
+        "{first}@decentro.tech",
+        "{f}{last}@decentro.tech",
+        "{first}{last}@decentro.tech",
+        "{first}_{last}@decentro.tech"
+      ],
+      "mxProvider": "Google Workspace",
+      "mxValid": true,
+      "spfValid": true,
+      "dmarcPresent": true,
+      "confidenceScore": 85,
+      "verificationTier": "mx_pattern_high"
+    }
+  },
+  {
+    "id": "nishchay-ag-jar",
+    "startupId": "jar",
+    "name": "Nishchay AG",
+    "role": "Co-founder & CEO",
+    "isTechnical": false,
+    "education": [
+      {
+        "institution": "Visvesvaraya Technological University (VTU)",
+        "degree": "B.E."
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "Bounce",
+        "role": "Product & Operations Leadership"
+      }
+    ],
+    "skills": [
+      "Consumer Fintech",
+      "Bharat Growth",
+      "UPI AutoPay",
+      "Product Strategy"
+    ],
+    "domains": [
+      "Fintech & Infra",
+      "Consumer Fintech",
+      "Bharat Distribution"
+    ],
+    "interests": [
+      "Frictionless habit-forming onboarding",
+      "Financial inclusion for Tier-2/3 India",
+      "Consumer brands"
+    ],
+    "bio": "Co-founder & CEO of Jar who turned UPI AutoPay spare-change savings into a 25M+ user consumer fintech phenomenon across India.",
+    "notableHooks": [
+      "Pioneered UPI AutoPay daily micro-savings onboarding that scaled Jar to tens of millions of users",
+      "Obsesses over zero-friction consumer flows and high-trust Bharat UX"
+    ],
+    "links": {
+      "website": "https://www.myjar.app"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}.{last}@myjar.app",
+      "maskedEmail": "n•••••g@myjar.app",
+      "candidatePatterns": [
+        "{first}.{last}@myjar.app",
+        "{first}@myjar.app",
+        "{f}{last}@myjar.app",
+        "{first}{last}@myjar.app",
+        "{first}_{last}@myjar.app"
+      ],
+      "mxProvider": "Google Workspace",
+      "mxValid": true,
+      "spfValid": true,
+      "dmarcPresent": true,
+      "confidenceScore": 85,
+      "verificationTier": "mx_pattern_high"
+    }
+  },
+  {
+    "id": "misbah-ashraf-jar",
+    "startupId": "jar",
+    "name": "Misbah Ashraf",
+    "role": "Co-founder",
+    "isTechnical": true,
+    "education": [
+      {
+        "institution": "B.Tech Engineering",
+        "degree": "B.Tech"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "Marsplay (Acquired by Foxy)",
+        "role": "Founder & CEO"
+      }
+    ],
+    "skills": [
+      "Consumer Product",
+      "Growth Engineering",
+      "Mobile UX",
+      "Experimentation"
+    ],
+    "domains": [
+      "Consumer Fintech",
+      "Mobile Apps",
+      "Bharat Growth"
+    ],
+    "interests": [
+      "Gamified savings mechanics",
+      "Consumer conversion funnels",
+      "Full-stack growth experiments"
+    ],
+    "bio": "Repeat consumer founder (ex-Marsplay) co-founding Jar to re-imagine everyday savings and wealth products for young Indians.",
+    "notableHooks": [
+      "Built and exited Marsplay before co-founding Jar and scaling to 25M+ Indian savers",
+      "Known for fast consumer product iteration and gamified retention mechanics"
+    ],
+    "links": {
+      "website": "https://www.myjar.app"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}.{last}@myjar.app",
+      "maskedEmail": "m•••••f@myjar.app",
+      "candidatePatterns": [
+        "{first}.{last}@myjar.app",
+        "{first}@myjar.app",
+        "{f}{last}@myjar.app",
+        "{first}{last}@myjar.app",
+        "{first}_{last}@myjar.app"
+      ],
+      "mxProvider": "Google Workspace",
+      "mxValid": true,
+      "spfValid": true,
+      "dmarcPresent": true,
+      "confidenceScore": 85,
+      "verificationTier": "mx_pattern_high"
+    }
+  },
+  {
+    "id": "abhishek-poddar-plum",
+    "startupId": "plum",
+    "name": "Abhishek Poddar",
+    "role": "Co-founder & CEO",
+    "isTechnical": true,
+    "education": [
+      {
+        "institution": "IIT Kanpur",
+        "degree": "B.Tech"
+      },
+      {
+        "institution": "Stanford Graduate School of Business",
+        "degree": "MBA"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "Google",
+        "role": "Product Manager"
+      },
+      {
+        "company": "McKinsey & Company",
+        "role": "Consultant"
+      }
+    ],
+    "skills": [
+      "Product Strategy",
+      "InsurTech",
+      "B2B2C Design",
+      "Enterprise Growth"
+    ],
+    "domains": [
+      "Fintech & Infra",
+      "InsurTech",
+      "Healthcare Tech"
+    ],
+    "interests": [
+      "Consumer-grade design in B2B",
+      "AI claims automation",
+      "Employee health outcomes"
+    ],
+    "bio": "IIT Kanpur & Stanford alumnus (ex-Google PM) co-founding Plum to modernize employee health insurance and corporate wellness across India.",
+    "notableHooks": [
+      "Brought consumer-grade design sensibility to India's notoriously clunky corporate insurance space",
+      "Backed by Tiger Global and Peak XV Surge, insuring 5,000+ startups and enterprises"
+    ],
+    "links": {
+      "website": "https://www.plumhq.com"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}.{last}@plumhq.com",
+      "maskedEmail": "a•••••r@plumhq.com",
+      "candidatePatterns": [
+        "{first}.{last}@plumhq.com",
+        "{first}@plumhq.com",
+        "{f}{last}@plumhq.com",
+        "{first}{last}@plumhq.com",
+        "{first}_{last}@plumhq.com"
+      ],
+      "mxProvider": "Google Workspace",
+      "mxValid": true,
+      "spfValid": true,
+      "dmarcPresent": true,
+      "confidenceScore": 85,
+      "verificationTier": "mx_pattern_high"
+    }
+  },
+  {
+    "id": "saurabh-arora-plum",
+    "startupId": "plum",
+    "name": "Saurabh Arora",
+    "role": "Co-founder & CTO",
+    "isTechnical": true,
+    "education": [
+      {
+        "institution": "IIIT Hyderabad",
+        "degree": "B.Tech"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "Freshworks",
+        "role": "Senior Engineering Leader"
+      },
+      {
+        "company": "Airwoot (Acquired by Freshworks)",
+        "role": "Co-founder & CTO"
+      }
+    ],
+    "skills": [
+      "TypeScript",
+      "React",
+      "Next.js",
+      "Node.js",
+      "PostgreSQL",
+      "AI Automation"
+    ],
+    "domains": [
+      "InsurTech",
+      "Full-Stack Engineering",
+      "AI Workflows"
+    ],
+    "interests": [
+      "Automated claims adjudication",
+      "Clean full-stack TypeScript",
+      "High-trust UX"
+    ],
+    "bio": "IIIT Hyderabad alumnus and repeat CTO (ex-Airwoot/Freshworks) leading engineering and AI workflow automation at Plum.",
+    "notableHooks": [
+      "Co-founded Airwoot (acquired by Freshworks) before building Plum's full-stack insurance & telehealth platform",
+      "Invests heavily in TypeScript/Next.js product velocity and AI-assisted claims processing"
+    ],
+    "links": {
+      "website": "https://www.plumhq.com"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}.{last}@plumhq.com",
+      "maskedEmail": "s•••••a@plumhq.com",
+      "candidatePatterns": [
+        "{first}.{last}@plumhq.com",
+        "{first}@plumhq.com",
+        "{f}{last}@plumhq.com",
+        "{first}{last}@plumhq.com",
+        "{first}_{last}@plumhq.com"
+      ],
+      "mxProvider": "Google Workspace",
+      "mxValid": true,
+      "spfValid": true,
+      "dmarcPresent": true,
+      "confidenceScore": 85,
+      "verificationTier": "mx_pattern_high"
+    }
+  },
+  {
+    "id": "ramanathan-rv-hyperface",
+    "startupId": "hyperface",
+    "name": "Ramanathan RV",
+    "role": "Co-founder & CEO",
+    "isTechnical": true,
+    "education": [
+      {
+        "institution": "NIT Trichy",
+        "degree": "B.Tech"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "Juspay",
+        "role": "Co-founder"
+      }
+    ],
+    "skills": [
+      "Payments Systems",
+      "Fintech Architecture",
+      "Distributed Ledgers",
+      "Product Strategy"
+    ],
+    "domains": [
+      "Fintech & Infra",
+      "Cards Infrastructure",
+      "Enterprise Fintech"
+    ],
+    "interests": [
+      "Programmable credit cards",
+      "High-reliability financial ledgers",
+      "Embedded finance"
+    ],
+    "bio": "NIT Trichy alumnus and former Juspay co-founder building Hyperface as Asia's modern Credit Cards-as-a-Service platform.",
+    "notableHooks": [
+      "Previously co-founded Juspay (India's payments infra powerhouse) before launching Hyperface",
+      "Brings deep payments reliability engineering to co-branded credit card infrastructure"
+    ],
+    "links": {
+      "website": "https://www.hyperface.co"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}.{last}@hyperface.co",
+      "maskedEmail": "r•••••v@hyperface.co",
+      "candidatePatterns": [
+        "{first}.{last}@hyperface.co",
+        "{first}@hyperface.co",
+        "{f}{last}@hyperface.co",
+        "{first}{last}@hyperface.co",
+        "{first}_{last}@hyperface.co"
+      ],
+      "mxProvider": "Google Workspace",
+      "mxValid": true,
+      "spfValid": true,
+      "dmarcPresent": true,
+      "confidenceScore": 85,
+      "verificationTier": "mx_pattern_high"
+    }
+  },
+  {
+    "id": "aishwarya-jaishankar-hyperface",
+    "startupId": "hyperface",
+    "name": "Aishwarya Jaishankar",
+    "role": "Co-founder & COO",
+    "isTechnical": false,
+    "education": [
+      {
+        "institution": "IIM Kozhikode",
+        "degree": "MBA"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "RBL Bank",
+        "role": "Head of Digital Partnerships & Cards"
+      },
+      {
+        "company": "HDFC Bank",
+        "role": "Cards & Payments"
+      }
+    ],
+    "skills": [
+      "Credit Card Programs",
+      "Banking Partnerships",
+      "Fintech Product",
+      "Operations"
+    ],
+    "domains": [
+      "Fintech & Infra",
+      "Cards Infrastructure",
+      "Consumer Banking"
+    ],
+    "interests": [
+      "Co-branded card launches",
+      "Programmable loyalty engines",
+      "Bank-startup collaboration"
+    ],
+    "bio": "Former RBL Bank digital cards leader co-founding Hyperface to shrink co-branded credit card launches from 18 months to weeks.",
+    "notableHooks": [
+      "Led major Indian co-branded card partnerships at RBL Bank before co-founding Hyperface",
+      "Bridges deep regulatory/banking know-how with modern programmable SDKs"
+    ],
+    "links": {
+      "website": "https://www.hyperface.co"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}.{last}@hyperface.co",
+      "maskedEmail": "a•••••r@hyperface.co",
+      "candidatePatterns": [
+        "{first}.{last}@hyperface.co",
+        "{first}@hyperface.co",
+        "{f}{last}@hyperface.co",
+        "{first}{last}@hyperface.co",
+        "{first}_{last}@hyperface.co"
+      ],
+      "mxProvider": "Google Workspace",
+      "mxValid": true,
+      "spfValid": true,
+      "dmarcPresent": true,
+      "confidenceScore": 85,
+      "verificationTier": "mx_pattern_high"
+    }
+  },
+  {
+    "id": "vijay-rayapati-atomicwork",
+    "startupId": "atomicwork",
+    "name": "Vijay Rayapati",
+    "role": "Co-founder & CEO",
+    "isTechnical": true,
+    "education": [
+      {
+        "institution": "JNTU",
+        "degree": "B.Tech"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "Nutanix",
+        "role": "VP & General Manager"
+      },
+      {
+        "company": "Minjar (Acquired by Nutanix)",
+        "role": "Co-founder & CEO"
+      }
+    ],
+    "skills": [
+      "Enterprise AI Agents",
+      "B2B SaaS",
+      "Cloud Infra",
+      "Product Leadership"
+    ],
+    "domains": [
+      "B2B SaaS",
+      "Enterprise AI Agents",
+      "ITSM"
+    ],
+    "interests": [
+      "Replacing legacy enterprise tickets with AI agents",
+      "Global SaaS from India",
+      "Slack-native workflows"
+    ],
+    "bio": "Repeat founder (Minjar → Nutanix) leading Atomicwork (backed by Khosla Ventures) to build an AI-native service management platform.",
+    "notableHooks": [
+      "Previously built and exited Minjar to Nutanix before raising Khosla-led Series A for Atomicwork",
+      "Building Atom — an enterprise AI agent resolving real IT/HR tickets natively inside Slack and Teams"
+    ],
+    "links": {
+      "website": "https://www.atomicwork.com",
+      "twitter": "https://x.com/vrayapati"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}.{last}@atomicwork.com",
+      "maskedEmail": "v•••••i@atomicwork.com",
+      "candidatePatterns": [
+        "{first}.{last}@atomicwork.com",
+        "{first}@atomicwork.com",
+        "{f}{last}@atomicwork.com",
+        "{first}{last}@atomicwork.com",
+        "{first}_{last}@atomicwork.com"
+      ],
+      "mxProvider": "Microsoft 365",
+      "mxValid": true,
+      "spfValid": true,
+      "dmarcPresent": true,
+      "confidenceScore": 85,
+      "verificationTier": "mx_pattern_high"
+    }
+  },
+  {
+    "id": "kiran-darisi-atomicwork",
+    "startupId": "atomicwork",
+    "name": "Kiran Darisi",
+    "role": "Co-founder & CTO",
+    "isTechnical": true,
+    "education": [
+      {
+        "institution": "NIT Warangal",
+        "degree": "B.Tech"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "Freshworks",
+        "role": "Co-founder & Engineering Leadership"
+      }
+    ],
+    "skills": [
+      "Distributed Systems",
+      "Enterprise SaaS",
+      "TypeScript",
+      "Python",
+      "LLMs",
+      "PostgreSQL"
+    ],
+    "domains": [
+      "B2B SaaS",
+      "Enterprise AI Agents",
+      "Workflow Automation"
+    ],
+    "interests": [
+      "Scalable multi-tenant SaaS",
+      "Agentic enterprise search",
+      "Engineering craftsmanship"
+    ],
+    "bio": "NIT Warangal alumnus and Freshworks co-founder architecting Atomicwork's AI-native enterprise service management platform.",
+    "notableHooks": [
+      "Co-founded Freshworks (India's iconic Nasdaq-listed SaaS pioneer) before co-founding Atomicwork",
+      "Combines decade-long enterprise SaaS rigor with modern LLM agent architecture"
+    ],
+    "links": {
+      "website": "https://www.atomicwork.com",
+      "twitter": "https://x.com/kirandarisi"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}.{last}@atomicwork.com",
+      "maskedEmail": "k•••••i@atomicwork.com",
+      "candidatePatterns": [
+        "{first}.{last}@atomicwork.com",
+        "{first}@atomicwork.com",
+        "{f}{last}@atomicwork.com",
+        "{first}{last}@atomicwork.com",
+        "{first}_{last}@atomicwork.com"
+      ],
+      "mxProvider": "Microsoft 365",
+      "mxValid": true,
+      "spfValid": true,
+      "dmarcPresent": true,
+      "confidenceScore": 85,
+      "verificationTier": "mx_pattern_high"
+    }
+  },
+  {
+    "id": "girish-redekar-sprinto",
+    "startupId": "sprinto",
+    "name": "Girish Redekar",
+    "role": "Co-founder & CEO",
+    "isTechnical": true,
+    "education": [
+      {
+        "institution": "IIT Bombay",
+        "degree": "B.Tech"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "Recruiterbox (Acquired)",
+        "role": "Co-founder & CEO"
+      }
+    ],
+    "skills": [
+      "Global B2B SaaS",
+      "Security Compliance",
+      "Product Strategy",
+      "Engineering Leadership"
+    ],
+    "domains": [
+      "B2B SaaS",
+      "Security Compliance",
+      "Cloud Governance"
+    ],
+    "interests": [
+      "Automating boring enterprise compliance",
+      "Capital-efficient global SaaS",
+      "AI risk workflows"
+    ],
+    "bio": "IIT Bombay alumnus and repeat founder (ex-Recruiterbox) scaling Sprinto globally to automate SOC 2, ISO 27001, and cloud security compliance.",
+    "notableHooks": [
+      "Built and exited Recruiterbox before scaling Sprinto with Accel and Elevation Capital",
+      "Deeply focused on automated cloud integrations and AI-driven security questionnaires"
+    ],
+    "links": {
+      "website": "https://sprinto.com"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}.{last}@sprinto.com",
+      "maskedEmail": "g•••••r@sprinto.com",
+      "candidatePatterns": [
+        "{first}.{last}@sprinto.com",
+        "{first}@sprinto.com",
+        "{f}{last}@sprinto.com",
+        "{first}{last}@sprinto.com",
+        "{first}_{last}@sprinto.com"
+      ],
+      "mxProvider": "Google Workspace",
+      "mxValid": true,
+      "spfValid": true,
+      "dmarcPresent": true,
+      "confidenceScore": 85,
+      "verificationTier": "mx_pattern_high"
+    }
+  },
+  {
+    "id": "raghuveer-kancherla-sprinto",
+    "startupId": "sprinto",
+    "name": "Raghuveer Kancherla",
+    "role": "Co-founder & CTO",
+    "isTechnical": true,
+    "education": [
+      {
+        "institution": "IIT Bombay",
+        "degree": "B.Tech"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "Recruiterbox (Acquired)",
+        "role": "Co-founder & CTO"
+      }
+    ],
+    "skills": [
+      "TypeScript",
+      "React",
+      "Node.js",
+      "GraphQL",
+      "PostgreSQL",
+      "AWS",
+      "Cloud Security"
+    ],
+    "domains": [
+      "Security Compliance",
+      "Cloud Integrations",
+      "Full-Stack SaaS"
+    ],
+    "interests": [
+      "Continuous cloud posture monitoring",
+      "GraphQL API design",
+      "High-autonomy engineering teams"
+    ],
+    "bio": "IIT Bombay alumnus and repeat CTO (ex-Recruiterbox) leading Sprinto's cloud compliance integrations and TypeScript/GraphQL platform.",
+    "notableHooks": [
+      "Engineered continuous compliance monitoring across 100+ cloud, GitHub, and identity integrations",
+      "Champions clean full-stack TypeScript/GraphQL engineering culture in Bengaluru"
+    ],
+    "links": {
+      "website": "https://sprinto.com"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}.{last}@sprinto.com",
+      "maskedEmail": "r•••••a@sprinto.com",
+      "candidatePatterns": [
+        "{first}.{last}@sprinto.com",
+        "{first}@sprinto.com",
+        "{f}{last}@sprinto.com",
+        "{first}{last}@sprinto.com",
+        "{first}_{last}@sprinto.com"
+      ],
+      "mxProvider": "Google Workspace",
+      "mxValid": true,
+      "spfValid": true,
+      "dmarcPresent": true,
+      "confidenceScore": 85,
+      "verificationTier": "mx_pattern_high"
+    }
+  },
+  {
+    "id": "srikrishnan-ganesan-rocketlane",
+    "startupId": "rocketlane",
+    "name": "Srikrishnan Ganesan",
+    "role": "Co-founder & CEO",
+    "isTechnical": true,
+    "education": [
+      {
+        "institution": "IIT Madras",
+        "degree": "B.Tech"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "Freshworks",
+        "role": "Product Leadership"
+      },
+      {
+        "company": "Konotor (Acquired by Freshworks)",
+        "role": "Co-founder & CEO"
+      }
+    ],
+    "skills": [
+      "B2B SaaS",
+      "Product Strategy",
+      "Category Creation",
+      "Collaborative Software"
+    ],
+    "domains": [
+      "B2B SaaS",
+      "Customer Onboarding",
+      "PSA"
+    ],
+    "interests": [
+      "Polished collaborative B2B UX",
+      "AI project automation",
+      "Global SaaS from Chennai"
+    ],
+    "bio": "IIT Madras alumnus and repeat founder (Konotor → Freshworks) building Rocketlane into the category leader for collaborative customer onboarding.",
+    "notableHooks": [
+      "Built Konotor (became Freshchat at Freshworks) before founding Rocketlane with the same core founding trio",
+      "Known for strong product craft, community-led marketing (Preflight), and AI PSA workflows"
+    ],
+    "links": {
+      "website": "https://www.rocketlane.com"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}.{last}@rocketlane.com",
+      "maskedEmail": "s•••••n@rocketlane.com",
+      "candidatePatterns": [
+        "{first}.{last}@rocketlane.com",
+        "{first}@rocketlane.com",
+        "{f}{last}@rocketlane.com",
+        "{first}{last}@rocketlane.com",
+        "{first}_{last}@rocketlane.com"
+      ],
+      "mxProvider": "Google Workspace",
+      "mxValid": true,
+      "spfValid": true,
+      "dmarcPresent": true,
+      "confidenceScore": 85,
+      "verificationTier": "mx_pattern_high"
+    }
+  },
+  {
+    "id": "vignesh-girishankar-rocketlane",
+    "startupId": "rocketlane",
+    "name": "Vignesh Girishankar",
+    "role": "Co-founder & CTO",
+    "isTechnical": true,
+    "education": [
+      {
+        "institution": "IIT Madras",
+        "degree": "B.Tech"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "Freshworks",
+        "role": "Engineering Leadership"
+      },
+      {
+        "company": "Konotor (Acquired by Freshworks)",
+        "role": "Co-founder"
+      }
+    ],
+    "skills": [
+      "TypeScript",
+      "React",
+      "Java",
+      "Node.js",
+      "PostgreSQL",
+      "Collaborative UI"
+    ],
+    "domains": [
+      "B2B SaaS",
+      "Frontend Craft",
+      "Workflow AI"
+    ],
+    "interests": [
+      "Snappy collaborative grids & portals",
+      "AI status automation",
+      "Zero-bloat SaaS engineering"
+    ],
+    "bio": "IIT Madras alumnus and Rocketlane CTO driving snappy collaborative web UI and AI workflow architecture.",
+    "notableHooks": [
+      "Repeat technical co-founder (Konotor → Freshchat → Rocketlane) obsessed with responsive frontend UX",
+      "Leading AI-assisted project planning and automated customer status updates at Rocketlane"
+    ],
+    "links": {
+      "website": "https://www.rocketlane.com"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}.{last}@rocketlane.com",
+      "maskedEmail": "v•••••r@rocketlane.com",
+      "candidatePatterns": [
+        "{first}.{last}@rocketlane.com",
+        "{first}@rocketlane.com",
+        "{f}{last}@rocketlane.com",
+        "{first}{last}@rocketlane.com",
+        "{first}_{last}@rocketlane.com"
+      ],
+      "mxProvider": "Google Workspace",
+      "mxValid": true,
+      "spfValid": true,
+      "dmarcPresent": true,
+      "confidenceScore": 85,
+      "verificationTier": "mx_pattern_high"
+    }
+  },
+  {
+    "id": "prajwal-prakash-clueso",
+    "startupId": "clueso",
+    "name": "Prajwal Prakash",
+    "role": "Co-founder & CEO",
+    "isTechnical": true,
+    "education": [
+      {
+        "institution": "IIT Madras",
+        "degree": "B.Tech"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "Product & Engineering",
+        "role": "Founder"
+      }
+    ],
+    "skills": [
+      "TypeScript",
+      "Next.js",
+      "AI Video Workflows",
+      "PLG SaaS",
+      "Product Design"
+    ],
+    "domains": [
+      "B2B SaaS",
+      "AI Video & Docs",
+      "Consumer-Grade PLG"
+    ],
+    "interests": [
+      "Browser-based video editing",
+      "PLG distribution",
+      "Automated product demos"
+    ],
+    "bio": "IIT Madras alumnus co-founding Clueso (YC W23) to turn raw screen recordings into studio-grade AI product videos and step-by-step guides.",
+    "notableHooks": [
+      "Graduated Y Combinator W23 and built viral PLG adoption across global SaaS product teams",
+      "Combines browser WebCodecs/FFmpeg video pipelines with crisp AI scripting and voiceovers"
+    ],
+    "links": {
+      "website": "https://www.clueso.io"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}@clueso.io",
+      "maskedEmail": "p•••••l@clueso.io",
+      "candidatePatterns": [
+        "{first}@clueso.io",
+        "{first}.{last}@clueso.io",
+        "{f}{last}@clueso.io",
+        "{first}{last}@clueso.io",
+        "{first}_{last}@clueso.io"
+      ],
+      "mxProvider": "Google Workspace",
+      "mxValid": true,
+      "spfValid": true,
+      "dmarcPresent": true,
+      "confidenceScore": 85,
+      "verificationTier": "mx_pattern_high"
+    }
+  },
+  {
+    "id": "akash-anand-clueso",
+    "startupId": "clueso",
+    "name": "Akash Anand",
+    "role": "Co-founder & CTO",
+    "isTechnical": true,
+    "education": [
+      {
+        "institution": "IIT Madras",
+        "degree": "B.Tech"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "Software Engineering",
+        "role": "Full-Stack Engineer"
+      }
+    ],
+    "skills": [
+      "TypeScript",
+      "React",
+      "Next.js",
+      "Python",
+      "FFmpeg",
+      "WebCodecs",
+      "PostgreSQL"
+    ],
+    "domains": [
+      "AI Video & Docs",
+      "Browser Media Engineering",
+      "Applied AI"
+    ],
+    "interests": [
+      "Real-time canvas zoom animations",
+      "Audio cleanup & voice sync",
+      "Fast browser editors"
+    ],
+    "bio": "IIT Madras alumnus and Clueso CTO engineering browser-side video editing, automated zoom choreography, and AI documentation pipelines.",
+    "notableHooks": [
+      "Built Clueso's browser-native video editor and automated AI script/voiceover rendering pipeline",
+      "Ships complex media + AI features in TypeScript, Next.js, and Python with a small high-craft team"
+    ],
+    "links": {
+      "website": "https://www.clueso.io"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}@clueso.io",
+      "maskedEmail": "a•••h@clueso.io",
+      "candidatePatterns": [
+        "{first}@clueso.io",
+        "{first}.{last}@clueso.io",
+        "{f}{last}@clueso.io",
+        "{first}{last}@clueso.io",
+        "{first}_{last}@clueso.io"
+      ],
+      "mxProvider": "Google Workspace",
+      "mxValid": true,
+      "spfValid": true,
+      "dmarcPresent": true,
+      "confidenceScore": 85,
+      "verificationTier": "mx_pattern_high"
+    }
+  },
+  {
+    "id": "sharad-sanghi-neysa",
+    "startupId": "neysa",
+    "name": "Sharad Sanghi",
+    "role": "Co-founder & CEO",
+    "isTechnical": true,
+    "education": [
+      {
+        "institution": "IIT Bombay",
+        "degree": "B.Tech",
+        "field": "Electrical Engineering"
+      },
+      {
+        "institution": "Columbia University",
+        "degree": "M.S."
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "Netmagic Solutions (NTT Global Data Centers)",
+        "role": "Founder & CEO"
+      }
+    ],
+    "skills": [
+      "Cloud Infrastructure",
+      "GPU Clusters",
+      "Enterprise Strategy",
+      "Data Centers"
+    ],
+    "domains": [
+      "Data & Cloud Infra",
+      "GPU Cloud",
+      "AI Infrastructure"
+    ],
+    "interests": [
+      "Sovereign Indian GPU cloud",
+      "Enterprise AI readiness",
+      "High-reliability AI orchestration"
+    ],
+    "bio": "IIT Bombay & Columbia alumnus who founded Netmagic (India's pioneer cloud/data-center giant) and now leads Neysa's sovereign AI acceleration cloud.",
+    "notableHooks": [
+      "Built Netmagic into India's leading cloud data center company before launching Neysa to power sovereign GPU infra",
+      "Raised $50M+ from Nexus, Z47, and NTTVC to roll out Velocis AI Cloud across India"
+    ],
+    "links": {
+      "website": "https://neysa.ai"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}.{last}@neysa.ai",
+      "maskedEmail": "s•••••i@neysa.ai",
+      "candidatePatterns": [
+        "{first}.{last}@neysa.ai",
+        "{first}@neysa.ai",
+        "{f}{last}@neysa.ai",
+        "{first}{last}@neysa.ai",
+        "{first}_{last}@neysa.ai"
+      ],
+      "mxProvider": "Microsoft 365",
+      "mxValid": true,
+      "spfValid": true,
+      "dmarcPresent": true,
+      "confidenceScore": 85,
+      "verificationTier": "mx_pattern_high"
+    }
+  },
+  {
+    "id": "anindya-das-neysa",
+    "startupId": "neysa",
+    "name": "Anindya Das",
+    "role": "Co-founder & CTO",
+    "isTechnical": true,
+    "education": [
+      {
+        "institution": "Engineering Graduate",
+        "degree": "B.E."
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "NTT Global Data Centers (Netmagic)",
+        "role": "Chief Architect / Cloud Leadership"
+      }
+    ],
+    "skills": [
+      "Kubernetes",
+      "Go",
+      "Linux",
+      "GPU Networking",
+      "Cloud Orchestration",
+      "MLOps"
+    ],
+    "domains": [
+      "GPU Cloud",
+      "AI Infrastructure",
+      "Distributed Systems"
+    ],
+    "interests": [
+      "GPU cluster scheduling",
+      "Velocis AI control plane",
+      "Network observability"
+    ],
+    "bio": "Co-founder & CTO of Neysa architecting Velocis — India's cloud-native GPU orchestration and AI observability platform.",
+    "notableHooks": [
+      "Architecting sovereign GPU cloud control planes and Kubernetes/CUDA scheduling at Neysa",
+      "Decades of enterprise cloud infrastructure depth applied to modern GenAI workloads"
+    ],
+    "links": {
+      "website": "https://neysa.ai"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}.{last}@neysa.ai",
+      "maskedEmail": "a•••••s@neysa.ai",
+      "candidatePatterns": [
+        "{first}.{last}@neysa.ai",
+        "{first}@neysa.ai",
+        "{f}{last}@neysa.ai",
+        "{first}{last}@neysa.ai",
+        "{first}_{last}@neysa.ai"
+      ],
+      "mxProvider": "Microsoft 365",
+      "mxValid": true,
+      "spfValid": true,
+      "dmarcPresent": true,
+      "confidenceScore": 85,
+      "verificationTier": "mx_pattern_high"
+    }
+  },
+  {
+    "id": "manish-jethani-hevo",
+    "startupId": "hevo-data",
+    "name": "Manish Jethani",
+    "role": "Co-founder & CEO",
+    "isTechnical": true,
+    "education": [
+      {
+        "institution": "IIT Roorkee",
+        "degree": "B.Tech"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "ZopNow",
+        "role": "Product & Engineering"
+      }
+    ],
+    "skills": [
+      "Data Pipelines",
+      "Product Strategy",
+      "Global SaaS",
+      "Distributed Systems"
+    ],
+    "domains": [
+      "Data & Cloud Infra",
+      "ELT / Streaming",
+      "Data Engineering"
+    ],
+    "interests": [
+      "Zero-maintenance data pipelines",
+      "PLG data tooling",
+      "Real-time warehouse sync"
+    ],
+    "bio": "IIT Roorkee alumnus co-founding Hevo Data to give global data teams reliable, zero-maintenance real-time ELT pipelines.",
+    "notableHooks": [
+      "Scaled Hevo Data out of Bengaluru to 2,000+ global customers across 40+ countries",
+      "Competes head-to-head with US data integration giants via product-led growth and reliability"
+    ],
+    "links": {
+      "website": "https://hevodata.com"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}.{last}@hevodata.com",
+      "maskedEmail": "m•••••i@hevodata.com",
+      "candidatePatterns": [
+        "{first}.{last}@hevodata.com",
+        "{first}@hevodata.com",
+        "{f}{last}@hevodata.com",
+        "{first}{last}@hevodata.com",
+        "{first}_{last}@hevodata.com"
+      ],
+      "mxProvider": "Google Workspace",
+      "mxValid": true,
+      "spfValid": true,
+      "dmarcPresent": true,
+      "confidenceScore": 85,
+      "verificationTier": "mx_pattern_high"
+    }
+  },
+  {
+    "id": "sourabh-agarwal-hevo",
+    "startupId": "hevo-data",
+    "name": "Sourabh Agarwal",
+    "role": "Co-founder & CTO",
+    "isTechnical": true,
+    "education": [
+      {
+        "institution": "IIT Kanpur",
+        "degree": "B.Tech"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "TinyOwl",
+        "role": "Engineering Leadership"
+      },
+      {
+        "company": "Microsoft",
+        "role": "Software Engineer"
+      }
+    ],
+    "skills": [
+      "Java",
+      "Kafka",
+      "Distributed Systems",
+      "PostgreSQL",
+      "AWS",
+      "Data Engineering"
+    ],
+    "domains": [
+      "Data Pipelines",
+      "Streaming Systems",
+      "Cloud Infra"
+    ],
+    "interests": [
+      "Fault-tolerant CDC pipelines",
+      "Schema evolution automation",
+      "High-throughput connectors"
+    ],
+    "bio": "IIT Kanpur alumnus (ex-Microsoft) and Hevo Data CTO leading distributed streaming ingestion across 150+ SaaS and database connectors.",
+    "notableHooks": [
+      "Engineered Hevo's fault-tolerant streaming & CDC ingestion platform moving billions of records",
+      "Champions strong distributed-systems engineering fundamentals in Bengaluru"
+    ],
+    "links": {
+      "website": "https://hevodata.com"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}.{last}@hevodata.com",
+      "maskedEmail": "s•••••l@hevodata.com",
+      "candidatePatterns": [
+        "{first}.{last}@hevodata.com",
+        "{first}@hevodata.com",
+        "{f}{last}@hevodata.com",
+        "{first}{last}@hevodata.com",
+        "{first}_{last}@hevodata.com"
+      ],
+      "mxProvider": "Google Workspace",
+      "mxValid": true,
+      "spfValid": true,
+      "dmarcPresent": true,
+      "confidenceScore": 85,
+      "verificationTier": "mx_pattern_high"
+    }
+  },
+  {
+    "id": "prukalpa-sankar-atlan",
+    "startupId": "atlan",
+    "name": "Prukalpa Sankar",
+    "role": "Co-founder",
+    "isTechnical": true,
+    "education": [
+      {
+        "institution": "Nanyang Technological University (NTU)",
+        "degree": "B.Eng",
+        "field": "Chemical & Biomolecular Engineering"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "SocialCops",
+        "role": "Co-founder"
+      }
+    ],
+    "skills": [
+      "Data Governance",
+      "Metadata Architecture",
+      "Product Strategy",
+      "Remote Culture"
+    ],
+    "domains": [
+      "Data & Cloud Infra",
+      "Active Metadata",
+      "AI Context Layer"
+    ],
+    "interests": [
+      "Context layers for enterprise AI agents",
+      "Radical remote autonomy",
+      "Modern data teams"
+    ],
+    "bio": "Co-founder of Atlan (evolved out of SocialCops) building the active metadata and AI context layer for modern global enterprises.",
+    "notableHooks": [
+      "Turned internal data-tooling pain at SocialCops into a global category leader backed by GIC, Insight, and Peak XV",
+      "Frequently writes on building high-trust, remote-first engineering teams and AI context layers"
+    ],
+    "links": {
+      "website": "https://atlan.com"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}.{last}@atlan.com",
+      "maskedEmail": "p•••••r@atlan.com",
+      "candidatePatterns": [
+        "{first}.{last}@atlan.com",
+        "{first}@atlan.com",
+        "{f}{last}@atlan.com",
+        "{first}{last}@atlan.com",
+        "{first}_{last}@atlan.com"
+      ],
+      "mxProvider": "Google Workspace",
+      "mxValid": true,
+      "spfValid": true,
+      "dmarcPresent": true,
+      "confidenceScore": 85,
+      "verificationTier": "mx_pattern_high"
+    }
+  },
+  {
+    "id": "varun-banka-atlan",
+    "startupId": "atlan",
+    "name": "Varun Banka",
+    "role": "Co-founder",
+    "isTechnical": true,
+    "education": [
+      {
+        "institution": "Nanyang Technological University (NTU)",
+        "degree": "B.Eng",
+        "field": "Computer Engineering"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "SocialCops",
+        "role": "Co-founder"
+      }
+    ],
+    "skills": [
+      "Distributed Systems",
+      "TypeScript",
+      "Go",
+      "Kubernetes",
+      "Active Metadata",
+      "Enterprise Architecture"
+    ],
+    "domains": [
+      "Data & Cloud Infra",
+      "Active Metadata",
+      "AI Context Layer"
+    ],
+    "interests": [
+      "Metadata graphs",
+      "GitHub-style workflows for data",
+      "Developer-grade enterprise UX"
+    ],
+    "bio": "Co-founder of Atlan driving product engineering and platform architecture for collaborative enterprise metadata and AI context graphs.",
+    "notableHooks": [
+      "Built Atlan's open-API active metadata graph powering global enterprise data & AI stacks",
+      "Champions high-agency remote engineering culture started from Delhi NCR"
+    ],
+    "links": {
+      "website": "https://atlan.com"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}.{last}@atlan.com",
+      "maskedEmail": "v•••••a@atlan.com",
+      "candidatePatterns": [
+        "{first}.{last}@atlan.com",
+        "{first}@atlan.com",
+        "{f}{last}@atlan.com",
+        "{first}{last}@atlan.com",
+        "{first}_{last}@atlan.com"
+      ],
+      "mxProvider": "Google Workspace",
+      "mxValid": true,
+      "spfValid": true,
+      "dmarcPresent": true,
+      "confidenceScore": 85,
+      "verificationTier": "mx_pattern_high"
+    }
+  },
+  {
+    "id": "nishant-modak-last9",
+    "startupId": "last9",
+    "name": "Nishant Modak",
+    "role": "Co-founder & CEO",
+    "isTechnical": true,
+    "education": [
+      {
+        "institution": "Pune Institute of Computer Technology (PICT)",
+        "degree": "B.E.",
+        "field": "Computer Engineering"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "Helpshift",
+        "role": "VP of Engineering / Early Leader"
+      }
+    ],
+    "skills": [
+      "SRE",
+      "Observability",
+      "Go",
+      "Distributed Systems",
+      "Time-Series Databases"
+    ],
+    "domains": [
+      "Data & Cloud Infra",
+      "Observability",
+      "SRE & Telemetry"
+    ],
+    "interests": [
+      "High-cardinality metrics without bill shock",
+      "Streaming telemetry aggregation",
+      "Systems craftsmanship"
+    ],
+    "bio": "PICT alumnus and former Helpshift engineering leader co-founding Last9 to tame high-cardinality OpenTelemetry observability at internet scale.",
+    "notableHooks": [
+      "Built Last9's Levitate time-series warehouse serving massive live-streaming events like IPL-scale workloads",
+      "Writes deeply technical posts on Prometheus, OpenTelemetry, and SRE reliability engineering"
+    ],
+    "links": {
+      "website": "https://last9.io",
+      "twitter": "https://x.com/nishantmodak"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}@last9.io",
+      "maskedEmail": "n•••••t@last9.io",
+      "candidatePatterns": [
+        "{first}@last9.io",
+        "{first}.{last}@last9.io",
+        "{f}{last}@last9.io",
+        "{first}{last}@last9.io",
+        "{first}_{last}@last9.io"
+      ],
+      "mxProvider": "Google Workspace",
+      "mxValid": true,
+      "spfValid": true,
+      "dmarcPresent": true,
+      "confidenceScore": 85,
+      "verificationTier": "mx_pattern_high"
+    }
+  },
+  {
+    "id": "piyush-verma-last9",
+    "startupId": "last9",
+    "name": "Piyush Verma",
+    "role": "Co-founder & CTO",
+    "isTechnical": true,
+    "education": [
+      {
+        "institution": "Engineering Graduate",
+        "degree": "B.E."
+      }
+    ],
+    "pastCompanies": [
+      {
+        "company": "TrustingSocial",
+        "role": "CTO"
+      },
+      {
+        "company": "Simility (Acquired by PayPal)",
+        "role": "Engineering Leadership"
+      }
+    ],
+    "skills": [
+      "Go",
+      "Rust",
+      "ClickHouse",
+      "Prometheus",
+      "Kubernetes",
+      "Systems Programming"
+    ],
+    "domains": [
+      "Observability",
+      "High-Cardinality Time Series",
+      "Systems Engineering"
+    ],
+    "interests": [
+      "Streaming ingestion in Go/Rust",
+      "Operational simplicity",
+      "OpenTelemetry standards"
+    ],
+    "bio": "Systems-engineering veteran and Last9 CTO designing high-cardinality telemetry storage and streaming aggregation engines.",
+    "notableHooks": [
+      "Architected Last9's streaming telemetry data warehouse ingesting billions of high-cardinality events daily",
+      "Strong voice in India's systems programming and SRE engineering ecosystem"
+    ],
+    "links": {
+      "website": "https://last9.io",
+      "twitter": "https://x.com/piyushverma"
+    },
+    "emailDiscovery": {
+      "inferredPattern": "{first}@last9.io",
+      "maskedEmail": "p••••h@last9.io",
+      "candidatePatterns": [
+        "{first}@last9.io",
+        "{first}.{last}@last9.io",
+        "{f}{last}@last9.io",
+        "{first}{last}@last9.io",
+        "{first}_{last}@last9.io"
+      ],
+      "mxProvider": "Google Workspace",
+      "mxValid": true,
+      "spfValid": true,
+      "dmarcPresent": true,
+      "confidenceScore": 85,
+      "verificationTier": "mx_pattern_high"
+    }
+  }
+]
