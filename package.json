@@ -11,7 +11,8 @@
     "typecheck": "tsc --noEmit",
     "data:validate": "tsx scripts/validate-data.ts",
     "data:audit": "tsx scripts/audit-domains.ts",
-    "test:cv": "tsx scripts/test-cv-extractor.ts"
+    "test:cv": "tsx scripts/test-cv-extractor.ts",
+    "test:matcher": "tsx scripts/test-matcher.ts"
   },
   "dependencies": {
     "clsx": "^2.1.1",
