@@ -170,9 +170,9 @@ Deliver a frictionless Mapped-style onboarding flow where a user uploads their C
    - Users can add, edit, or delete any extracted skill, college, past company, or project before matching — making AI extraction transparent and controllable.
 
 #### Deliverables
-- [ ] `POST /api/parse-cv` working reliably on real PDFs & DOCXs
-- [ ] `lib/cv-extractor.ts` with unit tests on sample Indian resumes
-- [ ] Polished Onboarding view + 2 one-click demo candidate presets + client persistence
+- [x] `POST /api/parse-cv` working reliably on real PDFs (`unpdf`), DOCXs (`mammoth`), and pasted text
+- [x] `lib/cv-extractor.ts` with automated Indian resume unit tests (`pnpm test:cv`)
+- [x] Polished `BackgroundWorkspace` onboarding view + 2 one-click demo candidate presets + client persistence (`lib/storage.ts`)
 
 ---
 

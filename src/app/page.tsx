@@ -5,27 +5,50 @@ import {
   ArrowRight,
   Building2,
   CheckCircle2,
+  FileText,
   GraduationCap,
   MapPin,
   Search,
-  ShieldCheck,
   Sparkles,
   ExternalLink,
 } from "lucide-react";
 import { AppShell, type WorkspaceTab } from "@/components/layout/AppShell";
 import { EmailDiscoveryLab } from "@/components/email-lab/EmailDiscoveryLab";
+import { BackgroundWorkspace } from "@/components/onboarding/BackgroundWorkspace";
 import {
   ALL_SECTORS,
   CURATED_STARTUPS,
   EMAIL_AUDIT_REPORT,
   FOUNDERS_WITH_STARTUPS,
 } from "@/lib/data";
+import {
+  clearCandidateProfile,
+  loadCandidateProfile,
+  saveCandidateProfile,
+} from "@/lib/storage";
+import type { CandidateProfile } from "@/lib/schemas";
 import { cn, formatVerificationTier, getInitials } from "@/lib/utils";
 
 export default function HomePage() {
   const [activeTab, setActiveTab] = React.useState<WorkspaceTab>("discover");
+  const [profile, setProfile] = React.useState<CandidateProfile | null>(null);
   const [searchQuery, setSearchQuery] = React.useState("");
   const [selectedSector, setSelectedSector] = React.useState<string>("All");
+
+  React.useEffect(() => {
+    const saved = loadCandidateProfile();
+    if (saved) setProfile(saved);
+  }, []);
+
+  const handleProfileChange = (next: CandidateProfile) => {
+    setProfile(next);
+    saveCandidateProfile(next);
+  };
+
+  const handleResetProfile = () => {
+    clearCandidateProfile();
+    setProfile(null);
+  };
 
   const filteredFounders = React.useMemo(() => {
     const q = searchQuery.trim().toLowerCase();
@@ -55,62 +78,90 @@ export default function HomePage() {
     <AppShell
       activeTab={activeTab}
       onTabChange={setActiveTab}
+      candidateName={profile?.name || undefined}
       founderCount={FOUNDERS_WITH_STARTUPS.length}
       headerAction={
         <button
           type="button"
-          onClick={() => setActiveTab("email-lab")}
+          onClick={() => setActiveTab("background")}
           className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-ink text-white text-[13px] font-medium hover:bg-zinc-800 transition-colors"
         >
-          <ShieldCheck className="h-3.5 w-3.5" />
-          <span>Live DNS Verifier</span>
+          <FileText className="h-3.5 w-3.5" />
+          <span>{profile ? "Edit Background" : "Upload CV"}</span>
         </button>
       }
     >
+      {activeTab === "background" && (
+        <BackgroundWorkspace
+          profile={profile}
+          onProfileChange={handleProfileChange}
+          onResetProfile={handleResetProfile}
+          onContinueToDiscover={() => setActiveTab("discover")}
+        />
+      )}
+
       {activeTab === "email-lab" && <EmailDiscoveryLab />}
 
       {activeTab === "discover" && (
         <div className="space-y-5">
-          {/* Curated Database Banner */}
-          <section className="rounded-xl bg-surface border border-border p-5 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
-            <div className="space-y-1 max-w-2xl">
-              <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11.5px] font-medium bg-verified-soft text-emerald-700">
-                <CheckCircle2 className="h-3 w-3" />
-                Phase 1 Live · {CURATED_STARTUPS.length} Curated Indian Startups ·{" "}
-                {FOUNDERS_WITH_STARTUPS.length} Founders
-              </div>
-              <h2 className="text-[18px] font-semibold tracking-tight text-ink">
-                Curated Indian Startup Founder Pool
-              </h2>
-              <p className="text-[13px] leading-relaxed text-ink-secondary">
-                Hand-sourced, ToS-compliant pool of high-conviction Indian
-                startups across AI, DevTools, Consumer AI, Career-Tech, Fintech,
-                SaaS &amp; Cloud Infra — live-audited for MX/SPF/DMARC. Phase 2
-                &amp; 3 will personalize ranking against your uploaded CV.
-              </p>
-            </div>
-
-            <div className="grid grid-cols-3 gap-2.5 shrink-0">
-              <div className="rounded-lg border border-border bg-canvas px-3 py-2">
-                <div className="text-[11px] text-ink-muted">Startups</div>
-                <div className="text-[17px] font-semibold font-mono text-ink">
-                  {CURATED_STARTUPS.length}
+          {/* Active Profile / Onboarding Prompt Banner */}
+          {profile ? (
+            <section className="rounded-xl bg-surface border border-indigo-200/80 p-4 sm:p-5 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+              <div className="space-y-1">
+                <div className="inline-flex items-center gap-1.5 text-[11.5px] font-medium text-accent">
+                  <CheckCircle2 className="h-3.5 w-3.5" />
+                  Background Loaded · Ready for Phase 3 Semantic + Graph Ranking
                 </div>
+                <h2 className="text-[16px] font-semibold text-ink">
+                  {profile.name} — {profile.targetRole}
+                </h2>
+                <p className="text-[12.5px] text-ink-secondary">
+                  {profile.education[0]?.institution && (
+                    <span>{profile.education[0].institution} · </span>
+                  )}
+                  {profile.skills.length} skills · {profile.projects.length}{" "}
+                  projects · Interests: {profile.interests.slice(0, 3).join(", ")}
+                </p>
               </div>
-              <div className="rounded-lg border border-border bg-canvas px-3 py-2">
-                <div className="text-[11px] text-ink-muted">Founders</div>
-                <div className="text-[17px] font-semibold font-mono text-ink">
-                  {FOUNDERS_WITH_STARTUPS.length}
+              <button
+                type="button"
+                onClick={() => setActiveTab("background")}
+                className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg border border-border bg-canvas text-[12.5px] font-medium text-ink hover:bg-surface-subtle shrink-0"
+              >
+                <span>Edit Extracted Facts</span>
+                <ArrowRight className="h-3.5 w-3.5" />
+              </button>
+            </section>
+          ) : (
+            <section className="rounded-xl bg-surface border border-border p-5 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+              <div className="space-y-1 max-w-2xl">
+                <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11.5px] font-medium bg-accent-soft text-accent">
+                  <Sparkles className="h-3 w-3" />
+                  Step 1 · Add Your CV or Load a Demo Builder Profile
                 </div>
+                <h2 className="text-[17px] font-semibold tracking-tight text-ink">
+                  Personalize {FOUNDERS_WITH_STARTUPS.length} Indian Startup
+                  Founders to Your Background
+                </h2>
+                <p className="text-[13px] leading-relaxed text-ink-secondary">
+                  Upload a PDF/DOCX CV or click a 1-click demo profile so
+                  FoundrPath extracts your colleges, past companies, stack, and
+                  projects for transparent matching across{" "}
+                  {CURATED_STARTUPS.length} curated Indian startups (
+                  {EMAIL_AUDIT_REPORT.summary.mxValidPct}% verified MX).
+                </p>
               </div>
-              <div className="rounded-lg border border-border bg-canvas px-3 py-2">
-                <div className="text-[11px] text-ink-muted">Valid MX</div>
-                <div className="text-[17px] font-semibold font-mono text-verified">
-                  {EMAIL_AUDIT_REPORT.summary.mxValidPct}%
-                </div>
-              </div>
-            </div>
-          </section>
+              <button
+                type="button"
+                onClick={() => setActiveTab("background")}
+                className="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-ink text-white text-[13px] font-medium hover:bg-zinc-800 transition-colors shrink-0"
+              >
+                <FileText className="h-4 w-4" />
+                <span>Add Your Background</span>
+                <ArrowRight className="h-4 w-4" />
+              </button>
+            </section>
+          )}
 
           {/* Search & Sector Filters */}
           <div className="flex flex-col md:flex-row gap-3">
@@ -144,15 +195,16 @@ export default function HomePage() {
             </div>
           </div>
 
-          {/* Founder Cards */}
           <div className="text-[12px] text-ink-muted">
             Showing{" "}
             <span className="font-mono font-medium text-ink">
               {filteredFounders.length}
             </span>{" "}
-            of {FOUNDERS_WITH_STARTUPS.length} curated founders
+            of {FOUNDERS_WITH_STARTUPS.length} curated founders across{" "}
+            {CURATED_STARTUPS.length} Indian startups
           </div>
 
+          {/* Founder Cards */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             {filteredFounders.map(({ founder, startup }) => {
               const verification = formatVerificationTier(
@@ -164,7 +216,6 @@ export default function HomePage() {
                   className="rounded-xl bg-surface border border-border p-4 hover:border-border-strong transition-colors flex flex-col justify-between gap-3.5"
                 >
                   <div className="space-y-3">
-                    {/* Header Row */}
                     <div className="flex items-start justify-between gap-3">
                       <div className="flex items-start gap-3 min-w-0">
                         <div className="h-10 w-10 rounded-full bg-surface-subtle border border-border flex items-center justify-center text-[13px] font-semibold text-ink shrink-0">
@@ -195,12 +246,10 @@ export default function HomePage() {
                       </span>
                     </div>
 
-                    {/* Tagline */}
                     <p className="text-[12.5px] leading-relaxed text-ink-secondary">
                       {startup.tagline}
                     </p>
 
-                    {/* Background Signals */}
                     <div className="flex flex-wrap gap-x-4 gap-y-1.5 text-[11.5px] text-ink-muted">
                       {founder.education[0] && (
                         <span className="inline-flex items-center gap-1">
@@ -220,7 +269,6 @@ export default function HomePage() {
                       </span>
                     </div>
 
-                    {/* Tech Stack Chips */}
                     <div className="flex flex-wrap gap-1.5">
                       {startup.techStack.slice(0, 5).map((tech) => (
                         <span
@@ -233,7 +281,6 @@ export default function HomePage() {
                     </div>
                   </div>
 
-                  {/* Footer Email Telemetry */}
                   <div className="pt-3 border-t border-border flex items-center justify-between gap-2 text-[11.5px]">
                     <div className="flex items-center gap-2 min-w-0">
                       <span
@@ -274,36 +321,27 @@ export default function HomePage() {
         </div>
       )}
 
-      {(activeTab === "background" || activeTab === "tracker") && (
+      {activeTab === "tracker" && (
         <section className="rounded-xl bg-surface border border-border p-8 text-center space-y-3 max-w-xl mx-auto mt-8">
           <div className="h-10 w-10 rounded-xl bg-accent-soft text-accent flex items-center justify-center mx-auto">
             <Sparkles className="h-5 w-5" />
           </div>
           <h2 className="text-[16px] font-semibold text-ink">
-            {activeTab === "background"
-              ? "CV Upload & Structured Fact Extraction — Ships in Phase 2"
-              : "Outreach Pipeline CRM — Ships in Phase 5"}
+            Outreach Pipeline CRM — Ships in Phase 5
           </h2>
           <p className="text-[13px] text-ink-muted leading-relaxed">
-            {activeTab === "background"
-              ? "Upload a PDF/DOCX CV or fill guided questions to transparently extract your colleges, past companies, tech stack, and proof-of-work — then rank all 70 curated Indian startup founders automatically."
-              : "Track every founder from Draft Ready → Sent (Test) → Follow-up Due → Replied → Call Booked, with sent snapshots, 4-day follow-up drafts, and CSV export."}
+            Track every founder from Draft Ready → Sent (Test) → Follow-up Due →
+            Replied → Call Booked, with sent snapshots, 4-day follow-up drafts,
+            and CSV export.
           </p>
           <div className="pt-2 flex items-center justify-center gap-2">
             <button
               type="button"
-              onClick={() => setActiveTab("discover")}
+              onClick={() => setActiveTab("background")}
               className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-ink text-white text-[13px] font-medium hover:bg-zinc-800"
             >
-              <span>Browse 70 Curated Founders</span>
+              <span>Set Up Your Background</span>
               <ArrowRight className="h-3.5 w-3.5" />
-            </button>
-            <button
-              type="button"
-              onClick={() => setActiveTab("email-lab")}
-              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg border border-border bg-surface text-ink text-[13px] font-medium hover:bg-surface-subtle"
-            >
-              <span>Try Live DNS Lab</span>
             </button>
           </div>
         </section>
