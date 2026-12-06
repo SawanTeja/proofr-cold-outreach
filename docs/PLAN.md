@@ -47,9 +47,9 @@
 #### Deliverables
 - [x] Git repository initialized and published publicly on GitHub (`SawanTeja/proofr-cold-outreach`)
 - [x] `README.md`, `.gitignore`, `.env.example`, and `docs/PLAN.md` committed
-- [ ] User walkthrough notes from `mpped.com` captured (flows, visual tokens, gaps)
-- [ ] Next.js App Router scaffolded (`src/app`, `src/components`, `src/lib`, `src/data`, `scripts/`)
-- [ ] Design tokens configured in `globals.css` (Inter + JetBrains Mono, refined light palette, semantic status tokens)
+- [x] Next.js App Router scaffolded (`src/app`, `src/components`, `src/lib`, `data/`) with TypeScript, Zod v4 domain schemas, and verified production build
+- [x] Design tokens configured in `src/app/globals.css` (Inter + JetBrains Mono, refined light palette, semantic status tokens) and Mapped-inspired `AppShell` built
+- [ ] Optional: Add personal walkthrough notes after clicking through `https://mpped.com`
 
 #### Planned Folder Structure
 ```text

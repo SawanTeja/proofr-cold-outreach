@@ -1,0 +1,35 @@
+import type { Metadata } from "next";
+import { Inter, JetBrains_Mono } from "next/font/google";
+import "./globals.css";
+
+const inter = Inter({
+  subsets: ["latin"],
+  variable: "--font-inter",
+  display: "swap",
+});
+
+const jetbrainsMono = JetBrains_Mono({
+  subsets: ["latin"],
+  variable: "--font-jetbrains-mono",
+  display: "swap",
+});
+
+export const metadata: Metadata = {
+  title: "FoundrPath — AI Founder Outreach for Indian Startups",
+  description:
+    "Zero-API-key personalized cold-emailing and founder discovery workspace for Indian startups. Built for the Proofr Founding Full-Stack Internship assignment.",
+};
+
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
+  return (
+    <html lang="en" className={`${inter.variable} ${jetbrainsMono.variable}`}>
+      <body className="font-sans antialiased bg-canvas text-ink selection:bg-indigo-100 selection:text-indigo-950">
+        {children}
+      </body>
+    </html>
+  );
+}
