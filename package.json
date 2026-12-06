@@ -13,7 +13,9 @@
     "data:audit": "tsx scripts/audit-domains.ts",
     "test:cv": "tsx scripts/test-cv-extractor.ts",
     "test:matcher": "tsx scripts/test-matcher.ts",
-    "test:composer": "tsx scripts/test-composer.ts"
+    "test:composer": "tsx scripts/test-composer.ts",
+    "test:e2e": "tsx scripts/e2e-smoke.ts",
+    "test:all": "pnpm data:validate && pnpm test:cv && pnpm test:matcher && pnpm test:composer && pnpm typecheck && pnpm lint && pnpm build && pnpm test:e2e"
   },
   "dependencies": {
     "clsx": "^2.1.1",

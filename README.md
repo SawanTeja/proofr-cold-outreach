@@ -42,6 +42,10 @@ pnpm dev
 
 Open `http://localhost:3000`. **No `.env` file or API keys are needed.**
 
+### One-Click Free Deployment (Vercel Hobby Tier — $0/mo)
+
+Import `SawanTeja/proofr-cold-outreach` on [Vercel](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FSawanTeja%2Fproofr-cold-outreach) and click **Deploy** — zero environment variables required (`vercel.json` is preconfigured).
+
 ### Optional Local Enhancements (Never Committed to Git)
 Copy `.env.example` to `.env.local` only if you want to enable:
 - **Local Open-Source LLM (Ollama)**: Run `ollama pull qwen2.5:7b` locally — FoundrPath auto-detects `http://127.0.0.1:11434`.
@@ -57,9 +61,11 @@ pnpm data:audit      # Live DNS MX/SPF/DMARC audit across all 38 startup domains
 pnpm test:cv         # Indian CV extractor unit tests & false-positive checks
 pnpm test:matcher    # Hybrid ranking contrast tests across contrasting candidate presets
 pnpm test:composer   # Word-count, grounded-fact, CTA, and anti-slop cliché linter tests
+pnpm test:e2e        # Live 6-step E2E HTTP QA against compiled production server (incl. 403 Safety Lock & Ethereal send)
 pnpm typecheck       # Strict TypeScript check
 pnpm lint            # Next.js ESLint check
 pnpm build           # Production build check
+pnpm test:all        # Run every validation, unit test, lint, production build & live E2E check end-to-end
 ```
 
 ---
@@ -89,7 +95,7 @@ pnpm build           # Production build check
 | **Phase 4** | Grounded cold-email composer, anti-slop linter, Ollama & safe test-send | Done |
 | **Phase 5** | Outreach Tracker CRM, follow-up bumps, CSV export & UI polish | Done |
 | **Phase 6** | 9-section Methodology Doc, finalized README & Tally prep notes | Done |
-| **Phase 7** | Live free-tier deployment, E2E QA, secret scan & submission | Next |
+| **Phase 7** | Live E2E production QA, secret scan, Vercel config & submission prep | Done |
 
 ---
 

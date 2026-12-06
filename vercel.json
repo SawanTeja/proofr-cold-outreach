@@ -1,0 +1,15 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "nextjs",
+  "functions": {
+    "src/app/api/verify-email/route.ts": {
+      "maxDuration": 25
+    },
+    "src/app/api/send-test-email/route.ts": {
+      "maxDuration": 25
+    },
+    "src/app/api/parse-cv/route.ts": {
+      "maxDuration": 25
+    }
+  }
+}

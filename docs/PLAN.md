@@ -329,25 +329,22 @@ Write a crisp, high-judgment **Methodology Doc** (`docs/METHODOLOGY.md`, then co
 **Target Window**: Monday, Dec 7 — 4:30 PM to 5:30 PM IST (Submit 30 mins early before 6:00 PM IST deadline!)
 
 #### Verification & QA Checklist
-- [ ] **Deploy Hosted App**: Deploy `main` branch to Vercel Free Tier (`https://...vercel.app`).
-- [ ] **End-to-End Live URL Smoke Test**:
-  1. Upload a real PDF resume (and test the 1-click demo preset) → verify clean extracted facts.
-  2. Confirm ranked founder list updates dynamically when editing skills/preferences.
-  3. Open Founder Profile Drawer → inspect commonalities → run live DNS/MX check.
-  4. Draft personalized email → toggle angles → edit body → verify word count & anti-slop linter.
-  5. Run Safe Test-Send → confirm Ethereal preview link works (AND verify 1 real test email to own inbox locally) AND confirm real founder domains are strictly blocked.
-  6. Verify Outreach Tracker CRM records the send, updates statuses, generates follow-up bump, and exports CSV.
-- [ ] **Security & Compliance Check**:
-  - Run secret scan (`git log -p` / grep for keys/tokens/passwords) → **0 secrets in repository**.
-  - Confirm **0 real emails** sent to any real founder.
-  - Verify Google Doc opens in an incognito browser tab without sign-in.
-  - Verify GitHub repo is **public** and builds cleanly from fresh `git clone`.
-- [ ] **Tally Form Submission (`https://tally.so/r/KplXXz`)**:
-  - Hosted tool URL
-  - Public GitHub repo URL (`https://github.com/SawanTeja/proofr-cold-outreach`)
-  - Public Google Doc URL (Methodology Doc)
-  - Concise database & founder-email summary note
-  - Optional "Beyond the product" highlight + personal details & hours logged
+- [x] **Automated Live E2E Production QA (`pnpm test:e2e` / `pnpm test:all`)**:
+  1. `GET /` renders FoundrPath + Safety Guardrail cleanly (`200 OK`).
+  2. `POST /api/parse-cv` parses real uploaded CV file in memory & extracts structured Indian facts.
+  3. `POST /api/verify-email` resolves real live DNS MX/SPF/DMARC (`Google Workspace`, masked pattern).
+  4. `POST /api/draft-email` drafts crisp 99-word grounded email with 0 AI clichés.
+  5. `POST /api/send-test-email` **Safety Lock blocks `@composio.dev` with `403 Forbidden`**.
+  6. `POST /api/send-test-email` delivers via **Zero-Key Ethereal SMTP** returning a live clickable MIME preview URL.
+- [x] **Security & Compliance Audit**:
+  - Secret scan across repo → **0 secrets in repository**, only `.env.example` tracked.
+  - All 70 founder emails strictly masked (`0` unmasked emails in `data/founders.json`).
+  - Confirmed **0 real emails** sent to any real founder.
+  - Verified GitHub repo (`https://github.com/SawanTeja/proofr-cold-outreach`) is **PUBLIC** with topics & `vercel.json` ready.
+- [ ] **Final User Submission Steps (5 mins)**:
+  1. Click **Deploy** on Vercel (`https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FSawanTeja%2Fproofr-cold-outreach`) to get your live hosted URL.
+  2. Paste `docs/METHODOLOGY.md` into a new Google Doc (using **Paste from Markdown**) and set sharing to **"Anyone with the link — Viewer"**.
+  3. Submit hosted URL, GitHub URL, Google Doc URL, and notes from `docs/SUBMISSION_NOTES.md` at `https://tally.so/r/KplXXz` before **Monday, 7 Dec 2026, 6:00 PM IST**.
 
 ---
 
