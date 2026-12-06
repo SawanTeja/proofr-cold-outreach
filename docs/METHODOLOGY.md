@@ -1,282 +1,118 @@
-# FoundrPath — Methodology Document
+# FoundrPath — Methodology
 
-> **Assignment**: Proofr Founding Full-Stack Tech. Internship — Build a Cold-Emailing Tool for Indian Startups (Reference: `mpped.com`)  
-> **Repository**: https://github.com/SawanTeja/proofr-cold-outreach  
-> **Stack Philosophy**: Zero API keys required · $0/month prototype run cost · Open-source & standard-protocol first · Hard safety guardrails (zero real founders emailed)
-
----
+**Repo:** https://github.com/SawanTeja/proofr-cold-outreach
 
 ## Approach
 
-### The Problem as I Understood It
-Breaking into high-agency Indian startups rarely happens through job-board portals — it happens through direct, high-signal outreach to founders and early engineering leaders. Yet candidate cold outreach fails for three structural reasons:
+Most cold emails from students and engineers to startup founders get ignored for predictable reasons. People either send generic ChatGPT paragraphs ("I hope this email finds you well, I am deeply passionate about your mission...") or guess emails blindly and forget to follow up.
 
-1. **Discovery friction**: Candidates don't know *which* Indian startups match their exact tech stack, stage appetite, or shared alumni/company network.
-2. **AI-slop personalization**: Pasting a resume into ChatGPT produces generic, 200-word emails (*"I hope this email finds you well, I am deeply passionate about your cutting-edge synergy..."*) that founders archive in two seconds. Worse, unconstrained LLMs routinely hallucinate shared ties or fake product compliments.
-3. **Unverified addresses & messy tracking**: Candidates guess founder emails blindly without checking mail infrastructure or catch-all risk, and lose track of who needs a polite 4-day follow-up.
+Taking `mpped.com` as the reference flow, I built **FoundrPath** for Indian startups. A user uploads a CV (PDF, DOCX, or TXT) or pastes their bio, reviews and edits the extracted facts, gets a ranked list of founders with clear reasons for each match, inspects each founder in a slide-over drawer, edits a short email grounded strictly in what they have in common, sends a safe test email to themselves, and tracks everything in a lightweight CRM.
 
-### What I Built (**FoundrPath**)
-Taking inspiration from Mapped (`mpped.com`) — clean, calm, split-pane productivity workflows centered around *commonalities* — I built **FoundrPath**, an end-to-end founder outreach tool purpose-built for **Indian startups**:
-
-1. **Add Your Background**: Stateless in-memory CV upload (**PDF**, **DOCX**, **TXT/MD**) or pasted bio + guided calibration questions, outputting fully editable structured fact chips (education, past companies, skills, interests, shipped projects) plus two contrasting 1-click demo presets.
-2. **Curated Indian Startup Database**: 38 manually sourced, fact-checked Indian startups and 70 founders across 7 tech verticals, complete with public provenance links and personal selection theses.
-3. **Explainable Hybrid Ranking**: Scores all 70 founders in ~25ms using corpus-IDF semantic similarity + a structured Commonality Graph, showing *exact* `Your Fact ↔ Founder Fact` evidence pairs and a transparent 5-signal score breakdown.
-4. **Founder Profile & Live DNS View**: Mapped-style slide-over drawer displaying career history, startup thesis, verified public hooks, and an interactive live DNS MX/SPF/DMARC email verifier.
-5. **Fact-Grounded Email Composer & Safe Test-Send**: Generates concise (<115-word), zero-cliché cold emails strictly from verified commonalities across 3 selectable angles, backed by a live anti-slop linter, optional local open-source **Ollama** integration, and a **hard server-side safety block** preventing real founder sends (delivering safely via a zero-key **Ethereal Live SMTP Sandbox** or optional local self-SMTP).
-6. **Outreach Tracker CRM & Email Economics Lab**: Full 6-stage outreach pipeline (`Draft Ready` → `Sent (Test)` → `Follow-up Due` → `Replied` → `Call Booked` → `Archived`), 1-click 4-day follow-up bump generator, sent email snapshots, CSV export, and an interactive per-1,000 founder verification cost calculator.
-
-### Going from a Minimal Brief to a Product
-Rather than building thin UI screens over mock data or hiding paid OpenAI/Apollo API keys, I structured the build around **three founding-engineer bets**:
-- **Evidence-first architecture**: Define strict Zod schemas (`src/lib/schemas.ts`) where matching outputs explicit `CommonalityEdge` objects, and the email composer *only* cites those verified edges.
-- **Zero-API-key truthfulness**: Every single step — PDF/DOCX parsing, live DNS MX/SPF/DMARC resolution, semantic ranking, email drafting, and live SMTP test-sending — runs end-to-end with **0 API keys** and **$0 hosting cost**.
-- **Test-driven iteration**: Added automated verification scripts for dataset integrity (`pnpm data:validate`), CV extraction false-positive prevention (`pnpm test:cv`), contrasting candidate ranking (`pnpm test:matcher`), and email word-count/cliché linting (`pnpm test:composer`).
-
----
+My main rule while building from this minimal brief was to make every single step genuinely work with **zero API keys** and **$0 hosting cost**, without faking results or risking accidental emails to real founders. I started by locking the data schemas in Zod (`src/lib/schemas.ts`), curated and fact-checked the startup dataset, ran real DNS lookups against all startup domains, and wrote quick test scripts for CV parsing, ranking contrast, and email quality so bugs showed up early.
 
 ## Data sourcing
 
-### Selection Thesis: Startups I Would Genuinely Want to Work At
-Instead of scraping a noisy 500-company dump of defunct or service-agency businesses, I applied a deliberate **Founding Engineer Filter** to curate **38 high-conviction Indian startups (70 founders)**:
+Instead of scraping a huge noisy list of random companies, I curated **38 Indian startups and 70 founders** that I would genuinely want to work at as an early full-stack/AI engineer.
 
-1. **Product & Technical Craft**: Teams building real foundational/applied AI, developer tools, consumer AI with distribution, career/hiring tech, modern fintech APIs, high-craft B2B SaaS, or distributed data/cloud infrastructure.
-2. **Founder Accessibility**: Weighted toward Pre-Seed, Seed, Series A, and lean bootstrapped/product-led teams where a crisp cold email to a co-founder genuinely gets read (alongside select iconic Series B/Growth engineering cultures like Atlan, Setu, Appsmith, Sprinto, and Ultrahuman).
-3. **Credible Signal & Traction**: Backed by Y Combinator (S20, W21, W22, W23, S24), Lightspeed, Peak XV/Surge, Elevation, Accel, Khosla Ventures, Nexus, Blume, or strong open-source community adoption (20k–65k+ GitHub stars across Hoppscotch, Appsmith, ToolJet, SigNoz, Composio, Portkey, Keploy).
-4. **Geographic & Ecosystem Diversity**: Bengaluru, Delhi NCR, Mumbai, Pune, Chennai, Kochi, and India-remote — spanning diverse Indian alumni networks (IIT Bombay, IIT Delhi, IIT Madras, IIT Kanpur, IIT Kharagpur, IIT Roorkee, IIT Guwahati, IIT Jodhpur, NIT Surathkal, NIT Trichy, NIT Warangal, MNNIT, IIIT Hyderabad, IIIT Allahabad, BITS Pilani, DTU, PICT, Pune Univ., PES, NTU, Stanford, CMU, Columbia).
+My filter was simple:
+- Strong product or technical depth (AI/agents, developer tools, consumer AI, career/hiring tech, fintech infra, B2B SaaS, and data/cloud infra).
+- Mostly Pre-Seed to Series A plus a few high-craft bootstrapped or growth-stage engineering teams (like Setu, Appsmith, Ultrahuman, Atlan, and Sprinto) where engineering culture is strong.
+- Real proof of traction: YC batches (S20–S24), Lightspeed, Peak XV/Surge, Elevation, Accel, Khosla, or active open-source communities on GitHub.
+- Spread across Bengaluru, Delhi NCR, Mumbai, Pune, Chennai, Kochi, and remote teams, covering a mix of IIT, NIT, IIIT, BITS, DTU, PICT, and other backgrounds.
 
-### Sector Breakdown (`data/startups.json` & `data/founders.json`)
+**Breakdown:** 9 AI & Agents (Sarvam AI, Composio, Smallest.ai, Portkey, Maxim AI, TrueFoundry, Emergent, Supermemory, Bolna), 6 Developer Tools (Appsmith, ToolJet, Hoppscotch, Requestly, Keploy, SigNoz), 5 Consumer AI (Ultrahuman, Kuku FM, Seekho, Dashtoon, Gan.ai), 5 Career & Hiring Tech (Peerlist, Topmate, Weekday, Cutshort, Kula), 5 Fintech & Infra (Setu, Decentro, Jar, Plum, Hyperface), 4 B2B SaaS (Atomicwork, Sprinto, Rocketlane, Clueso), and 4 Data & Cloud Infra (Neysa, Hevo Data, Atlan, Last9).
 
-| Sector | Startups | Examples |
-| :--- | :---: | :--- |
-| **AI & Agents** | 9 | Sarvam AI, Composio, Smallest.ai, Portkey, Maxim AI, TrueFoundry, Emergent, Supermemory, Bolna |
-| **Developer Tools** | 6 | Appsmith, ToolJet, Hoppscotch, Requestly, Keploy, SigNoz |
-| **Consumer AI** | 5 | Ultrahuman, Kuku FM, Seekho, Dashtoon, Gan.ai |
-| **Career & Hiring Tech** | 5 | Peerlist, Topmate, Weekday, Cutshort, Kula |
-| **Fintech & Infra** | 5 | Setu, Decentro, Jar, Plum, Hyperface |
-| **B2B SaaS** | 4 | Atomicwork, Sprinto, Rocketlane, Clueso |
-| **Data & Cloud Infra** | 4 | Neysa, Hevo Data, Atlan, Last9 |
-| **Total** | **38** | **70 verified founders** |
-
-### ToS-Compliant Public Sourcing Workflow
-- **Sources Used**: Official startup websites and careers pages, public Y Combinator company directory pages, public GitHub organizations and maintainer profiles, official press funding announcements, and public founder interviews/podcasts.
-- **No Rule-Breaking Scraping**: Zero LinkedIn login-wall scraping, zero automated credentialed crawlers, and zero purchased contact dumps.
-- **Provenance & Validation**: Every startup record stores `sourceUrls[]` plus an explicit `whyWorkHere` thesis. Running `pnpm data:validate` validates all 38 startups and 70 founders against strict Zod schemas, checks domain uniqueness, and verifies referential integrity. Every founder's details were fact-checked (catching real edge cases like exact co-founder rosters and avoiding guessed graduation years).
-
----
+Everything was sourced manually from public pages (official company websites, public YC directory pages, public GitHub repos, funding announcements, and founder interviews). No LinkedIn scraping behind logins and no bought lists. Each startup keeps its `sourceUrls` and a short note on why it is worth working there, validated by `pnpm data:validate`. Fact-checking caught a few real mistakes early (for example, verifying exact co-founder lists instead of relying on memory and skipping graduation years when they were not public).
 
 ## Email-finding method
 
-### 5-Stage Frugal Discovery & Verification Waterfall
-Commercial outreach stacks burn $50–$120 per 1,000 contacts by hitting paid APIs first. Our pipeline reverses that order — exhausting **$0 public and protocol-level checks first** and spending selectively only on unresolved high-priority misses:
+Commercial outreach tools usually hit paid APIs first and spend $50–$120 per 1,000 contacts. A much cheaper way is to run free public and DNS checks first, and only pay for verification on the tricky leftovers:
 
-1. **Stage 1 — Domain Hygiene ($0)**: Normalize official company domain from curated DB and reject parked/invalid hostnames.
-2. **Stage 2 — Public Zero-Cost OSINT ($0)**: Check public company pages (`/contact`, `/about`, `/.well-known/security.txt`), press kits, and **public GitHub commit/maintainer metadata** (especially effective for technical Indian startup founders — directly resolves ~15–22% of technical founders at $0).
-3. **Stage 3 — Startup-Stage Pattern Inference ($0)**: Generate ranked canonical email hypotheses weighted by team size:
-   - **Teams `<50` (Pre-Seed/Seed)**: `{first}@domain` (**64%** prior), `{first}.{last}@domain` (20%), `{f}{last}@domain` (8%), `{first}{last}@domain` (5%), `{first}_{last}@domain` (3%).
-   - **Teams `50+` (Series A/B/Growth)**: `{first}.{last}@domain` (**52%** prior), `{first}@domain` (28% — founders often keep original short aliases), `{f}{last}@domain` (10%), `{first}{last}@domain` (6%), `{first}_{last}@domain` (4%).
-4. **Stage 4 — Live DNS MX, SPF & DMARC Verification ($0 — Built & Live in FoundrPath)**:
-   - Uses Node `dns/promises` (`src/lib/email-finder.ts` + `POST /api/verify-email`) with automatic public DNS fallback (`1.1.1.1`/`8.8.8.8`) to verify active MX exchanges, fingerprint the mail provider (Google Workspace, Microsoft 365, Zoho, Cloudflare Email Routing, Enterprise Gateway), and inspect `SPF (v=spf1)` and `DMARC (v=DMARC1)` policies.
-5. **Stage 5 — Catch-All Detection & Selective Mailbox Probing (Production Scale)**:
-   - **Honest Engineering Reality**: Serverless platforms (Vercel/AWS Lambda) and residential ISPs block outbound TCP port 25, and ~35–45% of Google Workspace / Cloudflare-routed Indian startup domains enable catch-all routing (accepting `RCPT TO` for any random mailbox!).
-   - Therefore, our prototype **honestly caps DNS+pattern confidence at 96/100** and explicitly flags catch-all likelihood (`high`/`medium`/`low`) instead of faking "100% verified."
-   - At production scale, we run **rate-limited SMTP `RCPT TO` (stopping strictly before `DATA`)** or low-cost bulk verification (MillionVerifier/Reoon) ONLY on the remaining ~75% unresolved patterns, and invoke catch-all-aware verification (BounceBan) / enrichment credits ONLY for the top ~20% high-match ambiguous founders.
+1. **Public OSINT ($0):** Check company `/contact` or `/about` pages and public GitHub commit metadata. For technical Indian founders, public GitHub profiles alone confirm roughly 15–22% of email formats for free.
+2. **Team-size pattern priors ($0):** Early Indian startups (<50 people) mostly use `{first}@domain` (~64% prior) followed by `{first}.{last}@domain` (~20%). Larger teams (50+) flip to `{first}.{last}@domain` (~52%) and `{first}@domain` (~28%).
+3. **Live DNS verification ($0, built into the app):** `POST /api/verify-email` uses Node's `dns/promises` to check MX records, identify the mail provider, and read SPF (`v=spf1`) and DMARC (`v=DMARC1`) policies.
+4. **Catch-all awareness & selective probing:** Outbound port 25 is blocked on Vercel and most home networks, and many Google Workspace / Cloudflare domains act as catch-alls (they accept `RCPT TO` for any random mailbox). Because of that, FoundrPath caps DNS+pattern confidence at 96/100 and explicitly labels catch-all risk instead of pretending addresses are 100% verified. All founder addresses are also masked in the UI (like `s•••m@composio.dev`).
 
-### Empirical Live DNS Audit Across Our 38 Curated Indian Startups
-Running `pnpm data:audit` (`scripts/audit-domains.ts` → `data/email-audit-report.json`) live against all 38 real Indian startup domains yielded:
+**Real audit on my 38 curated domains (`pnpm data:audit`):**
+- **38/38 (100%)** resolved valid MX records
+- **34/38 (89.5%)** run on **Google Workspace**, 2 on Microsoft 365, 1 on an enterprise gateway (`portkey.ai`), and 1 on Cloudflare Email Routing (`supermemory.ai`, flagged high catch-all risk)
+- **35/38 (92.1%)** had valid SPF and **37/38 (97.4%)** had active DMARC
 
-| Metric | Live Measured Result | Engineering Insight |
-| :--- | :---: | :--- |
-| **Valid MX Domains** | **38 / 38 (100.0%)** | Zero dead or mistyped domains in our curated pool. |
-| **Google Workspace** | **34 / 38 (89.5%)** | Overwhelming dominance among Indian startups; confirms why Google catch-all awareness & `{first}@` priors are essential. |
-| **Microsoft 365** | **2 / 38 (5.3%)** | Enterprise-leaning startups (`atomicwork.com`, `neysa.ai`). |
-| **Enterprise Security Gateway** | **1 / 38 (2.6%)** | `portkey.ai` (lower catch-all ambiguity, stricter gateway). |
-| **Cloudflare Email Routing** | **1 / 38 (2.6%)** | `supermemory.ai` (high catch-all likelihood — explicitly flagged!). |
-| **Valid SPF (`v=spf1`)** | **35 / 38 (92.1%)** | Strong outbound mail hygiene across modern Indian startups. |
-| **Active DMARC (`v=DMARC1`)** | **37 / 38 (97.4%)** | Near-universal DMARC adoption. |
-| **Average Confidence Score** | **87 / 100** | Transparently combines MX + provider + SPF/DMARC + pattern prior + public signals. |
+**Estimated cost per 1,000 founders:**
 
-*(All addresses in the UI are masked, e.g., `s•••m@composio.dev`, so unverified/real founder emails are never exposed in plain text.)*
-
-### Cost per 1,000 Founders (3-Tier Unit Economics)
-
-| Pipeline Tier | Workflow | Cost / 1,000 Founders | Expected Deliverable | Bounce Risk |
+| Approach | How it works | Cost / 1k | Deliverable | Bounce risk |
 | :--- | :--- | :---: | :---: | :--- |
-| **Tier A: Frugal Open-Source DIY** | Free GitHub/public OSINT + Free DNS MX/SPF/DMARC + self-hosted SMTP `RCPT` verifier (e.g., Reacher) on a $5/mo clean VPS w/ rDNS & port 25 (amortized across 4k checks/mo) | **~$1.25** | 62% – 72% | Moderate (4–7% on catch-all domains) |
-| **Tier B: Recommended Hybrid Production** *(Best ROI)* | Free OSINT + DNS resolves ~20% & filters dead domains ($0) → MillionVerifier/Reoon bulk check on ~750 founders × 2 top patterns (~$1.50) → BounceBan catch-all / selective Prospeo/Hunter credits ONLY on ~200 high-match misses (~$4.90) | **~$6.40** | **88% – 93%** | **Low (<1.8%)** |
-| **Tier C: Commercial SaaS Baseline** | Apollo.io / Hunter.io finder credits (~$68) + ZeroBounce verification (~$10) | **~$78.00** | 90% – 94% | Low (<1.5%) |
+| **DIY Open-Source** | Free OSINT + DNS + self-hosted SMTP `RCPT` check on a $5/mo VPS with port 25 | ~$1.25 | 62–72% | 4–7% (catch-alls) |
+| **Hybrid (Recommended)** | Free OSINT + DNS cuts ~25% up front → MillionVerifier/Reoon bulk verify on ~750 founders × 2 patterns (~$1.50) → BounceBan/Hunter only on ~200 high-priority misses (~$4.90) | **~$6.40** | **88–93%** | **<1.8%** |
+| **All-Commercial SaaS** | Apollo/Hunter credits (~$68) + ZeroBounce (~$10) | ~$78.00 | 90–94% | <1.5% |
 
-**Bottom line**: The Hybrid Production Waterfall cuts cost by **~91% ($6.40 vs $78.00 per 1,000 founders)** while keeping bounce rates safely below 2% to protect sender domain reputation.
-
----
+The hybrid waterfall is roughly 90% cheaper than standard commercial tools while keeping bounce rates under 2%.
 
 ## Matching and personalisation
 
-### Explainable 5-Signal Hybrid Ranking Formula (`src/lib/matcher.ts`)
-Every `(Candidate, Founder + Startup)` pair receives a transparent score out of **100** in **~25ms across all 70 founders**:
+Every founder is scored out of 100 in ~25ms (`src/lib/matcher.ts`) using five clear buckets:
+- **Semantic similarity (30 pts):** A lightweight corpus TF-IDF + concept-expansion cosine score (`src/lib/semantic.ts`) that connects related terms like `Next.js` ↔ `frontend/fullstack`, `OpenTelemetry` ↔ `observability`, or `UPI` ↔ `payments`.
+- **Tech stack & role fit (25 pts):** Normalized overlap between the candidate's skills/projects and the startup's stack and open roles.
+- **Domain overlap (20 pts):** Matches stated interests against startup sectors and founder domains.
+- **Shared background (15 pts):** Exact college match (+11 pts), shared college ecosystem like IIT↔IIT (+4 pts, labeled honestly as ecosystem rather than same campus), shared past company (+9 pts), or shared open-source activity (+4 pts).
+- **Stage & location (10 pts):** Preferred startup stage and city/remote match.
 
-| Signal | Max Points | How It Works |
-| :--- | :---: | :--- |
-| **1. Semantic Alignment** | **30** | Normalized corpus-IDF + domain-concept cosine similarity (`src/lib/semantic.ts`) mapping specialized terms onto shared latent concepts (`Next.js ↔ frontend/fullstack`, `OpenTelemetry ↔ observability/SRE`, `MCP ↔ AI agents/tool-calling`, `UPI ↔ payments/fintech`). |
-| **2. Tech Stack & Role Fit** | **25** | Alias-normalized overlap between candidate's skills/projects and startup's `techStack` + founder `skills` (up to 19 pts), plus target role alignment with `startup.hiringRoles` (up to 6 pts). |
-| **3. Domain & Thesis Overlap** | **20** | Matches candidate interests against `startup.sector`, `subSectors[]`, and `founder.domains[]`. |
-| **4. Shared Background / Network** | **15** | Exact alma mater match (**+11 pts**) vs honest shared college ecosystem tier like `IIT ↔ IIT` (**+4 pts**, never falsely claiming same campus), exact past company overlap (**+9 pts**), and shared open-source builder ethos (**+4 pts**). |
-| **5. Stage & Location Fit** | **10** | Matches user's preferred startup stages (Pre-Seed/Seed/Series A/etc.) and Indian cities or remote-friendly toggle. |
+To verify the ranking actually moves when the candidate changes, `pnpm test:matcher` tests two demo profiles: a Full-Stack AI student from NIT Surathkal ranks Composio (85%), Bolna (79%), and ToolJet (78%) at the top, while a Go/ClickHouse backend engineer from IIT Madras ranks SigNoz (93%, 92%), Setu (86%), Hevo Data (81%), and Last9 (79%) with zero overlap in the top 5.
 
-### Verified Ranking Contrast (`pnpm test:matcher`)
-Testing two contrasting Indian engineer presets proves the engine genuinely adapts to candidate background (**0 top-5 overlap**):
-- **Aarav Sharma** *(Full-Stack AI Builder · Next.js/TypeScript/Python/MCP · NIT Surathkal · Ex-Postman)* → **#1 Soham Ganatra (Composio, 85%)**, **#2 Karan Vaidya (Composio, 85%)**, **#3 Maitreya Wagh (Bolna, 79%)**, **#4 Navaneeth PK (ToolJet, 78%)**, **#5 Prateek Sachan (Bolna, 78%)**.
-- **Meera Nair** *(Backend & Fintech Systems · Go/Rust/ClickHouse/OpenTelemetry/Kafka/UPI · IIT Madras · Ex-Razorpay & Microsoft)* → **#1 Pranay Prateek (SigNoz, 93%)**, **#2 Ankit Nayan (SigNoz, 92%)**, **#3 Nikhil Kumar (Setu, 86%)**, **#4 Sourabh Agarwal (Hevo Data, 81%)**, **#5 Piyush Verma (Last9, 79%)**.
-
-### Keeping Every Email True, Concise & Personal
-To eliminate AI hallucinations and generic fluff, FoundrPath uses **Bipartite Fact Grounding** (`src/lib/email-composer.ts`):
-1. **Strict Fact Inputs**: The matcher outputs explicit `CommonalityEdge[]` pairs (`Your Fact ↔ Founder Fact`) and selects the candidate's **single highest-overlap project** for *that specific startup*. Both the instant Zero-Key Grounded Engine and the optional Local Ollama LLM prompt receive *only* these verified facts.
-2. **3 Authentic Founder Outreach Angles**:
-   - *Proof-of-Work Builder*: Leads with startup's recent milestone + candidate's most relevant shipped build + matching stack.
-   - *Shared Background*: Leads with verified alumni, past company, or open-source ties.
-   - *Product & Milestone*: Leads with an informed observation on a founder's verified `notableHook` and Day-1 engineering contribution.
-3. **Interactive Fact-Weaving & Live Anti-Slop Linter**:
-   - Real-time word-count meter targeting the founder sweet spot (**60–115 words**, ~25–35s read).
-   - **16-phrase AI-Cliché Detector** flagging phrases like *"I hope this email finds you well"*, *"deeply passionate"*, *"synergy"*, *"thrilled to"*, and *"cutting-edge"*.
-   - Explicit **Cited Facts checklist** + 1-click `+ Weave` buttons for verified commonalities and public founder hooks.
-   - Crisp ~35-word **4-Day Follow-Up Bump** generator (zero guilt-tripping).
-
----
+**Keeping emails personal and truthful:** The matcher outputs explicit `Your Fact ↔ Founder Fact` pairs and picks the candidate's single most relevant project for that startup. Both the default instant composer and the optional local Ollama prompt only receive those verified facts. Users can switch across three angles (*Proof-of-Work*, *Shared Background*, *Product & Milestone*), weave in extra verified hooks with one click, and get live feedback from a quality linter that checks word count (targeting 60–115 words), clear ask, and 16 banned AI clichés.
 
 ## Tools and AI used
 
-### Open-Source & Free Runtime Stack (Zero API Keys Required)
-- **CV Binary Parsing**: `unpdf` (serverless-safe PDF text extraction) + `mammoth` (DOCX text extraction) + custom Indian-context section & ontology extractor (`src/lib/cv-extractor.ts`).
-- **Semantic Matching**: Custom zero-dependency corpus-IDF + concept-graph cosine engine (`src/lib/semantic.ts`) — runs in ~25ms with $0 inference cost.
-- **Email Drafting**:
-  - *Primary (Always-On, $0)*: Fact-grounded NLG engine (`src/lib/email-composer.ts`) with word-boundary sentence trimming and anti-slop linter.
-  - *Optional Local Open-Source LLM ($0)*: Native **Ollama** adapter (`src/app/api/draft-email/route.ts`) that auto-detects locally running open-source models (`qwen2.5:7b`, `llama3.2:3b`, `gemma3:4b`) at `http://127.0.0.1:11434` using strict JSON fact-only prompts, falling back cleanly if Ollama isn't running.
-- **Live DNS Verification**: Built-in Node.js `dns/promises` (`resolveMx`, `resolveTxt`) with public DNS fallback (`1.1.1.1`/`8.8.8.8`).
-- **Safe Test Email Delivery**: `nodemailer` + **Ethereal Email** (`nodemailer.createTestAccount()`), which provides a free, zero-signup disposable SMTP server with live clickable MIME preview links (`https://ethereal.email/message/...`) so anyone testing the hosted app verifies real SMTP transmission without configuring credentials.
+**Runtime (all free, zero API keys):**
+- `unpdf` and `mammoth` for stateless in-memory PDF and DOCX resume parsing, paired with a custom Indian-context fact extractor (`src/lib/cv-extractor.ts`).
+- Pure TypeScript TF-IDF/concept scorer for matching and a fact-grounded NLG engine for drafting, plus an optional **Ollama** route (`/api/draft-email`) that auto-detects local open-source models like `qwen2.5:7b` or `llama3.2:3b` on `127.0.0.1:11434`.
+- Node's built-in `dns/promises` for live MX/SPF/DMARC verification.
+- `nodemailer` with **Ethereal Email**, which spins up a disposable test SMTP inbox with zero setup and returns a real preview link so anyone testing the hosted app can inspect the sent email.
 
-### AI Coding Tools Used During Development
-- Built using **Antigravity** (agentic AI coding workflow) across 7 structured phases:
-  - Fact-checking real Indian startup & founder details via web search before writing `data/startups.json` and `data/founders.json` (catching real co-founder corrections rather than trusting stale memory).
-  - Schema-first TypeScript + Zod v4 engineering and modular component authoring.
-  - Writing automated test suites (`scripts/test-cv-extractor.ts`, `scripts/test-matcher.ts`, `scripts/test-composer.ts`) that caught real bugs early — e.g., false-positive company matching on `"Google Cloud"`, URL length breaking project title parsing, and mid-word sentence ellipsis truncation.
-
----
+**During development:** I used Antigravity as my AI coding assistant across phased milestones—fact-checking startup/founder details via web search, building the UI and API routes, and writing automated tests. Those tests caught several real bugs, such as `"Google Cloud"` falsely matching `"Google"` as a past employer, long GitHub URLs breaking project title parsing, and mid-word trimming in email drafts.
 
 ## Tech stack and architecture
 
-### Architecture Overview
+I used **Next.js 15 (App Router), React 19, TypeScript, Tailwind CSS v4, and Zod v4** in one repo.
 
-```text
-┌────────────────────────────────────────────────────────────────────────────┐
-│                   Next.js 15 App Router UI (React 19 + Tailwind v4)        │
-│  ┌──────────────┐  ┌──────────────────┐  ┌─────────────┐  ┌─────────────┐  │
-│  │ My Background│→ │ Discover Founders│→ │  Composer   │→ │  Outreach   │  │
-│  │ (CV + Chips) │  │ (Ranked + Drawer)│  │ (Linter +   │  │ Tracker CRM │  │
-│  └──────┬───────┘  └────────┬─────────┘  │  Safe Send) │  └──────┬──────┘  │
-│         │                   │            └──────┬──────┘         │         │
-│         └───────────────────┴───────────────────┴────────────────┘         │
-│                    Client Persistence (Zod-validated localStorage)         │
-└──────────────┬─────────────────────────┬─────────────────────────┬─────────┘
-               │                         │                         │
-               ▼                         ▼                         ▼
-┌────────────────────────┐ ┌───────────────────────────┐ ┌───────────────────┐
-│  Stateless API Routes  │ │  Versioned Curated Data   │ │  Safety Guardrail │
-│  • POST /api/parse-cv  │ │  • data/startups.json(38) │ │  38-domain server │
-│  • POST /api/verify-   │ │  • data/founders.json(70) │ │  blocklist (403)  │
-│    email (Live DNS)    │ │  • data/email-audit-      │ │  + Ethereal SMTP  │
-│  • GET/POST /api/      │ │    report.json (live DNS) │ │  + Local Self-SMTP│
-│    draft-email (Ollama)│ └───────────────────────────┘ └───────────────────┘
-│  • POST /api/send-test │
-└────────────────────────┘
-```
-
-### Why These Choices Fit the Brief
-- **Next.js 15 App Router + TypeScript 5.9 + Tailwind CSS v4**: Single cohesive repository for UI + stateless Node API routes (`unpdf`, `mammoth`, `dns/promises`, `nodemailer`), deploying in under 2 minutes to Vercel Hobby Free Tier.
-- **Versioned JSON + Zod v4 (`data/*.json`)**: Zero database spin-down latency (unlike free-tier Postgres), 100% reproducible and auditable via Git diffs, and zero infrastructure maintenance for a 38-startup curated pool.
-- **Client-Side `localStorage` Persistence**: Eliminates evaluator signup friction AND automatically isolates concurrent evaluators testing the live hosted URL (one evaluator's uploaded CV and CRM edits never pollute another's session).
-- **Zero-Key Pure-TS Semantic Scorer**: Deliberately avoids shipping a ~180MB ONNX/Transformers runtime inside Vercel's free serverless functions while maintaining sub-30ms ranking latency and clean extensibility to `pgvector` at scale.
-
----
+- **Four stateless API routes:** `/api/parse-cv` (file parsing), `/api/verify-email` (live DNS), `/api/draft-email` (grounded + Ollama), and `/api/send-test-email` (Ethereal / optional local self-SMTP with a hard `403` blocklist covering all 38 startup domains).
+- **Curated data in versioned JSON (`data/*.json`):** Easy to audit in Git, instant reads, and no free-tier database spin-down delays.
+- **User state in browser `localStorage`:** Evaluators can open the hosted link and test the full flow immediately without creating an account, and concurrent testers don't overwrite each other's CRM tracker.
 
 ## Costs
 
-### Current Prototype Cost: **$0.00 / month**
+**Right now:** **$0/month.** Vercel Hobby free tier, GitHub public repo, local/client storage, Node DNS, zero-key drafting, and Ethereal test SMTP.
 
-| Component | Service / Tool | Monthly Cost |
+**At scale (1,000 monthly active users, ~30,000 emails/month):**
+
+| Item | Setup | Est. / month |
 | :--- | :--- | :---: |
-| Web Hosting & Serverless APIs | Vercel Hobby Free Tier | $0.00 |
-| Source Code & CI | GitHub Public Repo | $0.00 |
-| Startup/Founder Data Store | Versioned JSON in Git + Browser `localStorage` | $0.00 |
-| CV Parsing & Semantic Matching | `unpdf` + `mammoth` + In-Memory TS Engine | $0.00 |
-| Email Drafting | Zero-Key Grounded Engine / Local Ollama | $0.00 |
-| Live DNS Verification | Node `dns/promises` + Public DNS | $0.00 |
-| Safe Test Email Delivery | Ethereal SMTP Sandbox / Optional Gmail App Password | $0.00 |
-| **Total Prototype Cost** | | **$0.00 / mo** |
+| Hosting & workers | Vercel Pro or small VPS (Fly.io / Hetzner) | ~$20 |
+| Database + vectors | Neon / Supabase Postgres with `pgvector` | ~$25 |
+| Open-source LLM inference | Llama-3.3-70B / Qwen-2.5 via Groq/Together (~40M tokens) | ~$8 |
+| Founder email verification | 5,000 new/refreshed founders via Hybrid Waterfall ($6.40/1k), cached globally across users | ~$32 |
+| Sending emails | User's own Gmail/Outlook OAuth (better deliverability, $0 fee) | $0 |
+| Redis queue & monitoring | Upstash + Sentry starter | ~$10 |
+| **Total** | | **~$95/mo (~$0.10/user)** |
 
-### Projected Cost at Scale (1,000 Monthly Active Users · 30,000 Outreach Emails/mo)
-
-| Cost Line | Production Architecture | Est. Monthly Cost |
-| :--- | :--- | :---: |
-| **App Hosting & Background Workers** | Vercel Pro ($20) or Hetzner/Fly.io container | $20 |
-| **Database + Vector Search** | Managed Postgres + `pgvector` (Neon / Supabase Pro) | $25 |
-| **Open-Source LLM Inference** | Llama-3.3-70B / Qwen-2.5-72B via Together/Groq/DeepInfra (~1k CV parses + 30k short email generations ≈ 40M tokens @ ~$0.20/1M) | $8 |
-| **Email Verification Waterfall** | 5,000 *newly added/refreshed* Indian founders/mo via Tier B Hybrid Waterfall ($6.40/1k) — **cached globally across all users**! | $32 |
-| **Email Sending** | Native user **Gmail / Microsoft Graph OAuth** (sends from user's real mailbox; $0 transactional email fee + superior primary-tab placement) | $0 |
-| **Queues, Caching & Monitoring** | Upstash Redis + Sentry free/starter | $10 |
-| **Total Monthly Cost (1,000 MAU)** | | **~$95 / mo (~$0.10 / user)** |
-
-**Key Unit-Economics Leverage**: Because candidates apply to overlapping Indian startups, verifying a startup founder's email *once* amortizes across hundreds of users — pushing marginal verification cost per candidate toward **$0.01–$0.03**.
-
----
+The nice thing about unit economics here is caching: hundreds of Indian students reach out to overlapping startups, so verifying a founder's email once amortizes the cost to pennies per candidate.
 
 ## Limitations and trade-offs
 
-Being candid about what does *not* work yet and why each cut was made intentionally:
-
-1. **Static Curated Dataset (38 Startups / 70 Founders)**:
-   - *Limitation*: Startup milestones, roles, and founder rosters aren't auto-refreshed yet.
-   - *Why cut*: A high-signal, 100% fact-checked, live-DNS-audited real sample beats a noisy, stale 1,000-company scrape with broken links and hallucinated founders.
-2. **No Live Port-25 SMTP Mailbox Probing in Hosted Prototype**:
-   - *Limitation*: `POST /api/verify-email` verifies MX, mail provider, SPF, DMARC, and team-size pattern priors, and flags catch-all risk — it does not open raw TCP port 25 sockets to test individual mailboxes.
-   - *Why cut*: Serverless hosts (Vercel/AWS) and residential networks block outbound port 25, and 89.5% of our curated Indian startups run Google Workspace where unauthenticated `RCPT TO` probes are unreliable or catch-all. We modeled exact production Tier A/B verification honestly instead of faking mailbox verification.
-3. **Client-Side Persistence (`localStorage`) Instead of Auth + Cloud DB**:
-   - *Limitation*: User profiles and CRM history don't sync across devices unless exported via CSV.
-   - *Why cut*: Eliminated login friction for evaluators, achieved $0 hosting cost, and gave every evaluator an isolated sandbox automatically.
-4. **Heuristic CV Parser Cannot OCR Scanned Image-Only PDFs**:
-   - *Limitation*: Text-based PDFs/DOCXs parse cleanly, while scanned image-only resumes require OCR (e.g., Tesseract / Vision LLM). Also, unusual multi-column resumes can occasionally mis-split a project title.
-   - *Mitigation*: Built an expandable **Inspect Raw Text** drawer, a direct **Paste CV Text** fallback, and full inline add/edit/remove controls on every extracted fact chip.
-5. **No Real Production Sending or Automated Reply Sync Yet**:
-   - *Limitation*: Outbound sends are strictly locked to test mode (Ethereal Sandbox / local self-SMTP / self-`mailto:`), and CRM status updates (`Replied`, `Call Booked`) are manual.
-   - *Why cut*: Strictly obeys the assignment guardrail (*"Do not send to real people during the assignment"*) and avoids Google OAuth CASA security verification overhead for an assignment prototype.
-6. **Concept-Expanded TF-IDF Instead of Dense Neural Embeddings (`all-MiniLM-L6-v2`)**:
-   - *Limitation*: Subtle phrasing similarities outside our synonym bridge score slightly lower than a 384-dim dense transformer embedding.
-   - *Why cut*: Runs in ~25ms with zero API keys and zero 180MB ONNX cold-start issues on Vercel free tier; trivial to swap into `pgvector` + `bge-small-en-v1.5` once the founder pool exceeds ~500 profiles.
-
----
+- **Small static dataset (38 startups / 70 founders):** Milestones and roles do not auto-refresh yet. I chose a smaller, manually fact-checked list with verified DNS records over a big stale scrape.
+- **No port-25 SMTP mailbox probing in the hosted app:** Serverless hosts block port 25 and 89.5% of these startups use Google Workspace (often catch-all). Showing honest DNS telemetry and catch-all likelihood felt much better than faking mailbox checks.
+- **Client-side `localStorage` instead of login + cloud DB:** Profiles and outreach history stay in one browser (though you can export CSV). This kept hosting at $0 and removed signup friction for demoing.
+- **No OCR for scanned image PDFs:** Text-based PDFs and DOCXs parse cleanly, while image-only CVs need OCR. To handle edge cases, users can inspect raw extracted text, paste text directly, and edit any extracted chip.
+- **Test-send only & manual CRM updates:** Outbound sends are locked to test addresses so no real founder is ever emailed, and status changes (`Replied`, `Call Booked`) are manual until Gmail OAuth is added.
+- **TF-IDF + concept bridge instead of neural embeddings:** A 180MB ONNX runtime on Vercel's free serverless tier causes cold-start headaches for a 70-founder corpus. Once the pool grows past ~500 founders, swapping to `pgvector` + `bge-small-en-v1.5` is straightforward.
 
 ## Beyond the product (brownie points)
 
-If I were the **founder or founding product owner** taking FoundrPath from a sharp cold-emailing prototype into a category-defining career-velocity product for India (and aligning with Proofr's distribution-first community), here is how I would go far beyond Mapped:
+If I were building this for real as a founder (especially alongside Proofr's community), here is where I would take it beyond Mapped:
 
-### 1. From "Cold Directory" to Live Intent & Timing Engine ("Why Now?")
-Most cold emails fail not because the candidate is weak, but because **timing is wrong**. Reaching a founder 48 hours after a Seed round, a Product Hunt / Peerlist launch, a viral X thread, or a sudden hiring tweet triples reply rates.
-- **What to add**: Event-driven ingestion pipelines monitoring public RSS/press feeds (Entrackr, Inc42, YC launches), GitHub release velocity, and public careers-page diffs to surface **Live Timing Signals** (*"Composio just shipped MCP v2 3 days ago — mention this in your opener"*).
-
-### 2. Proof-of-Work Micro-Pitches (Killing the PDF Resume Attachment)
-Founders hate opening generic PDF resumes on mobile. Instead of attaching a PDF, FoundrPath can let candidates attach a **1-link Interactive Mini-Pitch** tailored to that specific startup:
-- Auto-assembles the candidate's 2 most relevant GitHub repos, a 60-second Loom/screen walkthrough, and a concrete 3-bullet teardown or mini-PR idea for that founder's product — trackable with clean view notifications (no creepy invisible pixel spam, just honest link clicks).
-
-### 3. Native Gmail / Outlook OAuth + Automated Thread & Reply Intelligence
-- Send directly via the user's own Gmail/Outlook OAuth so emails land in the founder's **Primary inbox** (not spam/promotions).
-- Listen to Gmail History API webhooks: the moment a founder replies, **auto-update the Outreach CRM** (`Sent` → `Replied`), **auto-cancel any scheduled 4-day follow-up**, and surface a 1-click calendar scheduling link.
-
-### 4. Ecosystem-Level Anti-Spam Guardrails (The Moat Nobody Builds)
-If 1,000 candidates use an AI cold-email tool irresponsibly, founders get flooded and reply rates collapse for *everyone*.
-- **Daily Craft Cap**: Enforce a hard cap (e.g., max **8 high-conviction emails/day**) and block sending any email that fails the anti-slop linter or lacks >=2 verified commonalities.
-- **Founder Inbox Saturation Throttling**: Across the platform, track aggregate outreach velocity per founder and warn candidates (*"14 builders emailed this founder this week — try their CTO or target a freshly funded Seed startup with 0 saturation"*). This protects both founder goodwill and user reply rates!
-
-### 5. Engineering for Scale & Closed-Loop Reply Learning
-- **Data Layer**: Migrate curated JSON → **PostgreSQL + `pgvector`** (`bge-small-en-v1.5` embeddings refreshed incrementally via BullMQ/Redis workers) + global verified-email cache with 90-day TTL re-verification.
-- **Reply-Rate Feedback Loop**: Anonymously track which commonality categories (*exact alma mater* vs *matching GitHub project* vs *recent funding hook*), word counts, and send windows (e.g., Tue–Thu 9:00–10:30 AM IST) actually win replies across Seed vs Series B Indian founders — continuously tuning ranking weights and angle recommendations using real outcome data rather than guesswork.
-
-### 6. Distribution & Wedge for Proofr
-- **Consumer Viral Loop**: Every user can publish a clean, shareable **"My Curated Top 25 Indian AI Startups"** list or **"Proof-of-Work Outreach Card"** on X/LinkedIn (similar to Topmate/Peerlist organic loops), driving near-zero-CAC student & builder signups.
-- **B2B Reverse Marketplace**: Once founders notice that FoundrPath candidates consistently send crisp, zero-fluff, high-signal 90-word pitches backed by real GitHub proof-of-work, startups will **opt in** with their exact open founding roles, preferred stack, and direct founder inbox routing — turning cold outbound into a high-trust warm hiring wedge where Proofr owns both distribution and placement!
+- **Timing triggers ("Why now?"):** Cold emails work way better when timed right. Watching public funding news (Inc42, Entrackr, YC launches), GitHub releases, and founder hiring posts on X lets the tool surface timely openers within 48 hours of an event.
+- **1-link proof-of-work pitch instead of PDF attachments:** Founders hate opening resumes on their phones. Generate a clean shareable link per startup bundling the candidate's 2 most relevant repos, a 60-second walkthrough, and 3 concrete observations about the startup's product.
+- **Native Gmail/Outlook OAuth + auto reply tracking:** Sending from the user's real inbox avoids spam folders, and Gmail webhooks can automatically mark a founder as `Replied` and cancel scheduled follow-ups the moment they respond.
+- **Anti-spam and inbox-saturation caps:** If thousands of candidates blast the same 50 popular founders, reply rates die for everyone. Cap daily sends (say 8–10 high-effort emails/day), block emails that fail the cliché/grounding check, and warn users when too many people on the platform emailed the same founder that week.
+- **Scaling & reply-rate learning:** Move the startup pool to Postgres + `pgvector` with weekly background refresh workers, and anonymously track which hooks (alumni tie vs GitHub project vs recent launch) actually convert to calls so the ranker learns from real replies.
+- **India distribution wedge:** Let users publish shareable lists like *"My Top 20 Indian AI Startups"* to drive organic signups, and once founders notice consistently sharp 90-word pitches coming from the platform, let startups opt in directly with open founding roles—turning cold outbound into a warm hiring channel for Proofr.
