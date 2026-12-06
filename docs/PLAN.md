@@ -21,13 +21,13 @@
 | **Full-Stack Framework** | **Next.js (App Router) + TypeScript** | Single repo for UI + server API routes (PDF/DOCX parsing, live DNS/MX lookups, SMTP test-send). Deploys to Vercel Free Tier in 2 minutes. |
 | **Styling & UI** | **Tailwind CSS v4 + Lucide Icons + Headless Primitives** | High-craft light aesthetic (Linear / Attio / Mapped spirit): crisp borders, high legibility, slide-over drawers, zero heavy UI bloat. |
 | **Curated Startup Data** | **Versioned JSON + Zod Schemas** (`data/startups.json`, `data/founders.json`) | Auditable, diffable in Git, zero paid DB hosting, zero cold-start latency, 100% reproducible for evaluators. |
-| **User Workspace State** | **Client-Side IndexedDB / `localStorage` + JSON Export/Import** | Zero signup wall for evaluators, automatic per-browser isolation (evaluators testing the hosted link don't clobber each other's CRM tracker), \$0 database cost. |
+| **User Workspace State** | **Client-Side IndexedDB / `localStorage` + JSON Export/Import** | Zero signup wall for evaluators, automatic per-browser isolation (evaluators testing the hosted link don't clobber each other's CRM tracker), $0 database cost. |
 | **CV Parsing (Zero-Key)** | **`unpdf` / `pdf-parse` (PDF) + `mammoth` (DOCX) + Structured Fact Extractor** | Real binary CV parsing on Node API route + transparent Indian-context ontology (IIT/NIT/IIIT/BITS/DU/etc., 250+ tech/product skills, company & project extraction). |
-| **Matching & Semantic AI (Zero-Key)** | **Hybrid Scorer**: Open-source **`Xenova/all-MiniLM-L6-v2`** embeddings (client/local ONNX via `@huggingface/transformers`, precomputed founder vectors) + **BM25 / Ontology / Commonality Graph** | Real semantic similarity with \$0 API cost and zero serverless timeout risk; falls back instantaneously to BM25 + graph signals while embeddings load. |
+| **Matching & Semantic AI (Zero-Key)** | **Hybrid Scorer**: Open-source **`Xenova/all-MiniLM-L6-v2`** embeddings (client/local ONNX via `@huggingface/transformers`, precomputed founder vectors) + **BM25 / Ontology / Commonality Graph** | Real semantic similarity with $0 API cost and zero serverless timeout risk; falls back instantaneously to BM25 + graph signals while embeddings load. |
 | **Email Generation (Zero-Key + Open-Source LLM)** | **3-Tier Provider Architecture**: <br>1. **Instant Grounded NLG Engine** (default, <50ms, 0 keys, 0 hallucinations) <br>2. **Local Ollama Adapter** (`qwen2.5:7b` / `llama3.2:3b`, auto-detected locally) <br>3. **In-Browser WebLLM Adapter** (optional WebGPU open-source model) | Guarantees 100% reliability on hosted free tier with zero API keys, while showcasing genuine open-source LLM integration when available. |
-| **Email Verification (Live, Free)** | **Node `dns/promises` (`resolveMx`, `resolveTxt`) + Pattern Inference + Public Signal Heuristics** | Live MX, SPF, DMARC, and mail-provider detection (Google Workspace / M365 / Zoho) on real Indian startup domains at \$0 cost. |
+| **Email Verification (Live, Free)** | **Node `dns/promises` (`resolveMx`, `resolveTxt`) + Pattern Inference + Public Signal Heuristics** | Live MX, SPF, DMARC, and mail-provider detection (Google Workspace / M365 / Zoho) on real Indian startup domains at $0 cost. |
 | **Safe Test-Send** | **Nodemailer + Zero-Key Ethereal SMTP Sandbox + Optional Local Self-SMTP + `mailto:` Fallback** | Hard server-side lock prevents emailing real founders. Evaluators get a real live SMTP send with a clickable Ethereal preview link without configuring credentials; user can also test-send to their own inbox. |
-| **Hosting** | **Vercel Hobby Tier (\$0/mo)** | Zero cost, HTTPS, global CDN, instant GitHub auto-deploy. |
+| **Hosting** | **Vercel Hobby Tier ($0/mo)** | Zero cost, HTTPS, global CDN, instant GitHub auto-deploy. |
 
 ---
 
@@ -235,7 +235,7 @@ Build the signature experience of the product: drafting short, hyper-specific, z
 - **3 Zero-API-Key Generation Engines**:
   - **Grounded Engine (Instant, Default)**: Fact-driven NLG with natural sentence variation, 0 API keys, <50ms latency, 100% deterministic factuality.
   - **Local Ollama (Open-Source LLM)**: Auto-detects `http://127.0.0.1:11434` (`qwen2.5:7b` / `llama3.2:3b` / `gemma3:4b`) via `POST /api/draft-email` with a tight system prompt enforcing <=115 words and fact-only citations.
-  - **In-Browser WebLLM (Optional Open-Source WebGPU Toggle)**: Lets users with WebGPU optionally refine emails right in the browser with an open-source model at \$0 server cost.
+  - **In-Browser WebLLM (Optional Open-Source WebGPU Toggle)**: Lets users with WebGPU optionally refine emails right in the browser with an open-source model at $0 server cost.
 - **Built-In Cold-Email Quality Linter (Live Feedback)**:
   - **Word Count Meter**: Green `60–115 words`, Amber `116–145`, Red `>145`.
   - **AI-Slop Detector**: Flags banned phrases (*"I hope this email finds you well"*, *"passionate"*, *"synergy"*, *"thrilled to"*, *"esteemed organization"*, *"leverage my skills"*).
@@ -279,9 +279,9 @@ Close the full Mapped workflow loop with a crisp Outreach Tracker CRM, expose ou
   - Enter any domain + founder name (or pick a startup from the curated DB) and run a **Live DNS MX + SPF + DMARC + Pattern Inference Check** in real time.
   - View the **Empirical Audit Summary** of our curated Indian startups database (actual % Google Workspace vs M365 vs Zoho, % valid MX, % SPF/DMARC configured).
   - Interact with a **Cost per 1,000 Founders Calculator** comparing:
-    - *Tier A (Frugal Open-Source / DIY Waterfall)*: ~\$0.50–\$2.00 / 1,000 founders
-    - *Tier B (Hybrid Production: DIY DNS/OSINT + Selective Bulk Verification)*: ~\$3.50–\$11.00 / 1,000 founders
-    - *Tier C (Commercial All-in-One SaaS: Apollo/Hunter/ZeroBounce)*: ~\$50–\$120 / 1,000 founders
+    - *Tier A (Frugal Open-Source / DIY Waterfall)*: ~$0.50–$2.00 / 1,000 founders
+    - *Tier B (Hybrid Production: DIY DNS/OSINT + Selective Bulk Verification)*: ~$3.50–$11.00 / 1,000 founders
+    - *Tier C (Commercial All-in-One SaaS: Apollo/Hunter/ZeroBounce)*: ~$50–$120 / 1,000 founders
 
 #### 5C. UI/UX Polish Pass (Mapped Spirit)
 - Clean, calm typography (`Inter` + `JetBrains Mono`), generous whitespace, crisp `1px` borders, subtle hover states.
@@ -306,8 +306,8 @@ Write a crisp, high-judgment **Methodology Doc** (`docs/METHODOLOGY.md`, then co
 3. **Email-finding method**: Step-by-step waterfall (domain hygiene → public OSINT/GitHub → pattern inference → DNS MX/SPF/DMARC → catch-all detection → selective verification), **real empirical results from running our script on our curated dataset**, and transparent **cost per 1,000 founders** across DIY, Hybrid, and Commercial tiers (including honest port-25 & catch-all realities).
 4. **Matching and personalisation**: Hybrid ranking formula (semantic `all-MiniLM-L6-v2` + commonality graph weights), bipartite fact-grounding to prevent hallucinations, anti-slop linter, and how emails stay genuinely short & personal.
 5. **Tools and AI used**: Open-source models (`all-MiniLM-L6-v2`, Ollama/WebLLM), coding tools used during build, free libraries (`unpdf`, `mammoth`, `nodemailer`, Ethereal, Node `dns`), and how each was used.
-6. **Tech stack and architecture**: Stack diagram, why Next.js + JSON/Zod + client persistence + stateless API routes hits the sweet spot of \$0 cost and instant evaluator UX.
-7. **Costs**: Current run cost (**\$0/month** on Vercel Hobby + zero API keys) AND realistic cost projections at **1,000 active users / 50,000 outreach emails/month** (compute, Postgres/pgvector, email verification waterfall, open-source LLM inference via self-hosted/Groq/Together, Gmail/Outlook OAuth).
+6. **Tech stack and architecture**: Stack diagram, why Next.js + JSON/Zod + client persistence + stateless API routes hits the sweet spot of $0 cost and instant evaluator UX.
+7. **Costs**: Current run cost (**$0/month** on Vercel Hobby + zero API keys) AND realistic cost projections at **1,000 active users / 50,000 outreach emails/month** (compute, Postgres/pgvector, email verification waterfall, open-source LLM inference via self-hosted/Groq/Together, Gmail/Outlook OAuth).
 8. **Limitations and trade-offs**: Brutally honest assessment — static curated dataset vs live refresh pipeline, port-25 / catch-all verification ceiling without paid probes, client-side persistence vs multi-device auth, no real Gmail OAuth send yet, heuristic CV edge cases — and *why* each trade-off was deliberately made for this build.
 9. **Beyond the product (brownie points)**: Founding-engineer product vision:
    - *Warm-Path Graph & Hiring Intent Signals* (GitHub commits, fresh funding news, founder hiring tweets, recent product launches as live triggers)
@@ -318,9 +318,10 @@ Write a crisp, high-judgment **Methodology Doc** (`docs/METHODOLOGY.md`, then co
    - *Distribution & Wedge for India* (campus + builder-community wedge, viral "share your curated startup list" mechanic).
 
 #### Deliverables
-- [ ] `docs/METHODOLOGY.md` complete with tables, real empirical audit numbers & architecture diagram
-- [ ] Public Google Doc created ("Anyone with the link can view") with clean formatting & verified permissions
-- [ ] `README.md` finalized with live hosted link, screenshots, architecture summary, and 3-command local setup
+- [x] `docs/METHODOLOGY.md` complete with exact 9 required headings, tables, real empirical DNS audit numbers & architecture diagram
+- [x] `docs/SUBMISSION_NOTES.md` prepared with copy-paste Tally form summaries & Google Docs Markdown-paste instructions
+- [x] `README.md` finalized with architecture summary, verification commands, zero-key guarantee, and 3-command local setup
+- [ ] Copy `docs/METHODOLOGY.md` into a public Google Doc ("Anyone with the link can view") before Phase 7 Tally submission
 
 ---
 

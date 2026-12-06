@@ -1,44 +1,37 @@
 # FoundrPath — AI Cold-Emailing & Founder Outreach Tool for Indian Startups
 
-> Built for the **Proofr Founding Full-Stack Tech. Internship** assignment, inspired by [Mapped (mpped.com)](https://mpped.com) and re-imagined for engineers and builders reaching out to high-conviction startups in India.
+> Built for the **Proofr Founding Full-Stack Tech. Internship** assignment, inspired by [Mapped (mpped.com)](https://mpped.com) and re-imagined for builders reaching out to high-conviction startups in India.
 
-## Overview
+**Zero API keys required · $0/month to run · Open-source & standard-protocol first · Hard safety guardrails (zero real founders emailed)**
 
-**FoundrPath** helps candidates go from a CV/profile to high-signal, fact-grounded cold outreach to Indian startup founders — with **zero API keys required** and a strict focus on frugality, data provenance, and honest product engineering.
+---
 
-### Core End-to-End Workflow
-1. **Add Your Background** — Upload a CV (PDF/DOCX/TXT) or fill a guided builder profile; transparently extract editable structured facts (education, past companies, tech stack, projects, domain interests).
-2. **Curated Indian Startups Database** — 35–40 real, manually sourced startups in India (AI, Developer Tools, Consumer AI, SaaS, Fintech, Career-Tech) with 50+ founders, public provenance links, and personal selection notes.
-3. **Explainable Matching & Ranking** — Hybrid semantic + commonality-graph scoring ranks founders and shows *why* each person is relevant (`Your Fact ↔ Their Fact`).
-4. **Founder Profile & Email Verification View** — Deep background view for each founder plus live, ToS-compliant email pattern inference and DNS MX/SPF/DMARC verification telemetry.
-5. **Grounded Email Composer & Safe Test-Send** — Generates crisp (<120-word), anti-fluff cold emails strictly grounded in shared facts (with zero-key default composer + optional local Ollama / in-browser WebLLM open-source models). Hard safety guardrail blocks sending to real founders; supports safe test-send to yourself and a zero-key live SMTP preview sandbox (Ethereal).
-6. **Outreach Tracker CRM** — Track status (`Draft` → `Sent (Test)` → `Follow-up Due` → `Replied` → `Call Booked` → `Archived`), sent message snapshots, follow-up drafts, notes, and funnel metrics.
+## End-to-End Product Workflow
 
-## Architecture & Frugality Principles
+1. **Add Your Background (`My Background`)**
+   - Upload a **PDF** (`unpdf`), **DOCX** (`mammoth`), or **TXT/Markdown** CV (stateless, in-memory, max 5 MB), paste raw bio text, or load one of **2 contrasting 1-click demo presets** (*Full-Stack AI Builder, NIT Surathkal* vs *Systems & Fintech Engineer, IIT Madras*).
+   - Transparently extracts Indian colleges (40+ IIT/NIT/IIIT/BITS/DTU/PICT normalizers), past companies, 60+ word-boundary skills, domain interests, and shipped projects into **editable fact chips** + guided calibration answers.
 
-- **Zero API Keys Required**: Runs end-to-end out of the box using open-source libraries, local/browser models, and standard DNS/SMTP protocols.
-- **No Secrets in Repo**: All optional local overrides live in `.env.local` (gitignored); see [`.env.example`](./.env.example).
-- **Safety by Construction**: Real founder emails are strictly blocked from dispatch during testing.
-- **ToS-Compliant Sourcing**: All startup/founder records come from public directories, official company sites, founder blogs, and public GitHub profiles — no login-wall scraping.
+2. **Curated Indian Startup & Founder Database (`data/startups.json` & `data/founders.json`)**
+   - **38 real, fact-checked Indian startups** and **70 verified founders** across 7 sectors (`AI & Agents`, `Developer Tools`, `Consumer AI`, `Career & Hiring Tech`, `Fintech & Infra`, `B2B SaaS`, `Data & Cloud Infra`).
+   - 100% ToS-compliant public sourcing with provenance `sourceUrls[]`, curated `whyWorkHere` theses, and live DNS MX/SPF/DMARC audit telemetry (**38/38 valid MX · 89.5% Google Workspace · 92.1% SPF · 97.4% DMARC**).
 
-## Project Roadmap & Detailed Plan
+3. **Explainable Hybrid Ranking & Profile Drawer (`Discover Founders`)**
+   - 5-signal auditable scorer (`Semantic /30`, `Stack & Role /25`, `Domain /20`, `Shared Network /15`, `Stage & Location /10`) ranks all 70 founders in **~25ms** and surfaces explicit `Your Fact ↔ Founder Fact` evidence pairs.
+   - Mapped-inspired **Slide-Over Founder Profile Drawer** with score breakdown bars, commonality matrix, career timeline, startup snapshot, `Prev`/`Next` navigation, and an in-drawer **Run Live DNS Check** button.
 
-See the complete phase-by-phase engineering, data sourcing, email-verification economics, and delivery plan in [`docs/PLAN.md`](./docs/PLAN.md).
+4. **Fact-Grounded Email Composer & Safe Test-Send**
+   - Drafts concise (<115-word), zero-cliché emails across **3 outreach angles** (`Proof-of-Work Builder`, `Shared Background`, `Product & Milestone`) strictly grounded in verified commonalities.
+   - Includes a **live quality & 16-phrase AI-slop linter**, 1-click `+ Weave` fact insertion, and automatic local **Ollama** open-source LLM detection (`127.0.0.1:11434`).
+   - **Hard Server-Side Safety Lock**: Blocks all 38 curated startup domains (`HTTP 403`). Supports zero-setup **Ethereal Live SMTP Sandbox** (returns clickable live MIME preview URL), optional local **Self-SMTP** (to your own inbox only), and self-`mailto:`.
 
-| Phase | Milestone | Status |
-| :--- | :--- | :--- |
-| **Phase 0** | Discovery (`mpped.com` audit), architecture, repo & Next.js scaffold | Done |
-| **Phase 1** | Curated Indian startup & founder database + DNS/MX verification engine | Done |
-| **Phase 2** | CV upload (PDF/DOCX/TXT), guided profile & structured fact extraction | Done |
-| **Phase 3** | Hybrid semantic + commonality ranking engine & founder profile drawer | Done |
-| **Phase 4** | Grounded cold-email composer, open-source LLM adapters & safe test-send | Done |
-| **Phase 5** | Outreach Tracker CRM, Email Economics Lab & Mapped-inspired UI polish | Done |
-| **Phase 6** | Methodology Doc (all 9 required sections) & technical documentation | Next |
-| **Phase 7** | Free-tier deployment, E2E QA & final submission | Planned |
+5. **Outreach Tracker CRM & Email Discovery Lab**
+   - **Outreach Tracker**: 6-stage clickable funnel (`Draft Ready` → `Sent (Test)` → `Follow-up Due` → `Replied` → `Call Booked` → `Archived`), live reply-rate metric, inline notes, follow-up scheduler, 1-click 35-word **4-day follow-up bump** sender, sent snapshot archive, 1-click sample pipeline seeder, and CSV export.
+   - **Email Discovery Lab**: Live DNS MX/SPF/DMARC inspector, empirical audit dashboard across all 38 startups, and an interactive **Cost per 1,000 Founders Calculator** (DIY Open-Source ~$1.25/1k · Hybrid Production ~$6.40/1k · Commercial SaaS ~$78.00/1k).
 
-## Local Setup
+---
 
-*(Updated once Phase 0 scaffolding completes)*
+## Quick Local Setup (Zero API Keys)
 
 ```bash
 git clone https://github.com/SawanTeja/proofr-cold-outreach.git
@@ -47,13 +40,59 @@ pnpm install
 pnpm dev
 ```
 
-Open `http://localhost:3000`. No API keys or `.env` configuration needed.
+Open `http://localhost:3000`. **No `.env` file or API keys are needed.**
+
+### Optional Local Enhancements (Never Committed to Git)
+Copy `.env.example` to `.env.local` only if you want to enable:
+- **Local Open-Source LLM (Ollama)**: Run `ollama pull qwen2.5:7b` locally — FoundrPath auto-detects `http://127.0.0.1:11434`.
+- **Local Self-SMTP**: Configure `SMTP_HOST`, `SMTP_USER`, `SMTP_PASS`, and `TEST_RECIPIENT_EMAIL` to deliver real test emails strictly to your own inbox.
+
+---
+
+## Verification & Test Scripts
+
+```bash
+pnpm data:validate   # Zod v4 schema + referential integrity check (38 startups, 70 founders)
+pnpm data:audit      # Live DNS MX/SPF/DMARC audit across all 38 startup domains
+pnpm test:cv         # Indian CV extractor unit tests & false-positive checks
+pnpm test:matcher    # Hybrid ranking contrast tests across contrasting candidate presets
+pnpm test:composer   # Word-count, grounded-fact, CTA, and anti-slop cliché linter tests
+pnpm typecheck       # Strict TypeScript check
+pnpm lint            # Next.js ESLint check
+pnpm build           # Production build check
+```
+
+---
+
+## Tech Stack
+
+- **Framework**: Next.js 15 (App Router), React 19, TypeScript 5.9, Tailwind CSS v4
+- **Validation & Persistence**: Zod v4, versioned JSON datasets, client-side `localStorage`
+- **Parsing & Protocols**: `unpdf` (PDF), `mammoth` (DOCX), Node `dns/promises` (MX/SPF/DMARC), `nodemailer` + Ethereal SMTP
+
+---
 
 ## Documentation
 
-- [Detailed Phased Plan (`docs/PLAN.md`)](./docs/PLAN.md)
-- Methodology Doc (`docs/METHODOLOGY.md` — coming in Phase 6, mirrored to public Google Doc)
+- **Methodology Doc (All 9 Required Headings)**: [`docs/METHODOLOGY.md`](./docs/METHODOLOGY.md)
+- **Phased Engineering Plan**: [`docs/PLAN.md`](./docs/PLAN.md)
+- **Submission Form Prep Notes**: [`docs/SUBMISSION_NOTES.md`](./docs/SUBMISSION_NOTES.md)
 
-## Disclaimer
+### Phase Status
 
-This tool was built strictly as a technical assignment prototype. **No real founders are emailed by this application.**
+| Phase | Milestone | Status |
+| :--- | :--- | :--- |
+| **Phase 0** | Discovery, architecture, Zod schemas & Next.js scaffold | Done |
+| **Phase 1** | Curated 38 Indian startups / 70 founders + live DNS MX/SPF/DMARC engine | Done |
+| **Phase 2** | PDF/DOCX/TXT CV upload, Indian-context fact extractor & editable chips | Done |
+| **Phase 3** | Hybrid semantic + commonality ranking engine & Slide-Over Profile Drawer | Done |
+| **Phase 4** | Grounded cold-email composer, anti-slop linter, Ollama & safe test-send | Done |
+| **Phase 5** | Outreach Tracker CRM, follow-up bumps, CSV export & UI polish | Done |
+| **Phase 6** | 9-section Methodology Doc, finalized README & Tally prep notes | Done |
+| **Phase 7** | Live free-tier deployment, E2E QA, secret scan & submission | Next |
+
+---
+
+## Safety Disclaimer
+
+This prototype was built strictly for a technical assignment. **No real startup founders are emailed by this application** — all 38 curated startup domains are blocked server-side in `/api/send-test-email`.
