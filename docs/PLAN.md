@@ -253,9 +253,9 @@ Build the signature experience of the product: drafting short, hyper-specific, z
 - Sending automatically logs a snapshot into the **Outreach Tracker CRM** (`Sent (Test)` + timestamp + preview URL).
 
 #### Deliverables
-- [ ] `POST /api/draft-email` (Grounded Engine + Ollama auto-detect)
-- [ ] `POST /api/send-test-email` (Hard safety block + Ethereal SMTP sandbox + optional self-SMTP)
-- [ ] Composer UI with Angle Selector, Word/Slop Linter, Fact Citation Chips, and Test-Send modal
+- [x] `lib/email-composer.ts` + `POST /api/draft-email` (Zero-Key Grounded Engine + Local Ollama auto-detect + anti-slop linter + `pnpm test:composer`)
+- [x] `POST /api/send-test-email` (Hard server-side 38-domain safety block + Zero-Key Ethereal SMTP sandbox + optional local self-SMTP)
+- [x] Split-pane `EmailComposerModal.tsx` with Angle Selector, Word/Slop Linter, 1-click Fact Weaving, Safe Test-Send receipt & auto-logging to Outreach Tracker
 
 ---
 

@@ -12,13 +12,15 @@
     "data:validate": "tsx scripts/validate-data.ts",
     "data:audit": "tsx scripts/audit-domains.ts",
     "test:cv": "tsx scripts/test-cv-extractor.ts",
-    "test:matcher": "tsx scripts/test-matcher.ts"
+    "test:matcher": "tsx scripts/test-matcher.ts",
+    "test:composer": "tsx scripts/test-composer.ts"
   },
   "dependencies": {
     "clsx": "^2.1.1",
     "lucide-react": "^1.88.0",
     "mammoth": "^1.13.0",
     "next": "^15.5.29",
+    "nodemailer": "^10.6.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "tailwind-merge": "^3.7.3",
@@ -28,6 +30,7 @@
   "devDependencies": {
     "@tailwindcss/postcss": "^4.3.5",
     "@types/node": "^26.6.11",
+    "@types/nodemailer": "^8.0.2",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "eslint": "^9.39.5",

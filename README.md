@@ -31,8 +31,8 @@ See the complete phase-by-phase engineering, data sourcing, email-verification e
 | **Phase 1** | Curated Indian startup & founder database + DNS/MX verification engine | Done |
 | **Phase 2** | CV upload (PDF/DOCX/TXT), guided profile & structured fact extraction | Done |
 | **Phase 3** | Hybrid semantic + commonality ranking engine & founder profile drawer | Done |
-| **Phase 4** | Grounded cold-email composer, open-source LLM adapters & safe test-send | Next |
-| **Phase 5** | Outreach Tracker CRM, Email Economics Lab & Mapped-inspired UI polish | Planned |
+| **Phase 4** | Grounded cold-email composer, open-source LLM adapters & safe test-send | Done |
+| **Phase 5** | Outreach Tracker CRM, Email Economics Lab & Mapped-inspired UI polish | Next |
 | **Phase 6** | Methodology Doc (all 9 required sections) & technical documentation | Planned |
 | **Phase 7** | Free-tier deployment, E2E QA & final submission | Planned |
 
